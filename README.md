@@ -22,8 +22,7 @@ le modèle adapté à la demande, puis génère le document final en remplaçant
 4. **Générer le document** : substituer chaque `{{CHAMP}}` par la valeur
    correspondante, puis enregistrer le document final. Deux aides sont fournies :
    - `manifest.json` : catalogue des modèles (famille, type, forme sociale, champs à
-     remplir, nombre de documents d'origine représentés, marque `principal` pour la
-     version la plus représentative de chaque couple type × forme) ;
+     remplir, nombre de documents d'origine représentés) ;
    - `outils/remplir.py` : substitution automatique des champs
      (`python3 outils/remplir.py <modele.docx> valeurs.json sortie.docx --strict`).
    Le détail des 23 champs (type, format attendu, exemple, validation) est dans `champs.json`.
@@ -86,16 +85,17 @@ MODELES/
 
 `Type_de_document__Forme_sociale.docx`
 
-Lorsque plusieurs variantes de rédaction subsistent pour un même couple
-type × forme sociale, elles sont suffixées `__v2`, `__v3`, `__v4`
-(par ordre de fréquence d'utilisation dans le fonds d'origine).
+Chaque couple type de document × forme sociale ne dispose que d'**un seul
+modèle** : lorsque le fonds d'origine contenait plusieurs rédactions du même
+document (utilisées par des sociétés différentes), la plus représentative a été
+conservée et les autres écartées.
 
 ## 5. Origine de la base
 
 Cette base est issue de la consolidation d'un fonds d'archives juridiques de
 8 589 fichiers produits entre 2000 et 2007. Les documents répétitifs ont été
-regroupés : **5108 documents d'origine** ont été ramenés à
-**316 modèles**. Les informations propres aux sociétés et aux personnes
+regroupés : **3245 documents d'origine** ont été ramenés à
+**139 modèles**. Les informations propres aux sociétés et aux personnes
 (dénominations, noms, adresses, identifiants, montants, dates) ont été remplacées
 par des champs. Une vérification automatique confirme qu'aucun nom de société,
 de personne ou de cabinet ne subsiste dans les modèles.

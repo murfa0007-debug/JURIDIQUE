@@ -20,7 +20,13 @@ le modèle adapté à la demande, puis génère le document final en remplaçant
 3. **Relever les champs** : chaque fichier contient des marqueurs `{{CHAMP}}`.
    La liste exacte des champs de chaque modèle figure dans `index_modeles.csv`.
 4. **Générer le document** : substituer chaque `{{CHAMP}}` par la valeur
-   correspondante, puis enregistrer le document final.
+   correspondante, puis enregistrer le document final. Deux aides sont fournies :
+   - `manifest.json` : catalogue des modèles (famille, type, forme sociale, champs à
+     remplir, nombre de documents d'origine représentés, marque `principal` pour la
+     version la plus représentative de chaque couple type × forme) ;
+   - `outils/remplir.py` : substitution automatique des champs
+     (`python3 outils/remplir.py <modele.docx> valeurs.json sortie.docx --strict`).
+   Le détail des 23 champs (type, format attendu, exemple, validation) est dans `champs.json`.
 
 ## 2. Champs disponibles
 

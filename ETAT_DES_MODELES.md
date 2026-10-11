@@ -105,7 +105,8 @@
 - Champs de remplissage collés à un mot : **0** ; champs dupliqués adjacents : **0** ; années encore écrites en lettres : **0**.
 - Contrôle de métadonnées : aucun nom d'auteur ni de société dans les propriétés des fichiers `.docx`.
 
-- Contrôle des identifiants (CIN, passeport, registre de commerce) et des adresses : tous remplacés par des champs.
+- Contrôle des données sensibles résiduelles : aucun numéro de téléphone, aucune adresse postale, aucun numéro de compte bancaire ni numéro de carte d'identité ne subsiste dans les modèles.
+
 
 ## 7. Points d'attention
 

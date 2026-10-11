@@ -113,4 +113,6 @@
 - **Fidélité de mise en page** : les modèles ont été régénérés au format `.docx` avec une mise en page standard (Times New Roman 11, marges de 2 à 2,5 cm). La mise en forme d'origine (tabulations, cadres) n'a pas été reproduite à l'identique.
 - **Champs d'adresse** : les marqueurs `{{ADRESSE_SIEGE}}` et `{{ADRESSE_PERSONNE}}` remplacent une adresse complète ; le format attendu est libre.
 - **Variantes** : lorsqu'un couple type × forme social conserve plusieurs rédactions distinctes (`__v2`, `__v3`, `__v4`), choisir la variante la plus proche du besoin.
+- **Prénoms composés** : dans quelques modèles, un prénom composé du type « Bernard François ANTONY » peut apparaître sous la forme `{{NOM_PERSONNE}} François {{NOM_PERSONNE}}` ; remplacer alors les deux marqueurs par le même nom complet.
+- **Formulaires d'origine** : certains documents sources comportaient des blancs à remplir (pointillés) ; ils ont été convertis en champs lorsque le contexte le permettait (`Le {{DATE}} à 15 heures`), sinon conservés tels quels.
 - Les documents d'origine (2000-2007) ne sont plus présents dans le dépôt ; ils restent consultables dans l'historique Git si nécessaire.

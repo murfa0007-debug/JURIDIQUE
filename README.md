@@ -27,7 +27,7 @@ le modèle adapté à la demande, puis génère le document final en remplaçant
 | Champ | Contenu attendu | Exemple de valeur |
 |---|---|---|
 | {{RAISON_SOCIALE}} | Dénomination sociale | SOCIETE EXEMPLE - SARL |
-| {{NOM_PERSONNE}} | Nom et prénom d'une personne physique | Monsieur Jean DUPONT |
+| {{NOM_PERSONNE}} | Nom et prénom, **sans civilité** (la civilité figure déjà dans le texte) | Jean DUPONT |
 | {{NATIONALITE}} | Nationalité | marocaine |
 | {{DATE_NAISSANCE}} | Date de naissance | 12.05.1975 |
 | {{CIN}} | Numéro de carte d'identité nationale | BE 123456 |
@@ -38,7 +38,7 @@ le modèle adapté à la demande, puis génère le document final en remplaçant
 | {{DATE}} | Date complète | 31 décembre 2024 |
 | {{MOIS_ANNEE}} | Mois et année | juin 2024 |
 | {{EXERCICE}} | Année de l'exercice social | 2023 |
-| {{ANNEE}} | Année | 2024 |
+| {{ANNEE}} | Année | 2024 (après « L'an », écrire en lettres : deux mille vingt-quatre) |
 | {{RC}} | Numéro du registre de commerce | 12345 |
 | {{ICE}} | Identifiant commun de l'entreprise | 001234567000012 |
 | {{IDENTIFIANT_FISCAL}} | Identifiant fiscal | 12345678 |
@@ -88,8 +88,8 @@ type × forme sociale, elles sont suffixées `__v2`, `__v3`, `__v4`
 
 Cette base est issue de la consolidation d'un fonds d'archives juridiques de
 8 589 fichiers produits entre 2000 et 2007. Les documents répétitifs ont été
-regroupés : **5065 documents d'origine** ont été ramenés à
-**318 modèles**. Les informations propres aux sociétés et aux personnes
+regroupés : **5108 documents d'origine** ont été ramenés à
+**316 modèles**. Les informations propres aux sociétés et aux personnes
 (dénominations, noms, adresses, identifiants, montants, dates) ont été remplacées
 par des champs. Une vérification automatique confirme qu'aucun nom de société,
 de personne ou de cabinet ne subsiste dans les modèles.

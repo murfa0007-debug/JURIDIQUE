@@ -1,49 +1,49 @@
 # État de la base de modèles juridiques
 
-**318 modèles** · issus de la consolidation de **5065 documents** du fonds d'origine (8 589 fichiers, 2000-2007)
+**316 modèles** · issus de la consolidation de **5108 documents** du fonds d'origine (8 589 fichiers, 2000-2007)
 
 ## 1. Répartition par famille
 
 | Famille | Modèles | Part |
 |---|---:|---:|
-| Assemblées générales et conseils (`01_Assemblees_generales`) | 74 | 23 % |
-| Constitution et statuts (`02_Constitution_et_statuts`) | 25 | 8 % |
+| Assemblées générales et conseils (`01_Assemblees_generales`) | 69 | 22 % |
+| Constitution et statuts (`02_Constitution_et_statuts`) | 26 | 8 % |
 | Capital (`03_Capital`) | 23 | 7 % |
 | Cessions et transmissions (`04_Cessions_et_transmissions`) | 12 | 4 % |
-| Modifications statutaires (`05_Modifications_statutaires`) | 8 | 3 % |
-| Dissolution et fusion (`06_Dissolution_et_fusion`) | 18 | 6 % |
-| Formalités (`07_Formalites`) | 31 | 10 % |
+| Modifications statutaires (`05_Modifications_statutaires`) | 7 | 2 % |
+| Dissolution et fusion (`06_Dissolution_et_fusion`) | 19 | 6 % |
+| Formalités (`07_Formalites`) | 33 | 10 % |
 | Contrats (`08_Contrats`) | 26 | 8 % |
-| Courriers et missions (`09_Courriers_et_missions`) | 41 | 13 % |
-| Divers (`10_Divers`) | 60 | 19 % |
-| **Total** | **318** | **100 %** |
+| Courriers et missions (`09_Courriers_et_missions`) | 42 | 13 % |
+| Divers (`10_Divers`) | 59 | 19 % |
+| **Total** | **316** | **100 %** |
 
 ## 2. Répartition par type de document
 
 | Type de document | Modèles | Documents d'origine représentés |
 |---|---:|---:|
-| Autre | 23 | 190 |
-| Nomination / mandat | 22 | 915 |
-| Courrier / lettre | 21 | 288 |
-| Statuts | 21 | 67 |
-| Convocation | 19 | 387 |
-| Proces-verbal AGE | 19 | 274 |
-| Depot legal / publicite | 17 | 295 |
-| Proces-verbal CA | 16 | 162 |
-| Augmentation de capital | 14 | 62 |
-| Declaration de conformite | 14 | 273 |
-| Proces-verbal AGO | 13 | 378 |
-| Procuration / pouvoir | 13 | 321 |
-| Dissolution / liquidation | 12 | 186 |
-| Contrat de domiciliation | 11 | 114 |
-| Acte de cession de parts | 10 | 59 |
-| Attestation | 10 | 166 |
-| Bail | 9 | 24 |
-| Bulletin de souscription | 9 | 60 |
-| Modification statutaire | 8 | 59 |
-| Facture / honoraires | 7 | 479 |
-| Feuille de presence | 7 | 16 |
-| Fusion / scission | 6 | 152 |
+| Autre | 22 | 189 |
+| Courrier / lettre | 22 | 301 |
+| Nomination / mandat | 22 | 903 |
+| Statuts | 22 | 167 |
+| Convocation | 18 | 341 |
+| Depot legal / publicite | 18 | 301 |
+| Proces-verbal CA | 16 | 164 |
+| Declaration de conformite | 15 | 275 |
+| Proces-verbal AGE | 15 | 230 |
+| Augmentation de capital | 14 | 66 |
+| Proces-verbal AGO | 13 | 394 |
+| Procuration / pouvoir | 13 | 324 |
+| Dissolution / liquidation | 12 | 185 |
+| Contrat de domiciliation | 11 | 115 |
+| Acte de cession de parts | 10 | 60 |
+| Attestation | 10 | 168 |
+| Bail | 9 | 26 |
+| Bulletin de souscription | 9 | 66 |
+| Facture / honoraires | 7 | 465 |
+| Feuille de presence | 7 | 18 |
+| Fusion / scission | 7 | 155 |
+| Modification statutaire | 7 | 57 |
 | Annexe / etat | 4 | 4 |
 | Contrat de travail | 4 | 8 |
 | Lettre de mission | 3 | 118 |
@@ -55,12 +55,12 @@
 
 | Forme sociale | Modèles |
 |---|---:|
-| SA | 73 |
+| SA | 72 |
 | SARL | 70 |
-| Forme non precisee | 66 |
-| SCI | 38 |
-| SARL AU | 29 |
-| SNC | 28 |
+| Forme non precisee | 64 |
+| SCI | 40 |
+| SARL AU | 30 |
+| SNC | 26 |
 | SAS | 9 |
 | Association | 3 |
 | GIE | 2 |
@@ -69,41 +69,43 @@
 
 | Champ | Modèles concernés |
 |---|---:|
-| `{{RAISON_SOCIALE}}` | 292 |
-| `{{NOM_PERSONNE}}` | 268 |
-| `{{MONTANT}}` | 247 |
-| `{{ADRESSE_SIEGE}}` | 231 |
-| `{{DATE}}` | 210 |
-| `{{NATIONALITE}}` | 91 |
-| `{{ADRESSE_PERSONNE}}` | 85 |
-| `{{CIN}}` | 66 |
-| `{{CABINET}}` | 64 |
-| `{{RC}}` | 58 |
-| `{{DATE_NAISSANCE}}` | 54 |
-| `{{EXERCICE}}` | 38 |
-| `{{ANNEE}}` | 36 |
-| `{{NUMERO_DEPOT}}` | 29 |
-| `{{NUMERO_FACTURE}}` | 27 |
-| `{{PASSEPORT}}` | 23 |
+| `{{RAISON_SOCIALE}}` | 291 |
+| `{{ADRESSE_SIEGE}}` | 266 |
+| `{{NOM_PERSONNE}}` | 258 |
+| `{{MONTANT}}` | 240 |
+| `{{DATE}}` | 217 |
+| `{{NATIONALITE}}` | 90 |
+| `{{ADRESSE_PERSONNE}}` | 81 |
+| `{{ANNEE}}` | 67 |
+| `{{CABINET}}` | 65 |
+| `{{CIN}}` | 64 |
+| `{{RC}}` | 57 |
+| `{{DATE_NAISSANCE}}` | 55 |
+| `{{EXERCICE}}` | 34 |
+| `{{NUMERO_DEPOT}}` | 32 |
+| `{{PASSEPORT}}` | 26 |
+| `{{NUMERO_FACTURE}}` | 25 |
 | `{{BANQUE}}` | 18 |
 | `{{MOIS_ANNEE}}` | 17 |
 | `{{PATENTE}}` | 7 |
+| `{{RIB}}` | 7 |
 | `{{IDENTIFIANT_FISCAL}}` | 6 |
 | `{{CNSS}}` | 5 |
 | `{{TELEPHONE}}` | 3 |
-| `{{RIB}}` | 3 |
 
 ## 5. Couverture du fonds d'origine
 
 - 8 589 fichiers analysés, 7 393 documents exploitables (le reste étant des fichiers temporaires, des doublons binaires ou des documents vides).
-- **5065 documents** (69 %) sont représentés par un modèle.
+- **5108 documents** (69 %) sont représentés par un modèle.
 - Les documents restants sont des pièces uniques ou trop spécifiques pour constituer un modèle réutilisable (courriers ponctuels, pièces de procédure).
 
 ## 6. Contrôle qualité
 
-- **Vérification automatique** : les 318 modèles ont été analysés à la recherche de toute entité issue du lexique du fonds d'origine — **aucune occurrence détectée**.
-- Aucun numéro de carte d'identité, de passeport, de registre de commerce, aucune adresse, aucun montant ni aucune date d'origine ne subsiste.
-- Les modèles ne contiennent que du texte juridique générique et des champs `{{CHAMP}}`.
+- Recherche automatique des entités du fonds d'origine (noms de sociétés, noms de personnes, cabinets) dans les 316 modèles : **0 modèle(s) en contenant encore** (contrôle du 2026-10-11).
+- Champs de remplissage collés à un mot : **0** ; champs dupliqués adjacents : **0** ; années encore écrites en lettres : **0**.
+- Contrôle de métadonnées : aucun nom d'auteur ni de société dans les propriétés des fichiers `.docx`.
+
+- Contrôle des identifiants (CIN, passeport, registre de commerce) et des adresses : tous remplacés par des champs.
 
 ## 7. Points d'attention
 

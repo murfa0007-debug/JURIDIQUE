@@ -1,319 +1,317 @@
 ﻿Fichier;Famille;Type de document;Forme sociale;Champs a remplir;Nb de documents sources;Volume (car.)
-MODELES/01_Assemblees_generales/Convocation__Forme_non_precisee.docx;01_Assemblees_generales;Convocation;Forme non precisee;ADRESSE_SIEGE, ANNEE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;78;1111
-MODELES/01_Assemblees_generales/Convocation__Forme_non_precisee__v2.docx;01_Assemblees_generales;Convocation;Forme non precisee;ADRESSE_SIEGE, ANNEE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;68;1045
-MODELES/01_Assemblees_generales/Convocation__Forme_non_precisee__v3.docx;01_Assemblees_generales;Convocation;Forme non precisee;ADRESSE_SIEGE, DATE, MOIS_ANNEE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;67;951
-MODELES/01_Assemblees_generales/Convocation__Forme_non_precisee__v4.docx;01_Assemblees_generales;Convocation;Forme non precisee;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;42;1229
-MODELES/01_Assemblees_generales/Convocation__SA.docx;01_Assemblees_generales;Convocation;SA;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;6;1415
-MODELES/01_Assemblees_generales/Convocation__SA__v2.docx;01_Assemblees_generales;Convocation;SA;ADRESSE_SIEGE, CABINET, DATE, MONTANT, RAISON_SOCIALE;4;6358
-MODELES/01_Assemblees_generales/Convocation__SA__v3.docx;01_Assemblees_generales;Convocation;SA;DATE, EXERCICE, NOM_PERSONNE, RAISON_SOCIALE;3;617
-MODELES/01_Assemblees_generales/Convocation__SA__v4.docx;01_Assemblees_generales;Convocation;SA;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;2;6359
-MODELES/01_Assemblees_generales/Convocation__SARL.docx;01_Assemblees_generales;Convocation;SARL;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;9;8158
-MODELES/01_Assemblees_generales/Convocation__SARL__v2.docx;01_Assemblees_generales;Convocation;SARL;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;9;1048
-MODELES/01_Assemblees_generales/Convocation__SARL__v3.docx;01_Assemblees_generales;Convocation;SARL;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;7;7338
-MODELES/01_Assemblees_generales/Convocation__SARL__v4.docx;01_Assemblees_generales;Convocation;SARL;ADRESSE_SIEGE, CABINET, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;5;1191
-MODELES/01_Assemblees_generales/Convocation__SAS.docx;01_Assemblees_generales;Convocation;SAS;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;1;1164
-MODELES/01_Assemblees_generales/Convocation__SCI.docx;01_Assemblees_generales;Convocation;SCI;ADRESSE_SIEGE, ANNEE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;21;6482
-MODELES/01_Assemblees_generales/Convocation__SCI__v2.docx;01_Assemblees_generales;Convocation;SCI;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;8;3026
-MODELES/01_Assemblees_generales/Convocation__SCI__v3.docx;01_Assemblees_generales;Convocation;SCI;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;3;6054
-MODELES/01_Assemblees_generales/Convocation__SCI__v4.docx;01_Assemblees_generales;Convocation;SCI;ADRESSE_PERSONNE, ADRESSE_SIEGE, DATE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;2;50042
-MODELES/01_Assemblees_generales/Convocation__SNC.docx;01_Assemblees_generales;Convocation;SNC;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;50;3416
-MODELES/01_Assemblees_generales/Convocation__SNC__v2.docx;01_Assemblees_generales;Convocation;SNC;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;2;3438
-MODELES/01_Assemblees_generales/Feuille_de_presence__SA.docx;01_Assemblees_generales;Feuille de presence;SA;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;2;865
+MODELES/01_Assemblees_generales/Convocation__Forme_non_precisee.docx;01_Assemblees_generales;Convocation;Forme non precisee;ADRESSE_SIEGE, ANNEE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;85;1090
+MODELES/01_Assemblees_generales/Convocation__Forme_non_precisee__v2.docx;01_Assemblees_generales;Convocation;Forme non precisee;ADRESSE_SIEGE, ANNEE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;82;1017
+MODELES/01_Assemblees_generales/Convocation__Forme_non_precisee__v3.docx;01_Assemblees_generales;Convocation;Forme non precisee;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;50;969
+MODELES/01_Assemblees_generales/Convocation__Forme_non_precisee__v4.docx;01_Assemblees_generales;Convocation;Forme non precisee;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;40;1053
+MODELES/01_Assemblees_generales/Convocation__SA.docx;01_Assemblees_generales;Convocation;SA;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;7;1392
+MODELES/01_Assemblees_generales/Convocation__SA__v2.docx;01_Assemblees_generales;Convocation;SA;ADRESSE_SIEGE, ANNEE, CABINET, DATE, MONTANT, RAISON_SOCIALE;4;6342
+MODELES/01_Assemblees_generales/Convocation__SA__v3.docx;01_Assemblees_generales;Convocation;SA;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;3;967
+MODELES/01_Assemblees_generales/Convocation__SA__v4.docx;01_Assemblees_generales;Convocation;SA;ADRESSE_SIEGE, DATE, EXERCICE, NOM_PERSONNE, RAISON_SOCIALE;3;589
+MODELES/01_Assemblees_generales/Convocation__SARL.docx;01_Assemblees_generales;Convocation;SARL;ADRESSE_SIEGE, ANNEE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;10;8145
+MODELES/01_Assemblees_generales/Convocation__SARL__v2.docx;01_Assemblees_generales;Convocation;SARL;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;7;1270
+MODELES/01_Assemblees_generales/Convocation__SARL__v3.docx;01_Assemblees_generales;Convocation;SARL;ADRESSE_SIEGE, ANNEE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;6;6539
+MODELES/01_Assemblees_generales/Convocation__SARL__v4.docx;01_Assemblees_generales;Convocation;SARL;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;6;998
+MODELES/01_Assemblees_generales/Convocation__SAS.docx;01_Assemblees_generales;Convocation;SAS;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;1;1199
+MODELES/01_Assemblees_generales/Convocation__SCI.docx;01_Assemblees_generales;Convocation;SCI;ADRESSE_SIEGE, ANNEE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;21;7617
+MODELES/01_Assemblees_generales/Convocation__SCI__v2.docx;01_Assemblees_generales;Convocation;SCI;ADRESSE_SIEGE, ANNEE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, DATE;8;3008
+MODELES/01_Assemblees_generales/Convocation__SCI__v3.docx;01_Assemblees_generales;Convocation;SCI;ADRESSE_SIEGE, ANNEE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, DATE;3;5943
+MODELES/01_Assemblees_generales/Convocation__SCI__v4.docx;01_Assemblees_generales;Convocation;SCI;ADRESSE_SIEGE, ANNEE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;3;5765
+MODELES/01_Assemblees_generales/Convocation__SNC.docx;01_Assemblees_generales;Convocation;SNC;ADRESSE_SIEGE, ANNEE, CABINET, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC, DATE;2;3332
+MODELES/01_Assemblees_generales/Feuille_de_presence__SA.docx;01_Assemblees_generales;Feuille de presence;SA;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;2;827
 MODELES/01_Assemblees_generales/Feuille_de_presence__SARL.docx;01_Assemblees_generales;Feuille de presence;SARL;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE;5;637
-MODELES/01_Assemblees_generales/Feuille_de_presence__SARL__v2.docx;01_Assemblees_generales;Feuille de presence;SARL;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;3;777
-MODELES/01_Assemblees_generales/Feuille_de_presence__SARL__v3.docx;01_Assemblees_generales;Feuille de presence;SARL;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;2;746
+MODELES/01_Assemblees_generales/Feuille_de_presence__SARL__v2.docx;01_Assemblees_generales;Feuille de presence;SARL;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;4;617
+MODELES/01_Assemblees_generales/Feuille_de_presence__SARL__v3.docx;01_Assemblees_generales;Feuille de presence;SARL;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;3;777
 MODELES/01_Assemblees_generales/Feuille_de_presence__SARL__v4.docx;01_Assemblees_generales;Feuille de presence;SARL;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;2;594
 MODELES/01_Assemblees_generales/Feuille_de_presence__SARL_AU.docx;01_Assemblees_generales;Feuille de presence;SARL AU;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;1;924
 MODELES/01_Assemblees_generales/Feuille_de_presence__SNC.docx;01_Assemblees_generales;Feuille de presence;SNC;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;1;753
-MODELES/01_Assemblees_generales/Proces_verbal_AGE__Forme_non_precisee.docx;01_Assemblees_generales;Proces-verbal AGE;Forme non precisee;ADRESSE_SIEGE, CABINET, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;3;8284
-MODELES/01_Assemblees_generales/Proces_verbal_AGE__Forme_non_precisee__v2.docx;01_Assemblees_generales;Proces-verbal AGE;Forme non precisee;ADRESSE_SIEGE, CABINET, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;3;1626
-MODELES/01_Assemblees_generales/Proces_verbal_AGE__Forme_non_precisee__v3.docx;01_Assemblees_generales;Proces-verbal AGE;Forme non precisee;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE;2;2645
-MODELES/01_Assemblees_generales/Proces_verbal_AGE__Forme_non_precisee__v4.docx;01_Assemblees_generales;Proces-verbal AGE;Forme non precisee;ADRESSE_PERSONNE, CIN, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;2;3203
-MODELES/01_Assemblees_generales/Proces_verbal_AGE__SA.docx;01_Assemblees_generales;Proces-verbal AGE;SA;ADRESSE_SIEGE, CABINET, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;8;1777
-MODELES/01_Assemblees_generales/Proces_verbal_AGE__SA__v2.docx;01_Assemblees_generales;Proces-verbal AGE;SA;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;5;2338
-MODELES/01_Assemblees_generales/Proces_verbal_AGE__SA__v3.docx;01_Assemblees_generales;Proces-verbal AGE;SA;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;4;8421
-MODELES/01_Assemblees_generales/Proces_verbal_AGE__SA__v4.docx;01_Assemblees_generales;Proces-verbal AGE;SA;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;4;6838
-MODELES/01_Assemblees_generales/Proces_verbal_AGE__SARL.docx;01_Assemblees_generales;Proces-verbal AGE;SARL;ADRESSE_SIEGE, CABINET, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;33;1569
-MODELES/01_Assemblees_generales/Proces_verbal_AGE__SARL__v2.docx;01_Assemblees_generales;Proces-verbal AGE;SARL;ADRESSE_SIEGE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE, RC;27;1464
-MODELES/01_Assemblees_generales/Proces_verbal_AGE__SARL__v3.docx;01_Assemblees_generales;Proces-verbal AGE;SARL;ADRESSE_SIEGE, ANNEE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;23;1437
-MODELES/01_Assemblees_generales/Proces_verbal_AGE__SARL__v4.docx;01_Assemblees_generales;Proces-verbal AGE;SARL;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;6;1447
+MODELES/01_Assemblees_generales/Proces_verbal_AGE__Forme_non_precisee.docx;01_Assemblees_generales;Proces-verbal AGE;Forme non precisee;ADRESSE_SIEGE, CABINET, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;3;1443
+MODELES/01_Assemblees_generales/Proces_verbal_AGE__Forme_non_precisee__v2.docx;01_Assemblees_generales;Proces-verbal AGE;Forme non precisee;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE;2;2585
+MODELES/01_Assemblees_generales/Proces_verbal_AGE__SA.docx;01_Assemblees_generales;Proces-verbal AGE;SA;ADRESSE_SIEGE, CABINET, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;8;1755
+MODELES/01_Assemblees_generales/Proces_verbal_AGE__SA__v2.docx;01_Assemblees_generales;Proces-verbal AGE;SA;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;5;2329
+MODELES/01_Assemblees_generales/Proces_verbal_AGE__SA__v3.docx;01_Assemblees_generales;Proces-verbal AGE;SA;ADRESSE_SIEGE, ANNEE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, DATE;4;8284
+MODELES/01_Assemblees_generales/Proces_verbal_AGE__SA__v4.docx;01_Assemblees_generales;Proces-verbal AGE;SA;ADRESSE_SIEGE, ANNEE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, DATE;4;6740
+MODELES/01_Assemblees_generales/Proces_verbal_AGE__SARL.docx;01_Assemblees_generales;Proces-verbal AGE;SARL;ADRESSE_SIEGE, CABINET, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;45;1573
+MODELES/01_Assemblees_generales/Proces_verbal_AGE__SARL__v2.docx;01_Assemblees_generales;Proces-verbal AGE;SARL;ADRESSE_SIEGE, CABINET, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE, RC;22;1496
+MODELES/01_Assemblees_generales/Proces_verbal_AGE__SARL__v3.docx;01_Assemblees_generales;Proces-verbal AGE;SARL;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;19;1651
+MODELES/01_Assemblees_generales/Proces_verbal_AGE__SARL__v4.docx;01_Assemblees_generales;Proces-verbal AGE;SARL;ADRESSE_SIEGE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE, RC;7;1438
 MODELES/01_Assemblees_generales/Proces_verbal_AGE__SARL_AU.docx;01_Assemblees_generales;Proces-verbal AGE;SARL AU;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;3;910
-MODELES/01_Assemblees_generales/Proces_verbal_AGE__SCI.docx;01_Assemblees_generales;Proces-verbal AGE;SCI;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;12;1508
-MODELES/01_Assemblees_generales/Proces_verbal_AGE__SCI__v2.docx;01_Assemblees_generales;Proces-verbal AGE;SCI;ADRESSE_SIEGE, DATE, NOM_PERSONNE, RAISON_SOCIALE;2;723
-MODELES/01_Assemblees_generales/Proces_verbal_AGE__SNC.docx;01_Assemblees_generales;Proces-verbal AGE;SNC;ADRESSE_SIEGE, CABINET, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;85;1415
-MODELES/01_Assemblees_generales/Proces_verbal_AGE__SNC__v2.docx;01_Assemblees_generales;Proces-verbal AGE;SNC;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;33;3414
-MODELES/01_Assemblees_generales/Proces_verbal_AGE__SNC__v3.docx;01_Assemblees_generales;Proces-verbal AGE;SNC;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;10;3456
-MODELES/01_Assemblees_generales/Proces_verbal_AGE__SNC__v4.docx;01_Assemblees_generales;Proces-verbal AGE;SNC;ADRESSE_SIEGE, CABINET, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;9;2538
-MODELES/01_Assemblees_generales/Proces_verbal_AGO__SA.docx;01_Assemblees_generales;Proces-verbal AGO;SA;ADRESSE_SIEGE, ANNEE, CABINET, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;8;7125
-MODELES/01_Assemblees_generales/Proces_verbal_AGO__SA__v2.docx;01_Assemblees_generales;Proces-verbal AGO;SA;ADRESSE_SIEGE, ANNEE, CABINET, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;8;9779
-MODELES/01_Assemblees_generales/Proces_verbal_AGO__SA__v3.docx;01_Assemblees_generales;Proces-verbal AGO;SA;ADRESSE_SIEGE, ANNEE, CABINET, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;7;7059
-MODELES/01_Assemblees_generales/Proces_verbal_AGO__SA__v4.docx;01_Assemblees_generales;Proces-verbal AGO;SA;ADRESSE_SIEGE, ANNEE, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;5;5739
-MODELES/01_Assemblees_generales/Proces_verbal_AGO__SARL.docx;01_Assemblees_generales;Proces-verbal AGO;SARL;ADRESSE_SIEGE, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;21;4467
-MODELES/01_Assemblees_generales/Proces_verbal_AGO__SARL__v2.docx;01_Assemblees_generales;Proces-verbal AGO;SARL;ADRESSE_SIEGE, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;21;4592
-MODELES/01_Assemblees_generales/Proces_verbal_AGO__SARL__v3.docx;01_Assemblees_generales;Proces-verbal AGO;SARL;ADRESSE_SIEGE, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;19;4623
-MODELES/01_Assemblees_generales/Proces_verbal_AGO__SARL__v4.docx;01_Assemblees_generales;Proces-verbal AGO;SARL;ADRESSE_SIEGE, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;18;5786
+MODELES/01_Assemblees_generales/Proces_verbal_AGE__SCI.docx;01_Assemblees_generales;Proces-verbal AGE;SCI;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;12;1451
+MODELES/01_Assemblees_generales/Proces_verbal_AGE__SCI__v2.docx;01_Assemblees_generales;Proces-verbal AGE;SCI;ADRESSE_SIEGE, DATE, RAISON_SOCIALE;2;662
+MODELES/01_Assemblees_generales/Proces_verbal_AGE__SNC.docx;01_Assemblees_generales;Proces-verbal AGE;SNC;ADRESSE_SIEGE, CABINET, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;85;1419
+MODELES/01_Assemblees_generales/Proces_verbal_AGE__SNC__v2.docx;01_Assemblees_generales;Proces-verbal AGE;SNC;ADRESSE_SIEGE, ANNEE, CABINET, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC, DATE;9;2420
+MODELES/01_Assemblees_generales/Proces_verbal_AGO__SA.docx;01_Assemblees_generales;Proces-verbal AGO;SA;ADRESSE_SIEGE, ANNEE, CABINET, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;9;9634
+MODELES/01_Assemblees_generales/Proces_verbal_AGO__SA__v2.docx;01_Assemblees_generales;Proces-verbal AGO;SA;ADRESSE_SIEGE, ANNEE, CABINET, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;8;7241
+MODELES/01_Assemblees_generales/Proces_verbal_AGO__SA__v3.docx;01_Assemblees_generales;Proces-verbal AGO;SA;ADRESSE_SIEGE, ANNEE, CABINET, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;7;6821
+MODELES/01_Assemblees_generales/Proces_verbal_AGO__SA__v4.docx;01_Assemblees_generales;Proces-verbal AGO;SA;ADRESSE_SIEGE, ANNEE, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;5;5643
+MODELES/01_Assemblees_generales/Proces_verbal_AGO__SARL.docx;01_Assemblees_generales;Proces-verbal AGO;SARL;ADRESSE_SIEGE, ANNEE, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;27;5535
+MODELES/01_Assemblees_generales/Proces_verbal_AGO__SARL__v2.docx;01_Assemblees_generales;Proces-verbal AGO;SARL;ADRESSE_SIEGE, ANNEE, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;25;4414
+MODELES/01_Assemblees_generales/Proces_verbal_AGO__SARL__v3.docx;01_Assemblees_generales;Proces-verbal AGO;SARL;ADRESSE_SIEGE, ANNEE, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;23;4441
+MODELES/01_Assemblees_generales/Proces_verbal_AGO__SARL__v4.docx;01_Assemblees_generales;Proces-verbal AGO;SARL;ADRESSE_SIEGE, ANNEE, DATE, EXERCICE, MOIS_ANNEE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;19;4740
 MODELES/01_Assemblees_generales/Proces_verbal_AGO__SARL_AU.docx;01_Assemblees_generales;Proces-verbal AGO;SARL AU;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;2;909
-MODELES/01_Assemblees_generales/Proces_verbal_AGO__SAS.docx;01_Assemblees_generales;Proces-verbal AGO;SAS;ADRESSE_SIEGE, DATE, EXERCICE, MOIS_ANNEE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;2;5514
-MODELES/01_Assemblees_generales/Proces_verbal_AGO__SCI.docx;01_Assemblees_generales;Proces-verbal AGO;SCI;ADRESSE_SIEGE, ANNEE, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;1;6218
-MODELES/01_Assemblees_generales/Proces_verbal_AGO__SNC.docx;01_Assemblees_generales;Proces-verbal AGO;SNC;ADRESSE_SIEGE, ANNEE, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;149;3559
-MODELES/01_Assemblees_generales/Proces_verbal_AGO__SNC__v2.docx;01_Assemblees_generales;Proces-verbal AGO;SNC;ADRESSE_SIEGE, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;117;3689
-MODELES/01_Assemblees_generales/Proces_verbal_CA__Forme_non_precisee.docx;01_Assemblees_generales;Proces-verbal CA;Forme non precisee;ADRESSE_SIEGE, ANNEE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;35;1346
-MODELES/01_Assemblees_generales/Proces_verbal_CA__Forme_non_precisee__v2.docx;01_Assemblees_generales;Proces-verbal CA;Forme non precisee;ADRESSE_SIEGE, CABINET, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;30;1236
-MODELES/01_Assemblees_generales/Proces_verbal_CA__Forme_non_precisee__v3.docx;01_Assemblees_generales;Proces-verbal CA;Forme non precisee;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;25;1002
-MODELES/01_Assemblees_generales/Proces_verbal_CA__Forme_non_precisee__v4.docx;01_Assemblees_generales;Proces-verbal CA;Forme non precisee;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;17;1154
-MODELES/01_Assemblees_generales/Proces_verbal_CA__GIE.docx;01_Assemblees_generales;Proces-verbal CA;GIE;ADRESSE_SIEGE, DATE, NATIONALITE, NOM_PERSONNE;1;34644
-MODELES/01_Assemblees_generales/Proces_verbal_CA__SA.docx;01_Assemblees_generales;Proces-verbal CA;SA;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;13;1006
-MODELES/01_Assemblees_generales/Proces_verbal_CA__SA__v2.docx;01_Assemblees_generales;Proces-verbal CA;SA;ADRESSE_SIEGE, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;9;4424
-MODELES/01_Assemblees_generales/Proces_verbal_CA__SA__v3.docx;01_Assemblees_generales;Proces-verbal CA;SA;ADRESSE_SIEGE, ANNEE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;7;8237
-MODELES/01_Assemblees_generales/Proces_verbal_CA__SA__v4.docx;01_Assemblees_generales;Proces-verbal CA;SA;ADRESSE_SIEGE, CIN, DATE, NOM_PERSONNE, RAISON_SOCIALE;7;926
-MODELES/01_Assemblees_generales/Proces_verbal_CA__SARL.docx;01_Assemblees_generales;Proces-verbal CA;SARL;ADRESSE_SIEGE, CABINET, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;4;1354
-MODELES/01_Assemblees_generales/Proces_verbal_CA__SARL__v2.docx;01_Assemblees_generales;Proces-verbal CA;SARL;ADRESSE_SIEGE, CABINET, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;3;1109
-MODELES/01_Assemblees_generales/Proces_verbal_CA__SARL__v3.docx;01_Assemblees_generales;Proces-verbal CA;SARL;ANNEE, DATE, EXERCICE, NOM_PERSONNE, RAISON_SOCIALE;2;2316
-MODELES/01_Assemblees_generales/Proces_verbal_CA__SARL__v4.docx;01_Assemblees_generales;Proces-verbal CA;SARL;ADRESSE_SIEGE, CABINET, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;2;1088
-MODELES/01_Assemblees_generales/Proces_verbal_CA__SAS.docx;01_Assemblees_generales;Proces-verbal CA;SAS;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;3;1276
-MODELES/01_Assemblees_generales/Proces_verbal_CA__SAS__v2.docx;01_Assemblees_generales;Proces-verbal CA;SAS;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;2;1233
+MODELES/01_Assemblees_generales/Proces_verbal_AGO__SAS.docx;01_Assemblees_generales;Proces-verbal AGO;SAS;ADRESSE_SIEGE, ANNEE, DATE, EXERCICE, MOIS_ANNEE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;2;5331
+MODELES/01_Assemblees_generales/Proces_verbal_AGO__SCI.docx;01_Assemblees_generales;Proces-verbal AGO;SCI;ADRESSE_SIEGE, ANNEE, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;1;6149
+MODELES/01_Assemblees_generales/Proces_verbal_AGO__SNC.docx;01_Assemblees_generales;Proces-verbal AGO;SNC;ADRESSE_SIEGE, ANNEE, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;163;3665
+MODELES/01_Assemblees_generales/Proces_verbal_AGO__SNC__v2.docx;01_Assemblees_generales;Proces-verbal AGO;SNC;ADRESSE_SIEGE, ANNEE, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;103;3695
+MODELES/01_Assemblees_generales/Proces_verbal_CA__Forme_non_precisee.docx;01_Assemblees_generales;Proces-verbal CA;Forme non precisee;ADRESSE_SIEGE, ANNEE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;35;1326
+MODELES/01_Assemblees_generales/Proces_verbal_CA__Forme_non_precisee__v2.docx;01_Assemblees_generales;Proces-verbal CA;Forme non precisee;ADRESSE_SIEGE, CABINET, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;34;1228
+MODELES/01_Assemblees_generales/Proces_verbal_CA__Forme_non_precisee__v3.docx;01_Assemblees_generales;Proces-verbal CA;Forme non precisee;ADRESSE_SIEGE, DATE, MOIS_ANNEE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;22;1244
+MODELES/01_Assemblees_generales/Proces_verbal_CA__Forme_non_precisee__v4.docx;01_Assemblees_generales;Proces-verbal CA;Forme non precisee;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;16;1306
+MODELES/01_Assemblees_generales/Proces_verbal_CA__GIE.docx;01_Assemblees_generales;Proces-verbal CA;GIE;ADRESSE_SIEGE, DATE, NATIONALITE, NOM_PERSONNE;1;34606
+MODELES/01_Assemblees_generales/Proces_verbal_CA__SA.docx;01_Assemblees_generales;Proces-verbal CA;SA;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;13;1013
+MODELES/01_Assemblees_generales/Proces_verbal_CA__SA__v2.docx;01_Assemblees_generales;Proces-verbal CA;SA;ADRESSE_SIEGE, ANNEE, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;9;4329
+MODELES/01_Assemblees_generales/Proces_verbal_CA__SA__v3.docx;01_Assemblees_generales;Proces-verbal CA;SA;ADRESSE_SIEGE, ANNEE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;7;8041
+MODELES/01_Assemblees_generales/Proces_verbal_CA__SA__v4.docx;01_Assemblees_generales;Proces-verbal CA;SA;ADRESSE_SIEGE, CIN, DATE, NOM_PERSONNE, RAISON_SOCIALE;7;914
+MODELES/01_Assemblees_generales/Proces_verbal_CA__SARL.docx;01_Assemblees_generales;Proces-verbal CA;SARL;ADRESSE_SIEGE, CABINET, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;5;1292
+MODELES/01_Assemblees_generales/Proces_verbal_CA__SARL__v2.docx;01_Assemblees_generales;Proces-verbal CA;SARL;ADRESSE_SIEGE, CABINET, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;3;1222
+MODELES/01_Assemblees_generales/Proces_verbal_CA__SARL__v3.docx;01_Assemblees_generales;Proces-verbal CA;SARL;ADRESSE_SIEGE, CABINET, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;3;1032
+MODELES/01_Assemblees_generales/Proces_verbal_CA__SARL__v4.docx;01_Assemblees_generales;Proces-verbal CA;SARL;ANNEE, DATE, EXERCICE, NOM_PERSONNE, RAISON_SOCIALE;2;2316
+MODELES/01_Assemblees_generales/Proces_verbal_CA__SAS.docx;01_Assemblees_generales;Proces-verbal CA;SAS;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;3;1277
+MODELES/01_Assemblees_generales/Proces_verbal_CA__SAS__v2.docx;01_Assemblees_generales;Proces-verbal CA;SAS;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;2;1235
 MODELES/01_Assemblees_generales/Proces_verbal_CA__SCI.docx;01_Assemblees_generales;Proces-verbal CA;SCI;CABINET, DATE, NOM_PERSONNE, RAISON_SOCIALE;2;1486
 MODELES/02_Constitution_et_statuts/Annexe_etat__SA.docx;02_Constitution_et_statuts;Annexe / etat;SA;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;1;3436
 MODELES/02_Constitution_et_statuts/Annexe_etat__SARL.docx;02_Constitution_et_statuts;Annexe / etat;SARL;MONTANT, NOM_PERSONNE, RAISON_SOCIALE;1;2335
-MODELES/02_Constitution_et_statuts/Annexe_etat__SARL_AU.docx;02_Constitution_et_statuts;Annexe / etat;SARL AU;ADRESSE_SIEGE, CABINET, DATE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_FACTURE, RAISON_SOCIALE, TELEPHONE;1;39538
+MODELES/02_Constitution_et_statuts/Annexe_etat__SARL_AU.docx;02_Constitution_et_statuts;Annexe / etat;SARL AU;ADRESSE_SIEGE, CABINET, DATE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_FACTURE, RAISON_SOCIALE, TELEPHONE;1;39323
 MODELES/02_Constitution_et_statuts/Annexe_etat__SCI.docx;02_Constitution_et_statuts;Annexe / etat;SCI;DATE, MOIS_ANNEE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;1;3997
-MODELES/02_Constitution_et_statuts/Statuts__Forme_non_precisee.docx;02_Constitution_et_statuts;Statuts;Forme non precisee;CABINET, DATE, MONTANT, NUMERO_FACTURE, RAISON_SOCIALE;2;942
-MODELES/02_Constitution_et_statuts/Statuts__Forme_non_precisee__v2.docx;02_Constitution_et_statuts;Statuts;Forme non precisee;DATE, NUMERO_FACTURE, RAISON_SOCIALE;2;972
-MODELES/02_Constitution_et_statuts/Statuts__Forme_non_precisee__v3.docx;02_Constitution_et_statuts;Statuts;Forme non precisee;ADRESSE_SIEGE, CABINET, DATE, MONTANT, NUMERO_FACTURE, RAISON_SOCIALE;2;944
-MODELES/02_Constitution_et_statuts/Statuts__SA.docx;02_Constitution_et_statuts;Statuts;SA;ADRESSE_PERSONNE, ADRESSE_SIEGE, BANQUE, CABINET, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;5;90151
-MODELES/02_Constitution_et_statuts/Statuts__SA__v2.docx;02_Constitution_et_statuts;Statuts;SA;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;3;7691
-MODELES/02_Constitution_et_statuts/Statuts__SA__v3.docx;02_Constitution_et_statuts;Statuts;SA;ADRESSE_PERSONNE, ADRESSE_SIEGE, BANQUE, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, PASSEPORT, RAISON_SOCIALE;2;41824
-MODELES/02_Constitution_et_statuts/Statuts__SA__v4.docx;02_Constitution_et_statuts;Statuts;SA;ADRESSE_PERSONNE, ADRESSE_SIEGE, BANQUE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE;2;39407
-MODELES/02_Constitution_et_statuts/Statuts__SARL.docx;02_Constitution_et_statuts;Statuts;SARL;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE;10;39867
-MODELES/02_Constitution_et_statuts/Statuts__SARL__v2.docx;02_Constitution_et_statuts;Statuts;SARL;ADRESSE_PERSONNE, ADRESSE_SIEGE, BANQUE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, PASSEPORT, RAISON_SOCIALE;6;41341
-MODELES/02_Constitution_et_statuts/Statuts__SARL__v3.docx;02_Constitution_et_statuts;Statuts;SARL;DATE, EXERCICE, MONTANT, NOM_PERSONNE;4;2507
-MODELES/02_Constitution_et_statuts/Statuts__SARL__v4.docx;02_Constitution_et_statuts;Statuts;SARL;ADRESSE_PERSONNE, ADRESSE_SIEGE, BANQUE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE;3;39975
-MODELES/02_Constitution_et_statuts/Statuts__SARL_AU.docx;02_Constitution_et_statuts;Statuts;SARL AU;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_FACTURE, RAISON_SOCIALE;4;35841
-MODELES/02_Constitution_et_statuts/Statuts__SARL_AU__v2.docx;02_Constitution_et_statuts;Statuts;SARL AU;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, NUMERO_DEPOT, NUMERO_FACTURE, RAISON_SOCIALE;3;41525
-MODELES/02_Constitution_et_statuts/Statuts__SARL_AU__v3.docx;02_Constitution_et_statuts;Statuts;SARL AU;ADRESSE_PERSONNE, ADRESSE_SIEGE, BANQUE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;3;3390
-MODELES/02_Constitution_et_statuts/Statuts__SARL_AU__v4.docx;02_Constitution_et_statuts;Statuts;SARL AU;ADRESSE_PERSONNE, ADRESSE_SIEGE, BANQUE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;2;21940
-MODELES/02_Constitution_et_statuts/Statuts__SAS.docx;02_Constitution_et_statuts;Statuts;SAS;ADRESSE_SIEGE, ANNEE, DATE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;1;73217
-MODELES/02_Constitution_et_statuts/Statuts__SCI.docx;02_Constitution_et_statuts;Statuts;SCI;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_FACTURE, RAISON_SOCIALE;4;20174
-MODELES/02_Constitution_et_statuts/Statuts__SCI__v2.docx;02_Constitution_et_statuts;Statuts;SCI;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_FACTURE, RAISON_SOCIALE;4;19178
-MODELES/02_Constitution_et_statuts/Statuts__SCI__v3.docx;02_Constitution_et_statuts;Statuts;SCI;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_FACTURE, RAISON_SOCIALE;2;20243
-MODELES/02_Constitution_et_statuts/Statuts__SCI__v4.docx;02_Constitution_et_statuts;Statuts;SCI;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_FACTURE, RAISON_SOCIALE;2;19080
-MODELES/02_Constitution_et_statuts/Statuts__SNC.docx;02_Constitution_et_statuts;Statuts;SNC;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;1;844
-MODELES/03_Capital/Augmentation_de_capital__Forme_non_precisee.docx;03_Capital;Augmentation de capital;Forme non precisee;ADRESSE_SIEGE, CABINET, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;8;1168
-MODELES/03_Capital/Augmentation_de_capital__Forme_non_precisee__v2.docx;03_Capital;Augmentation de capital;Forme non precisee;ADRESSE_SIEGE, MONTANT, RAISON_SOCIALE;6;1360
-MODELES/03_Capital/Augmentation_de_capital__Forme_non_precisee__v3.docx;03_Capital;Augmentation de capital;Forme non precisee;DATE, MOIS_ANNEE, MONTANT, NOM_PERSONNE, NUMERO_FACTURE, RAISON_SOCIALE;5;1168
-MODELES/03_Capital/Augmentation_de_capital__Forme_non_precisee__v4.docx;03_Capital;Augmentation de capital;Forme non precisee;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;4;675
-MODELES/03_Capital/Augmentation_de_capital__SA.docx;03_Capital;Augmentation de capital;SA;ADRESSE_SIEGE, CABINET, MONTANT, RAISON_SOCIALE;5;1534
-MODELES/03_Capital/Augmentation_de_capital__SA__v2.docx;03_Capital;Augmentation de capital;SA;DATE, MONTANT, RAISON_SOCIALE;3;507
-MODELES/03_Capital/Augmentation_de_capital__SA__v3.docx;03_Capital;Augmentation de capital;SA;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE;2;39472
-MODELES/03_Capital/Augmentation_de_capital__SA__v4.docx;03_Capital;Augmentation de capital;SA;ADRESSE_SIEGE, DATE, MONTANT, NATIONALITE, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE, TELEPHONE;2;8877
-MODELES/03_Capital/Augmentation_de_capital__SARL.docx;03_Capital;Augmentation de capital;SARL;DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;16;560
-MODELES/03_Capital/Augmentation_de_capital__SARL__v2.docx;03_Capital;Augmentation de capital;SARL;ADRESSE_SIEGE, DATE, MONTANT, RAISON_SOCIALE;3;1102
-MODELES/03_Capital/Augmentation_de_capital__SARL__v3.docx;03_Capital;Augmentation de capital;SARL;ADRESSE_SIEGE, CABINET, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;3;1053
-MODELES/03_Capital/Augmentation_de_capital__SARL__v4.docx;03_Capital;Augmentation de capital;SARL;ADRESSE_SIEGE, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;2;1841
-MODELES/03_Capital/Augmentation_de_capital__SARL_AU.docx;03_Capital;Augmentation de capital;SARL AU;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;1;3607
-MODELES/03_Capital/Augmentation_de_capital__SCI.docx;03_Capital;Augmentation de capital;SCI;ADRESSE_SIEGE, CABINET, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;2;3861
-MODELES/03_Capital/Bulletin_de_souscription__Forme_non_precisee.docx;03_Capital;Bulletin de souscription;Forme non precisee;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;2;2805
-MODELES/03_Capital/Bulletin_de_souscription__Forme_non_precisee__v2.docx;03_Capital;Bulletin de souscription;Forme non precisee;CABINET, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;2;2068
+MODELES/02_Constitution_et_statuts/Statuts__Forme_non_precisee.docx;02_Constitution_et_statuts;Statuts;Forme non precisee;ADRESSE_SIEGE, CABINET, DATE, MONTANT, NUMERO_FACTURE, RAISON_SOCIALE;4;992
+MODELES/02_Constitution_et_statuts/Statuts__Forme_non_precisee__v2.docx;02_Constitution_et_statuts;Statuts;Forme non precisee;ADRESSE_SIEGE, ANNEE, CABINET, CIN, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;2;14699
+MODELES/02_Constitution_et_statuts/Statuts__Forme_non_precisee__v3.docx;02_Constitution_et_statuts;Statuts;Forme non precisee;ADRESSE_SIEGE, DATE, NUMERO_FACTURE, RAISON_SOCIALE;2;975
+MODELES/02_Constitution_et_statuts/Statuts__SA.docx;02_Constitution_et_statuts;Statuts;SA;ADRESSE_PERSONNE, ADRESSE_SIEGE, BANQUE, CABINET, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE, RIB;5;89914
+MODELES/02_Constitution_et_statuts/Statuts__SA__v2.docx;02_Constitution_et_statuts;Statuts;SA;ADRESSE_SIEGE, ANNEE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;3;7703
+MODELES/02_Constitution_et_statuts/Statuts__SA__v3.docx;02_Constitution_et_statuts;Statuts;SA;ADRESSE_PERSONNE, ADRESSE_SIEGE, BANQUE, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, PASSEPORT, RAISON_SOCIALE;2;41672
+MODELES/02_Constitution_et_statuts/Statuts__SA__v4.docx;02_Constitution_et_statuts;Statuts;SA;ADRESSE_PERSONNE, ADRESSE_SIEGE, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE;2;39039
+MODELES/02_Constitution_et_statuts/Statuts__SARL.docx;02_Constitution_et_statuts;Statuts;SARL;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE;10;39606
+MODELES/02_Constitution_et_statuts/Statuts__SARL__v2.docx;02_Constitution_et_statuts;Statuts;SARL;ADRESSE_PERSONNE, ADRESSE_SIEGE, BANQUE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, PASSEPORT, RAISON_SOCIALE;6;41102
+MODELES/02_Constitution_et_statuts/Statuts__SARL__v3.docx;02_Constitution_et_statuts;Statuts;SARL;ADRESSE_PERSONNE, ADRESSE_SIEGE, BANQUE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE;4;39620
+MODELES/02_Constitution_et_statuts/Statuts__SARL__v4.docx;02_Constitution_et_statuts;Statuts;SARL;DATE, EXERCICE, MONTANT, NOM_PERSONNE;4;2509
+MODELES/02_Constitution_et_statuts/Statuts__SARL_AU.docx;02_Constitution_et_statuts;Statuts;SARL AU;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_FACTURE, RAISON_SOCIALE;6;35739
+MODELES/02_Constitution_et_statuts/Statuts__SARL_AU__v2.docx;02_Constitution_et_statuts;Statuts;SARL AU;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, NUMERO_DEPOT, NUMERO_FACTURE, RAISON_SOCIALE;3;41510
+MODELES/02_Constitution_et_statuts/Statuts__SARL_AU__v3.docx;02_Constitution_et_statuts;Statuts;SARL AU;ADRESSE_PERSONNE, ADRESSE_SIEGE, BANQUE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;3;21941
+MODELES/02_Constitution_et_statuts/Statuts__SARL_AU__v4.docx;02_Constitution_et_statuts;Statuts;SARL AU;ADRESSE_PERSONNE, ADRESSE_SIEGE, BANQUE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;3;3372
+MODELES/02_Constitution_et_statuts/Statuts__SAS.docx;02_Constitution_et_statuts;Statuts;SAS;ADRESSE_SIEGE, ANNEE, DATE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;1;73345
+MODELES/02_Constitution_et_statuts/Statuts__SCI.docx;02_Constitution_et_statuts;Statuts;SCI;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_FACTURE, RAISON_SOCIALE;8;19191
+MODELES/02_Constitution_et_statuts/Statuts__SCI__v2.docx;02_Constitution_et_statuts;Statuts;SCI;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_FACTURE, RAISON_SOCIALE;2;20164
+MODELES/02_Constitution_et_statuts/Statuts__SCI__v3.docx;02_Constitution_et_statuts;Statuts;SCI;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_FACTURE, RAISON_SOCIALE;2;18993
+MODELES/02_Constitution_et_statuts/Statuts__SCI__v4.docx;02_Constitution_et_statuts;Statuts;SCI;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_FACTURE, PASSEPORT, RAISON_SOCIALE;2;17893
+MODELES/02_Constitution_et_statuts/Statuts__SNC.docx;02_Constitution_et_statuts;Statuts;SNC;ADRESSE_SIEGE, ANNEE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, DATE;83;3441
+MODELES/02_Constitution_et_statuts/Statuts__SNC__v2.docx;02_Constitution_et_statuts;Statuts;SNC;ADRESSE_SIEGE, ANNEE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, DATE;10;3395
+MODELES/03_Capital/Augmentation_de_capital__Forme_non_precisee.docx;03_Capital;Augmentation de capital;Forme non precisee;CABINET, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;8;1186
+MODELES/03_Capital/Augmentation_de_capital__Forme_non_precisee__v2.docx;03_Capital;Augmentation de capital;Forme non precisee;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, DATE_NAISSANCE, EXERCICE, MONTANT, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE;7;4151
+MODELES/03_Capital/Augmentation_de_capital__Forme_non_precisee__v3.docx;03_Capital;Augmentation de capital;Forme non precisee;ADRESSE_SIEGE, MONTANT, RAISON_SOCIALE;6;1362
+MODELES/03_Capital/Augmentation_de_capital__Forme_non_precisee__v4.docx;03_Capital;Augmentation de capital;Forme non precisee;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;6;677
+MODELES/03_Capital/Augmentation_de_capital__SA.docx;03_Capital;Augmentation de capital;SA;ADRESSE_SIEGE, CABINET, MONTANT, RAISON_SOCIALE;5;1536
+MODELES/03_Capital/Augmentation_de_capital__SA__v2.docx;03_Capital;Augmentation de capital;SA;ADRESSE_SIEGE, DATE, MONTANT, RAISON_SOCIALE;3;521
+MODELES/03_Capital/Augmentation_de_capital__SA__v3.docx;03_Capital;Augmentation de capital;SA;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE;2;39249
+MODELES/03_Capital/Augmentation_de_capital__SA__v4.docx;03_Capital;Augmentation de capital;SA;ADRESSE_SIEGE, DATE, MONTANT, NATIONALITE, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE, TELEPHONE;2;8829
+MODELES/03_Capital/Augmentation_de_capital__SARL.docx;03_Capital;Augmentation de capital;SARL;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;16;539
+MODELES/03_Capital/Augmentation_de_capital__SARL__v2.docx;03_Capital;Augmentation de capital;SARL;ADRESSE_SIEGE, DATE, MONTANT, RAISON_SOCIALE;3;1103
+MODELES/03_Capital/Augmentation_de_capital__SARL__v3.docx;03_Capital;Augmentation de capital;SARL;ADRESSE_SIEGE, CABINET, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;3;960
+MODELES/03_Capital/Augmentation_de_capital__SARL__v4.docx;03_Capital;Augmentation de capital;SARL;ADRESSE_SIEGE, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;2;1791
+MODELES/03_Capital/Augmentation_de_capital__SARL_AU.docx;03_Capital;Augmentation de capital;SARL AU;ADRESSE_SIEGE, ANNEE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;1;3590
+MODELES/03_Capital/Augmentation_de_capital__SCI.docx;03_Capital;Augmentation de capital;SCI;ADRESSE_SIEGE, CABINET, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;2;3829
+MODELES/03_Capital/Bulletin_de_souscription__Forme_non_precisee.docx;03_Capital;Bulletin de souscription;Forme non precisee;ADRESSE_PERSONNE, ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE;2;2741
+MODELES/03_Capital/Bulletin_de_souscription__Forme_non_precisee__v2.docx;03_Capital;Bulletin de souscription;Forme non precisee;CABINET, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;2;2069
 MODELES/03_Capital/Bulletin_de_souscription__Forme_non_precisee__v3.docx;03_Capital;Bulletin de souscription;Forme non precisee;NUMERO_DEPOT;2;1343
 MODELES/03_Capital/Bulletin_de_souscription__Forme_non_precisee__v4.docx;03_Capital;Bulletin de souscription;Forme non precisee;CABINET, DATE, NOM_PERSONNE;2;1343
-MODELES/03_Capital/Bulletin_de_souscription__SA.docx;03_Capital;Bulletin de souscription;SA;ADRESSE_SIEGE, BANQUE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE, RIB;18;2650
-MODELES/03_Capital/Bulletin_de_souscription__SA__v2.docx;03_Capital;Bulletin de souscription;SA;ADRESSE_PERSONNE, ADRESSE_SIEGE, BANQUE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE;13;5124
-MODELES/03_Capital/Bulletin_de_souscription__SA__v3.docx;03_Capital;Bulletin de souscription;SA;ADRESSE_PERSONNE, ADRESSE_SIEGE, BANQUE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE, RIB;10;4830
-MODELES/03_Capital/Bulletin_de_souscription__SA__v4.docx;03_Capital;Bulletin de souscription;SA;ADRESSE_SIEGE, BANQUE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE;10;2515
-MODELES/03_Capital/Bulletin_de_souscription__SAS.docx;03_Capital;Bulletin de souscription;SAS;ADRESSE_SIEGE, BANQUE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE;1;2598
-MODELES/04_Cessions_et_transmissions/Acte_de_cession_de_parts__Forme_non_precisee.docx;04_Cessions_et_transmissions;Acte de cession de parts;Forme non precisee;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;1;5448
-MODELES/04_Cessions_et_transmissions/Acte_de_cession_de_parts__SA.docx;04_Cessions_et_transmissions;Acte de cession de parts;SA;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE;8;33012
-MODELES/04_Cessions_et_transmissions/Acte_de_cession_de_parts__SA__v2.docx;04_Cessions_et_transmissions;Acte de cession de parts;SA;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE;8;2265
-MODELES/04_Cessions_et_transmissions/Acte_de_cession_de_parts__SA__v3.docx;04_Cessions_et_transmissions;Acte de cession de parts;SA;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;4;1472
-MODELES/04_Cessions_et_transmissions/Acte_de_cession_de_parts__SARL.docx;04_Cessions_et_transmissions;Acte de cession de parts;SARL;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;24;2504
-MODELES/04_Cessions_et_transmissions/Acte_de_cession_de_parts__SARL__v2.docx;04_Cessions_et_transmissions;Acte de cession de parts;SARL;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;4;2266
-MODELES/04_Cessions_et_transmissions/Acte_de_cession_de_parts__SARL__v3.docx;04_Cessions_et_transmissions;Acte de cession de parts;SARL;ADRESSE_SIEGE, CABINET, DATE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE, RC;2;3713
-MODELES/04_Cessions_et_transmissions/Acte_de_cession_de_parts__SARL__v4.docx;04_Cessions_et_transmissions;Acte de cession de parts;SARL;ADRESSE_PERSONNE, ADRESSE_SIEGE, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE, RC;2;2364
-MODELES/04_Cessions_et_transmissions/Acte_de_cession_de_parts__SARL_AU.docx;04_Cessions_et_transmissions;Acte de cession de parts;SARL AU;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE, RC;2;2020
-MODELES/04_Cessions_et_transmissions/Acte_de_cession_de_parts__SCI.docx;04_Cessions_et_transmissions;Acte de cession de parts;SCI;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE;4;2058
+MODELES/03_Capital/Bulletin_de_souscription__SA.docx;03_Capital;Bulletin de souscription;SA;ADRESSE_SIEGE, BANQUE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE, RIB;23;5067
+MODELES/03_Capital/Bulletin_de_souscription__SA__v2.docx;03_Capital;Bulletin de souscription;SA;ADRESSE_SIEGE, BANQUE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE, RIB;18;2676
+MODELES/03_Capital/Bulletin_de_souscription__SA__v3.docx;03_Capital;Bulletin de souscription;SA;ADRESSE_SIEGE, BANQUE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE, RIB;10;2477
+MODELES/03_Capital/Bulletin_de_souscription__SA__v4.docx;03_Capital;Bulletin de souscription;SA;ADRESSE_SIEGE, BANQUE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE, RIB;6;2773
+MODELES/03_Capital/Bulletin_de_souscription__SAS.docx;03_Capital;Bulletin de souscription;SAS;ADRESSE_SIEGE, BANQUE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE, RIB;1;2563
+MODELES/04_Cessions_et_transmissions/Acte_de_cession_de_parts__Forme_non_precisee.docx;04_Cessions_et_transmissions;Acte de cession de parts;Forme non precisee;ADRESSE_PERSONNE, ADRESSE_SIEGE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;1;5445
+MODELES/04_Cessions_et_transmissions/Acte_de_cession_de_parts__SA.docx;04_Cessions_et_transmissions;Acte de cession de parts;SA;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE;8;32938
+MODELES/04_Cessions_et_transmissions/Acte_de_cession_de_parts__SA__v2.docx;04_Cessions_et_transmissions;Acte de cession de parts;SA;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE;8;2161
+MODELES/04_Cessions_et_transmissions/Acte_de_cession_de_parts__SA__v3.docx;04_Cessions_et_transmissions;Acte de cession de parts;SA;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;4;1446
+MODELES/04_Cessions_et_transmissions/Acte_de_cession_de_parts__SARL.docx;04_Cessions_et_transmissions;Acte de cession de parts;SARL;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;25;2509
+MODELES/04_Cessions_et_transmissions/Acte_de_cession_de_parts__SARL__v2.docx;04_Cessions_et_transmissions;Acte de cession de parts;SARL;ADRESSE_PERSONNE, ADRESSE_SIEGE, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;3;2247
+MODELES/04_Cessions_et_transmissions/Acte_de_cession_de_parts__SARL__v3.docx;04_Cessions_et_transmissions;Acte de cession de parts;SARL;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;3;2146
+MODELES/04_Cessions_et_transmissions/Acte_de_cession_de_parts__SARL__v4.docx;04_Cessions_et_transmissions;Acte de cession de parts;SARL;ADRESSE_SIEGE, CABINET, DATE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE, RC;2;3690
+MODELES/04_Cessions_et_transmissions/Acte_de_cession_de_parts__SARL_AU.docx;04_Cessions_et_transmissions;Acte de cession de parts;SARL AU;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE, RC;2;2025
+MODELES/04_Cessions_et_transmissions/Acte_de_cession_de_parts__SCI.docx;04_Cessions_et_transmissions;Acte de cession de parts;SCI;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE;4;1966
 MODELES/04_Cessions_et_transmissions/Transmission_par_succession__Forme_non_precisee.docx;04_Cessions_et_transmissions;Transmission par succession;Forme non precisee;CABINET, DATE, NOM_PERSONNE, RAISON_SOCIALE;1;1196
 MODELES/04_Cessions_et_transmissions/Transmission_par_succession__SCI.docx;04_Cessions_et_transmissions;Transmission par succession;SCI;CABINET, DATE, NOM_PERSONNE, RAISON_SOCIALE;1;1528
 MODELES/05_Modifications_statutaires/Modification_statutaire__Forme_non_precisee.docx;05_Modifications_statutaires;Modification statutaire;Forme non precisee;DATE, EXERCICE, NOM_PERSONNE;2;1256
 MODELES/05_Modifications_statutaires/Modification_statutaire__Forme_non_precisee__v2.docx;05_Modifications_statutaires;Modification statutaire;Forme non precisee;CABINET, DATE, NOM_PERSONNE, RAISON_SOCIALE;2;1044
-MODELES/05_Modifications_statutaires/Modification_statutaire__SA.docx;05_Modifications_statutaires;Modification statutaire;SA;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;9;637
+MODELES/05_Modifications_statutaires/Modification_statutaire__SA.docx;05_Modifications_statutaires;Modification statutaire;SA;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;9;645
 MODELES/05_Modifications_statutaires/Modification_statutaire__SA__v2.docx;05_Modifications_statutaires;Modification statutaire;SA;DATE, RAISON_SOCIALE;2;921
-MODELES/05_Modifications_statutaires/Modification_statutaire__SARL.docx;05_Modifications_statutaires;Modification statutaire;SARL;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;1;6154
-MODELES/05_Modifications_statutaires/Modification_statutaire__SARL_AU.docx;05_Modifications_statutaires;Modification statutaire;SARL AU;ADRESSE_SIEGE, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;2;2606
-MODELES/05_Modifications_statutaires/Modification_statutaire__SCI.docx;05_Modifications_statutaires;Modification statutaire;SCI;ADRESSE_SIEGE, ANNEE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;39;6717
+MODELES/05_Modifications_statutaires/Modification_statutaire__SARL.docx;05_Modifications_statutaires;Modification statutaire;SARL;ADRESSE_SIEGE, ANNEE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;1;6138
+MODELES/05_Modifications_statutaires/Modification_statutaire__SCI.docx;05_Modifications_statutaires;Modification statutaire;SCI;ADRESSE_SIEGE, ANNEE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;39;6627
 MODELES/05_Modifications_statutaires/Modification_statutaire__SCI__v2.docx;05_Modifications_statutaires;Modification statutaire;SCI;CABINET, DATE, NOM_PERSONNE, RAISON_SOCIALE;2;1189
 MODELES/06_Dissolution_et_fusion/Dissolution_liquidation__Association.docx;06_Dissolution_et_fusion;Dissolution / liquidation;Association;;1;13540
-MODELES/06_Dissolution_et_fusion/Dissolution_liquidation__Forme_non_precisee.docx;06_Dissolution_et_fusion;Dissolution / liquidation;Forme non precisee;ADRESSE_SIEGE, BANQUE, CABINET, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;22;888
-MODELES/06_Dissolution_et_fusion/Dissolution_liquidation__Forme_non_precisee__v2.docx;06_Dissolution_et_fusion;Dissolution / liquidation;Forme non precisee;ADRESSE_PERSONNE, BANQUE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_FACTURE, RAISON_SOCIALE, RIB;6;5512
-MODELES/06_Dissolution_et_fusion/Dissolution_liquidation__SA.docx;06_Dissolution_et_fusion;Dissolution / liquidation;SA;ADRESSE_SIEGE, ANNEE, DATE, MONTANT, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE;2;38913
+MODELES/06_Dissolution_et_fusion/Dissolution_liquidation__Forme_non_precisee.docx;06_Dissolution_et_fusion;Dissolution / liquidation;Forme non precisee;ADRESSE_SIEGE, BANQUE, CABINET, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;21;786
+MODELES/06_Dissolution_et_fusion/Dissolution_liquidation__Forme_non_precisee__v2.docx;06_Dissolution_et_fusion;Dissolution / liquidation;Forme non precisee;ADRESSE_SIEGE, BANQUE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_FACTURE, RAISON_SOCIALE, RIB;6;5490
+MODELES/06_Dissolution_et_fusion/Dissolution_liquidation__SA.docx;06_Dissolution_et_fusion;Dissolution / liquidation;SA;ADRESSE_SIEGE, ANNEE, DATE, MONTANT, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE;2;38798
 MODELES/06_Dissolution_et_fusion/Dissolution_liquidation__SA__v2.docx;06_Dissolution_et_fusion;Dissolution / liquidation;SA;ADRESSE_SIEGE, CABINET, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;2;2049
 MODELES/06_Dissolution_et_fusion/Dissolution_liquidation__SA__v3.docx;06_Dissolution_et_fusion;Dissolution / liquidation;SA;ANNEE, MOIS_ANNEE, RAISON_SOCIALE;2;1652
-MODELES/06_Dissolution_et_fusion/Dissolution_liquidation__SA__v4.docx;06_Dissolution_et_fusion;Dissolution / liquidation;SA;ADRESSE_SIEGE, NOM_PERSONNE;2;1255
-MODELES/06_Dissolution_et_fusion/Dissolution_liquidation__SARL.docx;06_Dissolution_et_fusion;Dissolution / liquidation;SARL;ADRESSE_PERSONNE, ADRESSE_SIEGE, DATE, MONTANT, NATIONALITE, NUMERO_DEPOT, RAISON_SOCIALE;2;37890
+MODELES/06_Dissolution_et_fusion/Dissolution_liquidation__SA__v4.docx;06_Dissolution_et_fusion;Dissolution / liquidation;SA;NOM_PERSONNE;2;1286
+MODELES/06_Dissolution_et_fusion/Dissolution_liquidation__SARL.docx;06_Dissolution_et_fusion;Dissolution / liquidation;SARL;ADRESSE_PERSONNE, ADRESSE_SIEGE, DATE, MONTANT, NATIONALITE, NUMERO_DEPOT, RAISON_SOCIALE;2;37826
 MODELES/06_Dissolution_et_fusion/Dissolution_liquidation__SARL__v2.docx;06_Dissolution_et_fusion;Dissolution / liquidation;SARL;ADRESSE_SIEGE;2;2089
 MODELES/06_Dissolution_et_fusion/Dissolution_liquidation__SARL__v3.docx;06_Dissolution_et_fusion;Dissolution / liquidation;SARL;NOM_PERSONNE;2;1234
-MODELES/06_Dissolution_et_fusion/Dissolution_liquidation__SCI.docx;06_Dissolution_et_fusion;Dissolution / liquidation;SCI;ADRESSE_PERSONNE, ADRESSE_SIEGE, DATE;1;7786
-MODELES/06_Dissolution_et_fusion/Dissolution_liquidation__SNC.docx;06_Dissolution_et_fusion;Dissolution / liquidation;SNC;ADRESSE_PERSONNE, ADRESSE_SIEGE, ANNEE, CIN, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE;142;27235
-MODELES/06_Dissolution_et_fusion/Fusion_scission__Forme_non_precisee.docx;06_Dissolution_et_fusion;Fusion / scission;Forme non precisee;ADRESSE_PERSONNE, ADRESSE_SIEGE, CABINET, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE;4;10708
-MODELES/06_Dissolution_et_fusion/Fusion_scission__Forme_non_precisee__v2.docx;06_Dissolution_et_fusion;Fusion / scission;Forme non precisee;ADRESSE_PERSONNE, ADRESSE_SIEGE, CABINET, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE;4;8252
-MODELES/06_Dissolution_et_fusion/Fusion_scission__SA.docx;06_Dissolution_et_fusion;Fusion / scission;SA;DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;2;12405
-MODELES/06_Dissolution_et_fusion/Fusion_scission__SARL.docx;06_Dissolution_et_fusion;Fusion / scission;SARL;ADRESSE_PERSONNE, ADRESSE_SIEGE, CABINET, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE;2;4799
-MODELES/06_Dissolution_et_fusion/Fusion_scission__SARL_AU.docx;06_Dissolution_et_fusion;Fusion / scission;SARL AU;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE;1;2879
-MODELES/06_Dissolution_et_fusion/Fusion_scission__SNC.docx;06_Dissolution_et_fusion;Fusion / scission;SNC;ADRESSE_PERSONNE, ADRESSE_SIEGE, ANNEE, CABINET, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE;139;2814
-MODELES/07_Formalites/Declaration_de_conformite__Forme_non_precisee.docx;07_Formalites;Declaration de conformite;Forme non precisee;ADRESSE_PERSONNE, ADRESSE_SIEGE, DATE, DATE_NAISSANCE, NATIONALITE, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE, RC;1;1595
-MODELES/07_Formalites/Declaration_de_conformite__SA.docx;07_Formalites;Declaration de conformite;SA;ADRESSE_PERSONNE, ADRESSE_SIEGE, BANQUE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE;3;5328
-MODELES/07_Formalites/Declaration_de_conformite__SA__v2.docx;07_Formalites;Declaration de conformite;SA;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;3;2118
-MODELES/07_Formalites/Declaration_de_conformite__SA__v3.docx;07_Formalites;Declaration de conformite;SA;ADRESSE_PERSONNE, ADRESSE_SIEGE, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE;3;1942
-MODELES/07_Formalites/Declaration_de_conformite__SA__v4.docx;07_Formalites;Declaration de conformite;SA;ADRESSE_PERSONNE, ADRESSE_SIEGE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE;3;1183
-MODELES/07_Formalites/Declaration_de_conformite__SARL.docx;07_Formalites;Declaration de conformite;SARL;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;5;4600
-MODELES/07_Formalites/Declaration_de_conformite__SARL__v2.docx;07_Formalites;Declaration de conformite;SARL;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;4;3671
-MODELES/07_Formalites/Declaration_de_conformite__SARL__v3.docx;07_Formalites;Declaration de conformite;SARL;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE, RC;4;4267
-MODELES/07_Formalites/Declaration_de_conformite__SARL__v4.docx;07_Formalites;Declaration de conformite;SARL;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;4;1236
-MODELES/07_Formalites/Declaration_de_conformite__SARL_AU.docx;07_Formalites;Declaration de conformite;SARL AU;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE, RC;4;1560
-MODELES/07_Formalites/Declaration_de_conformite__SCI.docx;07_Formalites;Declaration de conformite;SCI;ADRESSE_PERSONNE, ADRESSE_SIEGE, ANNEE, CIN, DATE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;15;4222
-MODELES/07_Formalites/Declaration_de_conformite__SCI__v2.docx;07_Formalites;Declaration de conformite;SCI;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;2;4980
-MODELES/07_Formalites/Declaration_de_conformite__SNC.docx;07_Formalites;Declaration de conformite;SNC;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;139;1631
-MODELES/07_Formalites/Declaration_de_conformite__SNC__v2.docx;07_Formalites;Declaration de conformite;SNC;ADRESSE_PERSONNE, ADRESSE_SIEGE, ANNEE, CIN, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE, RC;83;1221
-MODELES/07_Formalites/Depot_legal_publicite__Forme_non_precisee.docx;07_Formalites;Depot legal / publicite;Forme non precisee;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, MONTANT, NOM_PERSONNE, PATENTE, RAISON_SOCIALE, RC;145;6117
-MODELES/07_Formalites/Depot_legal_publicite__Forme_non_precisee__v2.docx;07_Formalites;Depot legal / publicite;Forme non precisee;ADRESSE_SIEGE, DATE, MONTANT, NUMERO_FACTURE, RAISON_SOCIALE;26;722
-MODELES/07_Formalites/Depot_legal_publicite__Forme_non_precisee__v3.docx;07_Formalites;Depot legal / publicite;Forme non precisee;ADRESSE_PERSONNE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;18;6596
-MODELES/07_Formalites/Depot_legal_publicite__Forme_non_precisee__v4.docx;07_Formalites;Depot legal / publicite;Forme non precisee;ADRESSE_PERSONNE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;16;4084
-MODELES/07_Formalites/Depot_legal_publicite__SA.docx;07_Formalites;Depot legal / publicite;SA;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;5;10056
+MODELES/06_Dissolution_et_fusion/Dissolution_liquidation__SCI.docx;06_Dissolution_et_fusion;Dissolution / liquidation;SCI;ADRESSE_PERSONNE, ADRESSE_SIEGE, DATE;1;7713
+MODELES/06_Dissolution_et_fusion/Dissolution_liquidation__SNC.docx;06_Dissolution_et_fusion;Dissolution / liquidation;SNC;ADRESSE_PERSONNE, ADRESSE_SIEGE, ANNEE, CIN, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE;142;27023
+MODELES/06_Dissolution_et_fusion/Fusion_scission__Forme_non_precisee.docx;06_Dissolution_et_fusion;Fusion / scission;Forme non precisee;ADRESSE_PERSONNE, ADRESSE_SIEGE, CABINET, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE;6;10639
+MODELES/06_Dissolution_et_fusion/Fusion_scission__Forme_non_precisee__v2.docx;06_Dissolution_et_fusion;Fusion / scission;Forme non precisee;ADRESSE_PERSONNE, ADRESSE_SIEGE, CABINET, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE;2;8199
+MODELES/06_Dissolution_et_fusion/Fusion_scission__Forme_non_precisee__v3.docx;06_Dissolution_et_fusion;Fusion / scission;Forme non precisee;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE, RC;2;3729
+MODELES/06_Dissolution_et_fusion/Fusion_scission__SA.docx;06_Dissolution_et_fusion;Fusion / scission;SA;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;2;12391
+MODELES/06_Dissolution_et_fusion/Fusion_scission__SARL.docx;06_Dissolution_et_fusion;Fusion / scission;SARL;ADRESSE_PERSONNE, ADRESSE_SIEGE, CABINET, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE;3;4676
+MODELES/06_Dissolution_et_fusion/Fusion_scission__SARL_AU.docx;06_Dissolution_et_fusion;Fusion / scission;SARL AU;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE;1;2835
+MODELES/06_Dissolution_et_fusion/Fusion_scission__SNC.docx;06_Dissolution_et_fusion;Fusion / scission;SNC;ADRESSE_PERSONNE, ADRESSE_SIEGE, ANNEE, CABINET, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE;139;2761
+MODELES/07_Formalites/Declaration_de_conformite__Forme_non_precisee.docx;07_Formalites;Declaration de conformite;Forme non precisee;ADRESSE_PERSONNE, ADRESSE_SIEGE, DATE, DATE_NAISSANCE, NATIONALITE, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE, RC;1;1597
+MODELES/07_Formalites/Declaration_de_conformite__SA.docx;07_Formalites;Declaration de conformite;SA;ADRESSE_PERSONNE, ADRESSE_SIEGE, BANQUE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;3;5261
+MODELES/07_Formalites/Declaration_de_conformite__SA__v2.docx;07_Formalites;Declaration de conformite;SA;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;3;2117
+MODELES/07_Formalites/Declaration_de_conformite__SA__v3.docx;07_Formalites;Declaration de conformite;SA;ADRESSE_PERSONNE, ADRESSE_SIEGE, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE;3;1878
+MODELES/07_Formalites/Declaration_de_conformite__SA__v4.docx;07_Formalites;Declaration de conformite;SA;ADRESSE_PERSONNE, ADRESSE_SIEGE, BANQUE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;2;9810
+MODELES/07_Formalites/Declaration_de_conformite__SARL.docx;07_Formalites;Declaration de conformite;SARL;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;5;4583
+MODELES/07_Formalites/Declaration_de_conformite__SARL__v2.docx;07_Formalites;Declaration de conformite;SARL;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE, RC;5;4264
+MODELES/07_Formalites/Declaration_de_conformite__SARL__v3.docx;07_Formalites;Declaration de conformite;SARL;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;5;1219
+MODELES/07_Formalites/Declaration_de_conformite__SARL__v4.docx;07_Formalites;Declaration de conformite;SARL;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;4;3605
+MODELES/07_Formalites/Declaration_de_conformite__SARL_AU.docx;07_Formalites;Declaration de conformite;SARL AU;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE, RC;3;1413
+MODELES/07_Formalites/Declaration_de_conformite__SARL_AU__v2.docx;07_Formalites;Declaration de conformite;SARL AU;ADRESSE_PERSONNE, ADRESSE_SIEGE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE;2;1151
+MODELES/07_Formalites/Declaration_de_conformite__SCI.docx;07_Formalites;Declaration de conformite;SCI;ADRESSE_PERSONNE, ADRESSE_SIEGE, ANNEE, CIN, DATE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;12;4217
+MODELES/07_Formalites/Declaration_de_conformite__SCI__v2.docx;07_Formalites;Declaration de conformite;SCI;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;5;4969
+MODELES/07_Formalites/Declaration_de_conformite__SNC.docx;07_Formalites;Declaration de conformite;SNC;ADRESSE_PERSONNE, ADRESSE_SIEGE, ANNEE, CIN, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;139;1652
+MODELES/07_Formalites/Declaration_de_conformite__SNC__v2.docx;07_Formalites;Declaration de conformite;SNC;ADRESSE_PERSONNE, ADRESSE_SIEGE, ANNEE, CIN, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE, RC;83;1284
+MODELES/07_Formalites/Depot_legal_publicite__Forme_non_precisee.docx;07_Formalites;Depot legal / publicite;Forme non precisee;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, MONTANT, NOM_PERSONNE, PATENTE, RAISON_SOCIALE, RC;145;6132
+MODELES/07_Formalites/Depot_legal_publicite__Forme_non_precisee__v2.docx;07_Formalites;Depot legal / publicite;Forme non precisee;ADRESSE_SIEGE, MOIS_ANNEE, MONTANT, NUMERO_FACTURE, RAISON_SOCIALE;26;719
+MODELES/07_Formalites/Depot_legal_publicite__Forme_non_precisee__v3.docx;07_Formalites;Depot legal / publicite;Forme non precisee;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE;18;6541
+MODELES/07_Formalites/Depot_legal_publicite__Forme_non_precisee__v4.docx;07_Formalites;Depot legal / publicite;Forme non precisee;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE;16;4046
+MODELES/07_Formalites/Depot_legal_publicite__SA.docx;07_Formalites;Depot legal / publicite;SA;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;5;10013
 MODELES/07_Formalites/Depot_legal_publicite__SA__v2.docx;07_Formalites;Depot legal / publicite;SA;DATE, RAISON_SOCIALE;3;1162
-MODELES/07_Formalites/Depot_legal_publicite__SA__v3.docx;07_Formalites;Depot legal / publicite;SA;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, PASSEPORT, RAISON_SOCIALE;2;40930
-MODELES/07_Formalites/Depot_legal_publicite__SA__v4.docx;07_Formalites;Depot legal / publicite;SA;ADRESSE_PERSONNE, ADRESSE_SIEGE, CABINET, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE;2;4332
-MODELES/07_Formalites/Depot_legal_publicite__SARL.docx;07_Formalites;Depot legal / publicite;SARL;ADRESSE_PERSONNE, DATE, DATE_NAISSANCE, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE;23;2980
-MODELES/07_Formalites/Depot_legal_publicite__SARL__v2.docx;07_Formalites;Depot legal / publicite;SARL;ADRESSE_SIEGE, CIN, CNSS, IDENTIFIANT_FISCAL, NOM_PERSONNE, PATENTE, RAISON_SOCIALE, RC;18;1145
-MODELES/07_Formalites/Depot_legal_publicite__SARL__v3.docx;07_Formalites;Depot legal / publicite;SARL;ADRESSE_SIEGE, CIN, NOM_PERSONNE, RAISON_SOCIALE;13;933
-MODELES/07_Formalites/Depot_legal_publicite__SARL__v4.docx;07_Formalites;Depot legal / publicite;SARL;ADRESSE_SIEGE, DATE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE;5;2075
-MODELES/07_Formalites/Depot_legal_publicite__SARL_AU.docx;07_Formalites;Depot legal / publicite;SARL AU;ADRESSE_SIEGE, DATE, RAISON_SOCIALE;2;980
-MODELES/07_Formalites/Depot_legal_publicite__SARL_AU__v2.docx;07_Formalites;Depot legal / publicite;SARL AU;ADRESSE_SIEGE, CIN, CNSS, DATE, IDENTIFIANT_FISCAL, NOM_PERSONNE, PATENTE, RAISON_SOCIALE, RC;2;1142
-MODELES/07_Formalites/Depot_legal_publicite__SCI.docx;07_Formalites;Depot legal / publicite;SCI;CABINET, DATE, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE;3;2552
+MODELES/07_Formalites/Depot_legal_publicite__SA__v3.docx;07_Formalites;Depot legal / publicite;SA;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, PASSEPORT, RAISON_SOCIALE;2;40772
+MODELES/07_Formalites/Depot_legal_publicite__SA__v4.docx;07_Formalites;Depot legal / publicite;SA;ADRESSE_PERSONNE, ADRESSE_SIEGE, CABINET, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE;2;4236
+MODELES/07_Formalites/Depot_legal_publicite__SARL.docx;07_Formalites;Depot legal / publicite;SARL;ADRESSE_PERSONNE, ADRESSE_SIEGE, DATE, DATE_NAISSANCE, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE;24;2976
+MODELES/07_Formalites/Depot_legal_publicite__SARL__v2.docx;07_Formalites;Depot legal / publicite;SARL;ADRESSE_SIEGE, CNSS, IDENTIFIANT_FISCAL, NOM_PERSONNE, PATENTE, RAISON_SOCIALE, RC;17;1118
+MODELES/07_Formalites/Depot_legal_publicite__SARL__v3.docx;07_Formalites;Depot legal / publicite;SARL;ADRESSE_SIEGE, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE;11;912
+MODELES/07_Formalites/Depot_legal_publicite__SARL__v4.docx;07_Formalites;Depot legal / publicite;SARL;ADRESSE_SIEGE, CIN, NOM_PERSONNE, RAISON_SOCIALE;11;883
+MODELES/07_Formalites/Depot_legal_publicite__SARL_AU.docx;07_Formalites;Depot legal / publicite;SARL AU;ADRESSE_SIEGE, DATE, RAISON_SOCIALE;2;851
+MODELES/07_Formalites/Depot_legal_publicite__SARL_AU__v2.docx;07_Formalites;Depot legal / publicite;SARL AU;ADRESSE_SIEGE, CNSS, DATE, IDENTIFIANT_FISCAL, NOM_PERSONNE, PATENTE, RAISON_SOCIALE, RC;2;1123
+MODELES/07_Formalites/Depot_legal_publicite__SARL_AU__v3.docx;07_Formalites;Depot legal / publicite;SARL AU;ADRESSE_SIEGE, CIN, NOM_PERSONNE, RAISON_SOCIALE;2;887
+MODELES/07_Formalites/Depot_legal_publicite__SCI.docx;07_Formalites;Depot legal / publicite;SCI;CABINET, DATE, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE;3;2566
 MODELES/07_Formalites/Depot_legal_publicite__SCI__v2.docx;07_Formalites;Depot legal / publicite;SCI;CABINET, MONTANT;3;1024
-MODELES/07_Formalites/Depot_legal_publicite__SNC.docx;07_Formalites;Depot legal / publicite;SNC;ADRESSE_SIEGE, MOIS_ANNEE, MONTANT, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE;9;2052
-MODELES/08_Contrats/Bail__Forme_non_precisee.docx;08_Contrats;Bail;Forme non precisee;ADRESSE_PERSONNE, NATIONALITE, RAISON_SOCIALE;1;7920
-MODELES/08_Contrats/Bail__SA.docx;08_Contrats;Bail;SA;ADRESSE_SIEGE, DATE, NOM_PERSONNE, RAISON_SOCIALE;3;929
-MODELES/08_Contrats/Bail__SA__v2.docx;08_Contrats;Bail;SA;ADRESSE_PERSONNE, CIN, DATE, MOIS_ANNEE, MONTANT, NATIONALITE, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE;2;8202
-MODELES/08_Contrats/Bail__SA__v3.docx;08_Contrats;Bail;SA;MOIS_ANNEE, RAISON_SOCIALE;2;651
-MODELES/08_Contrats/Bail__SARL.docx;08_Contrats;Bail;SARL;ADRESSE_SIEGE, MOIS_ANNEE, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;5;938
-MODELES/08_Contrats/Bail__SARL__v2.docx;08_Contrats;Bail;SARL;ADRESSE_PERSONNE, CIN, DATE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;4;8337
-MODELES/08_Contrats/Bail__SARL__v3.docx;08_Contrats;Bail;SARL;ADRESSE_PERSONNE, CIN, DATE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;4;2761
-MODELES/08_Contrats/Bail__SARL__v4.docx;08_Contrats;Bail;SARL;ADRESSE_PERSONNE, CIN, DATE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;2;7491
-MODELES/08_Contrats/Bail__SCI.docx;08_Contrats;Bail;SCI;ADRESSE_PERSONNE, ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE;1;1418
-MODELES/08_Contrats/Compromis_vente__Forme_non_precisee.docx;08_Contrats;Compromis / vente;Forme non precisee;ADRESSE_PERSONNE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE;1;6534
-MODELES/08_Contrats/Compromis_vente__SARL.docx;08_Contrats;Compromis / vente;SARL;ADRESSE_PERSONNE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;1;6244
-MODELES/08_Contrats/Contrat_de_domiciliation__Forme_non_precisee.docx;08_Contrats;Contrat de domiciliation;Forme non precisee;ADRESSE_SIEGE, ANNEE, NOM_PERSONNE, RAISON_SOCIALE;2;961
-MODELES/08_Contrats/Contrat_de_domiciliation__Forme_non_precisee__v2.docx;08_Contrats;Contrat de domiciliation;Forme non precisee;DATE, MONTANT, NOM_PERSONNE, NUMERO_FACTURE, RAISON_SOCIALE;2;1011
-MODELES/08_Contrats/Contrat_de_domiciliation__Forme_non_precisee__v3.docx;08_Contrats;Contrat de domiciliation;Forme non precisee;DATE, MONTANT, NUMERO_FACTURE, RAISON_SOCIALE;2;1072
-MODELES/08_Contrats/Contrat_de_domiciliation__SA.docx;08_Contrats;Contrat de domiciliation;SA;ADRESSE_SIEGE, MOIS_ANNEE, RAISON_SOCIALE;58;928
-MODELES/08_Contrats/Contrat_de_domiciliation__SARL.docx;08_Contrats;Contrat de domiciliation;SARL;ADRESSE_SIEGE, DATE, RAISON_SOCIALE;6;948
-MODELES/08_Contrats/Contrat_de_domiciliation__SARL__v2.docx;08_Contrats;Contrat de domiciliation;SARL;ADRESSE_SIEGE, DATE, MONTANT, RAISON_SOCIALE;3;573
-MODELES/08_Contrats/Contrat_de_domiciliation__SARL_AU.docx;08_Contrats;Contrat de domiciliation;SARL AU;ADRESSE_SIEGE, DATE, RAISON_SOCIALE;3;989
-MODELES/08_Contrats/Contrat_de_domiciliation__SCI.docx;08_Contrats;Contrat de domiciliation;SCI;ADRESSE_SIEGE, MOIS_ANNEE, RAISON_SOCIALE;1;863
-MODELES/08_Contrats/Contrat_de_domiciliation__SNC.docx;08_Contrats;Contrat de domiciliation;SNC;ADRESSE_SIEGE, ANNEE, RAISON_SOCIALE;15;873
-MODELES/08_Contrats/Contrat_de_domiciliation__SNC__v2.docx;08_Contrats;Contrat de domiciliation;SNC;ADRESSE_SIEGE, DATE, RAISON_SOCIALE;12;1009
+MODELES/07_Formalites/Depot_legal_publicite__SNC.docx;07_Formalites;Depot legal / publicite;SNC;ADRESSE_SIEGE, MOIS_ANNEE, MONTANT, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE;9;2047
+MODELES/08_Contrats/Bail__Forme_non_precisee.docx;08_Contrats;Bail;Forme non precisee;ADRESSE_PERSONNE, NATIONALITE, RAISON_SOCIALE;1;7904
+MODELES/08_Contrats/Bail__SA.docx;08_Contrats;Bail;SA;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, MOIS_ANNEE, MONTANT, NATIONALITE, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE;2;8140
+MODELES/08_Contrats/Bail__SA__v2.docx;08_Contrats;Bail;SA;MOIS_ANNEE, RAISON_SOCIALE;2;651
+MODELES/08_Contrats/Bail__SARL.docx;08_Contrats;Bail;SARL;ADRESSE_SIEGE, MOIS_ANNEE, NATIONALITE, RAISON_SOCIALE;6;865
+MODELES/08_Contrats/Bail__SARL__v2.docx;08_Contrats;Bail;SARL;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;5;2596
+MODELES/08_Contrats/Bail__SARL__v3.docx;08_Contrats;Bail;SARL;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, MONTANT, NATIONALITE, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE;4;8271
+MODELES/08_Contrats/Bail__SARL__v4.docx;08_Contrats;Bail;SARL;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;2;7497
+MODELES/08_Contrats/Bail__SCI.docx;08_Contrats;Bail;SCI;ADRESSE_SIEGE, DATE, RAISON_SOCIALE;2;832
+MODELES/08_Contrats/Bail__SCI__v2.docx;08_Contrats;Bail;SCI;ADRESSE_SIEGE, DATE, RAISON_SOCIALE;2;823
+MODELES/08_Contrats/Compromis_vente__Forme_non_precisee.docx;08_Contrats;Compromis / vente;Forme non precisee;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE;1;6474
+MODELES/08_Contrats/Compromis_vente__SARL.docx;08_Contrats;Compromis / vente;SARL;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;1;6226
+MODELES/08_Contrats/Contrat_de_domiciliation__Forme_non_precisee.docx;08_Contrats;Contrat de domiciliation;Forme non precisee;ADRESSE_SIEGE, ANNEE, RAISON_SOCIALE;2;916
+MODELES/08_Contrats/Contrat_de_domiciliation__Forme_non_precisee__v2.docx;08_Contrats;Contrat de domiciliation;Forme non precisee;DATE, MONTANT, NOM_PERSONNE, NUMERO_FACTURE, RAISON_SOCIALE;2;967
+MODELES/08_Contrats/Contrat_de_domiciliation__Forme_non_precisee__v3.docx;08_Contrats;Contrat de domiciliation;Forme non precisee;DATE, MONTANT, NUMERO_FACTURE, RAISON_SOCIALE;2;1051
+MODELES/08_Contrats/Contrat_de_domiciliation__SA.docx;08_Contrats;Contrat de domiciliation;SA;ADRESSE_SIEGE, MOIS_ANNEE, RAISON_SOCIALE;57;892
+MODELES/08_Contrats/Contrat_de_domiciliation__SARL.docx;08_Contrats;Contrat de domiciliation;SARL;ADRESSE_SIEGE, DATE, RAISON_SOCIALE;5;925
+MODELES/08_Contrats/Contrat_de_domiciliation__SARL__v2.docx;08_Contrats;Contrat de domiciliation;SARL;DATE, MONTANT, RAISON_SOCIALE;3;612
+MODELES/08_Contrats/Contrat_de_domiciliation__SARL_AU.docx;08_Contrats;Contrat de domiciliation;SARL AU;ADRESSE_SIEGE, DATE, RAISON_SOCIALE;4;920
+MODELES/08_Contrats/Contrat_de_domiciliation__SCI.docx;08_Contrats;Contrat de domiciliation;SCI;ADRESSE_SIEGE, DATE, RAISON_SOCIALE;3;839
+MODELES/08_Contrats/Contrat_de_domiciliation__SNC.docx;08_Contrats;Contrat de domiciliation;SNC;ADRESSE_SIEGE, ANNEE, RAISON_SOCIALE;15;859
+MODELES/08_Contrats/Contrat_de_domiciliation__SNC__v2.docx;08_Contrats;Contrat de domiciliation;SNC;ADRESSE_SIEGE, DATE, RAISON_SOCIALE;12;995
 MODELES/08_Contrats/Contrat_de_domiciliation__SNC__v3.docx;08_Contrats;Contrat de domiciliation;SNC;ADRESSE_SIEGE, DATE, RAISON_SOCIALE;10;580
 MODELES/08_Contrats/Contrat_de_travail__Forme_non_precisee.docx;08_Contrats;Contrat de travail;Forme non precisee;ADRESSE_PERSONNE;1;2789
-MODELES/08_Contrats/Contrat_de_travail__SA.docx;08_Contrats;Contrat de travail;SA;ADRESSE_PERSONNE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;2;3700
-MODELES/08_Contrats/Contrat_de_travail__SARL.docx;08_Contrats;Contrat de travail;SARL;ADRESSE_PERSONNE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;3;3545
-MODELES/08_Contrats/Contrat_de_travail__SCI.docx;08_Contrats;Contrat de travail;SCI;ADRESSE_PERSONNE, ADRESSE_SIEGE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE, RC;2;4598
-MODELES/09_Courriers_et_missions/Attestation__Forme_non_precisee.docx;09_Courriers_et_missions;Attestation;Forme non precisee;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;8;803
-MODELES/09_Courriers_et_missions/Attestation__Forme_non_precisee__v2.docx;09_Courriers_et_missions;Attestation;Forme non precisee;DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;4;597
-MODELES/09_Courriers_et_missions/Attestation__Forme_non_precisee__v3.docx;09_Courriers_et_missions;Attestation;Forme non precisee;ADRESSE_SIEGE, MOIS_ANNEE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;3;508
-MODELES/09_Courriers_et_missions/Attestation__Forme_non_precisee__v4.docx;09_Courriers_et_missions;Attestation;Forme non precisee;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;2;1172
-MODELES/09_Courriers_et_missions/Attestation__SA.docx;09_Courriers_et_missions;Attestation;SA;ADRESSE_SIEGE, DATE, IDENTIFIANT_FISCAL, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;7;1396
-MODELES/09_Courriers_et_missions/Attestation__SA__v2.docx;09_Courriers_et_missions;Attestation;SA;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;2;589
-MODELES/09_Courriers_et_missions/Attestation__SARL.docx;09_Courriers_et_missions;Attestation;SARL;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE, RC;2;1776
-MODELES/09_Courriers_et_missions/Attestation__SARL__v2.docx;09_Courriers_et_missions;Attestation;SARL;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;2;1010
-MODELES/09_Courriers_et_missions/Attestation__SARL_AU.docx;09_Courriers_et_missions;Attestation;SARL AU;CNSS, DATE, IDENTIFIANT_FISCAL, NOM_PERSONNE, PATENTE, RAISON_SOCIALE, RC;1;748
+MODELES/08_Contrats/Contrat_de_travail__SA.docx;08_Contrats;Contrat de travail;SA;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;2;3685
+MODELES/08_Contrats/Contrat_de_travail__SARL.docx;08_Contrats;Contrat de travail;SARL;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;3;3501
+MODELES/08_Contrats/Contrat_de_travail__SCI.docx;08_Contrats;Contrat de travail;SCI;ADRESSE_SIEGE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE, RC;2;4592
+MODELES/09_Courriers_et_missions/Attestation__Forme_non_precisee.docx;09_Courriers_et_missions;Attestation;Forme non precisee;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;8;817
+MODELES/09_Courriers_et_missions/Attestation__Forme_non_precisee__v2.docx;09_Courriers_et_missions;Attestation;Forme non precisee;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;6;585
+MODELES/09_Courriers_et_missions/Attestation__Forme_non_precisee__v3.docx;09_Courriers_et_missions;Attestation;Forme non precisee;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;3;517
+MODELES/09_Courriers_et_missions/Attestation__Forme_non_precisee__v4.docx;09_Courriers_et_missions;Attestation;Forme non precisee;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;2;1115
+MODELES/09_Courriers_et_missions/Attestation__SA.docx;09_Courriers_et_missions;Attestation;SA;ADRESSE_SIEGE, CABINET, DATE, IDENTIFIANT_FISCAL, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;7;1458
+MODELES/09_Courriers_et_missions/Attestation__SA__v2.docx;09_Courriers_et_missions;Attestation;SA;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;2;563
+MODELES/09_Courriers_et_missions/Attestation__SARL.docx;09_Courriers_et_missions;Attestation;SARL;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE, RC;2;1788
+MODELES/09_Courriers_et_missions/Attestation__SARL__v2.docx;09_Courriers_et_missions;Attestation;SARL;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;2;962
+MODELES/09_Courriers_et_missions/Attestation__SARL_AU.docx;09_Courriers_et_missions;Attestation;SARL AU;ADRESSE_SIEGE, CNSS, DATE, IDENTIFIANT_FISCAL, PATENTE, RAISON_SOCIALE, RC;1;720
 MODELES/09_Courriers_et_missions/Attestation__SNC.docx;09_Courriers_et_missions;Attestation;SNC;NOM_PERSONNE, RAISON_SOCIALE;135;594
-MODELES/09_Courriers_et_missions/Courrier_lettre__Forme_non_precisee.docx;09_Courriers_et_missions;Courrier / lettre;Forme non precisee;CABINET, DATE, EXERCICE, MONTANT, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE;73;1995
-MODELES/09_Courriers_et_missions/Courrier_lettre__Forme_non_precisee__v2.docx;09_Courriers_et_missions;Courrier / lettre;Forme non precisee;ADRESSE_SIEGE, ANNEE, NOM_PERSONNE, RAISON_SOCIALE;10;997
-MODELES/09_Courriers_et_missions/Courrier_lettre__Forme_non_precisee__v3.docx;09_Courriers_et_missions;Courrier / lettre;Forme non precisee;CABINET, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;4;1238
-MODELES/09_Courriers_et_missions/Courrier_lettre__Forme_non_precisee__v4.docx;09_Courriers_et_missions;Courrier / lettre;Forme non precisee;BANQUE, CABINET, DATE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;4;705
-MODELES/09_Courriers_et_missions/Courrier_lettre__SA.docx;09_Courriers_et_missions;Courrier / lettre;SA;ADRESSE_SIEGE, MOIS_ANNEE, NOM_PERSONNE, RAISON_SOCIALE;5;1079
-MODELES/09_Courriers_et_missions/Courrier_lettre__SA__v2.docx;09_Courriers_et_missions;Courrier / lettre;SA;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;4;609
-MODELES/09_Courriers_et_missions/Courrier_lettre__SA__v3.docx;09_Courriers_et_missions;Courrier / lettre;SA;ADRESSE_SIEGE, DATE, NOM_PERSONNE, RAISON_SOCIALE;3;950
-MODELES/09_Courriers_et_missions/Courrier_lettre__SA__v4.docx;09_Courriers_et_missions;Courrier / lettre;SA;DATE, NOM_PERSONNE, RAISON_SOCIALE;3;433
-MODELES/09_Courriers_et_missions/Courrier_lettre__SARL.docx;09_Courriers_et_missions;Courrier / lettre;SARL;ADRESSE_SIEGE, MOIS_ANNEE, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;80;957
-MODELES/09_Courriers_et_missions/Courrier_lettre__SARL__v2.docx;09_Courriers_et_missions;Courrier / lettre;SARL;MOIS_ANNEE, NOM_PERSONNE, RAISON_SOCIALE;19;464
-MODELES/09_Courriers_et_missions/Courrier_lettre__SARL__v3.docx;09_Courriers_et_missions;Courrier / lettre;SARL;DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;5;539
+MODELES/09_Courriers_et_missions/Courrier_lettre__Forme_non_precisee.docx;09_Courriers_et_missions;Courrier / lettre;Forme non precisee;CABINET, DATE, EXERCICE, MONTANT, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE;73;1999
+MODELES/09_Courriers_et_missions/Courrier_lettre__Forme_non_precisee__v2.docx;09_Courriers_et_missions;Courrier / lettre;Forme non precisee;ADRESSE_SIEGE, ANNEE, RAISON_SOCIALE;10;952
+MODELES/09_Courriers_et_missions/Courrier_lettre__Forme_non_precisee__v3.docx;09_Courriers_et_missions;Courrier / lettre;Forme non precisee;CABINET, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;4;1241
+MODELES/09_Courriers_et_missions/Courrier_lettre__Forme_non_precisee__v4.docx;09_Courriers_et_missions;Courrier / lettre;Forme non precisee;ADRESSE_SIEGE, BANQUE, CABINET, DATE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;4;673
+MODELES/09_Courriers_et_missions/Courrier_lettre__SA.docx;09_Courriers_et_missions;Courrier / lettre;SA;ADRESSE_SIEGE, MOIS_ANNEE, NOM_PERSONNE, RAISON_SOCIALE;10;1016
+MODELES/09_Courriers_et_missions/Courrier_lettre__SA__v2.docx;09_Courriers_et_missions;Courrier / lettre;SA;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;4;580
+MODELES/09_Courriers_et_missions/Courrier_lettre__SA__v3.docx;09_Courriers_et_missions;Courrier / lettre;SA;DATE, NOM_PERSONNE, RAISON_SOCIALE;3;433
+MODELES/09_Courriers_et_missions/Courrier_lettre__SA__v4.docx;09_Courriers_et_missions;Courrier / lettre;SA;ADRESSE_SIEGE, DATE, NOM_PERSONNE, RAISON_SOCIALE;2;1086
+MODELES/09_Courriers_et_missions/Courrier_lettre__SARL.docx;09_Courriers_et_missions;Courrier / lettre;SARL;ADRESSE_SIEGE, MOIS_ANNEE, NATIONALITE, RAISON_SOCIALE;80;894
+MODELES/09_Courriers_et_missions/Courrier_lettre__SARL__v2.docx;09_Courriers_et_missions;Courrier / lettre;SARL;ADRESSE_SIEGE, MOIS_ANNEE, NOM_PERSONNE, RAISON_SOCIALE;19;456
+MODELES/09_Courriers_et_missions/Courrier_lettre__SARL__v3.docx;09_Courriers_et_missions;Courrier / lettre;SARL;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;5;493
+MODELES/09_Courriers_et_missions/Courrier_lettre__SARL__v4.docx;09_Courriers_et_missions;Courrier / lettre;SARL;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;5;519
 MODELES/09_Courriers_et_missions/Courrier_lettre__SARL_AU.docx;09_Courriers_et_missions;Courrier / lettre;SARL AU;DATE, NOM_PERSONNE, RAISON_SOCIALE;4;428
-MODELES/09_Courriers_et_missions/Courrier_lettre__SARL_AU__v2.docx;09_Courriers_et_missions;Courrier / lettre;SARL AU;ADRESSE_SIEGE, DATE, RAISON_SOCIALE;2;809
-MODELES/09_Courriers_et_missions/Courrier_lettre__SCI.docx;09_Courriers_et_missions;Courrier / lettre;SCI;ADRESSE_SIEGE, DATE, RAISON_SOCIALE;3;939
-MODELES/09_Courriers_et_missions/Courrier_lettre__SCI__v2.docx;09_Courriers_et_missions;Courrier / lettre;SCI;DATE, RAISON_SOCIALE;3;607
-MODELES/09_Courriers_et_missions/Courrier_lettre__SCI__v3.docx;09_Courriers_et_missions;Courrier / lettre;SCI;ADRESSE_SIEGE, DATE;2;835
-MODELES/09_Courriers_et_missions/Courrier_lettre__SCI__v4.docx;09_Courriers_et_missions;Courrier / lettre;SCI;ADRESSE_SIEGE, DATE;2;714
-MODELES/09_Courriers_et_missions/Courrier_lettre__SNC.docx;09_Courriers_et_missions;Courrier / lettre;SNC;ADRESSE_SIEGE, ANNEE, NOM_PERSONNE;28;712
+MODELES/09_Courriers_et_missions/Courrier_lettre__SARL_AU__v2.docx;09_Courriers_et_missions;Courrier / lettre;SARL AU;ADRESSE_SIEGE, DATE, RAISON_SOCIALE;2;740
+MODELES/09_Courriers_et_missions/Courrier_lettre__SCI.docx;09_Courriers_et_missions;Courrier / lettre;SCI;ADRESSE_SIEGE, ANNEE, NOM_PERSONNE, RAISON_SOCIALE;4;796
+MODELES/09_Courriers_et_missions/Courrier_lettre__SCI__v2.docx;09_Courriers_et_missions;Courrier / lettre;SCI;ADRESSE_SIEGE, DATE, RAISON_SOCIALE;4;666
+MODELES/09_Courriers_et_missions/Courrier_lettre__SCI__v3.docx;09_Courriers_et_missions;Courrier / lettre;SCI;ADRESSE_SIEGE, DATE, RAISON_SOCIALE;3;925
+MODELES/09_Courriers_et_missions/Courrier_lettre__SCI__v4.docx;09_Courriers_et_missions;Courrier / lettre;SCI;DATE, RAISON_SOCIALE;3;607
+MODELES/09_Courriers_et_missions/Courrier_lettre__SNC.docx;09_Courriers_et_missions;Courrier / lettre;SNC;ADRESSE_SIEGE, ANNEE, NOM_PERSONNE;28;698
 MODELES/09_Courriers_et_missions/Courrier_lettre__SNC__v2.docx;09_Courriers_et_missions;Courrier / lettre;SNC;DATE, NATIONALITE, NOM_PERSONNE;19;443
-MODELES/09_Courriers_et_missions/Courrier_lettre__SNC__v3.docx;09_Courriers_et_missions;Courrier / lettre;SNC;ADRESSE_SIEGE, ANNEE, RAISON_SOCIALE;11;947
-MODELES/09_Courriers_et_missions/Courrier_lettre__SNC__v4.docx;09_Courriers_et_missions;Courrier / lettre;SNC;MOIS_ANNEE, MONTANT, RAISON_SOCIALE;4;507
-MODELES/09_Courriers_et_missions/Facture_honoraires__Forme_non_precisee.docx;09_Courriers_et_missions;Facture / honoraires;Forme non precisee;ANNEE, DATE, EXERCICE, MONTANT, NUMERO_FACTURE, RAISON_SOCIALE;287;607
-MODELES/09_Courriers_et_missions/Facture_honoraires__Forme_non_precisee__v2.docx;09_Courriers_et_missions;Facture / honoraires;Forme non precisee;DATE, MONTANT, NUMERO_FACTURE, RAISON_SOCIALE;101;1095
-MODELES/09_Courriers_et_missions/Facture_honoraires__Forme_non_precisee__v3.docx;09_Courriers_et_missions;Facture / honoraires;Forme non precisee;DATE, MONTANT, NUMERO_FACTURE, RAISON_SOCIALE;46;689
-MODELES/09_Courriers_et_missions/Facture_honoraires__Forme_non_precisee__v4.docx;09_Courriers_et_missions;Facture / honoraires;Forme non precisee;DATE, EXERCICE, MONTANT, NOM_PERSONNE, NUMERO_FACTURE, RAISON_SOCIALE;41;699
-MODELES/09_Courriers_et_missions/Facture_honoraires__SA.docx;09_Courriers_et_missions;Facture / honoraires;SA;BANQUE, DATE, NOM_PERSONNE, NUMERO_FACTURE, PATENTE, RAISON_SOCIALE, RC, TELEPHONE;1;904
-MODELES/09_Courriers_et_missions/Facture_honoraires__SARL.docx;09_Courriers_et_missions;Facture / honoraires;SARL;CNSS, DATE, IDENTIFIANT_FISCAL, NATIONALITE, NOM_PERSONNE, NUMERO_FACTURE, PATENTE, RAISON_SOCIALE, RC;1;1576
-MODELES/09_Courriers_et_missions/Facture_honoraires__SARL_AU.docx;09_Courriers_et_missions;Facture / honoraires;SARL AU;CNSS, IDENTIFIANT_FISCAL, NOM_PERSONNE, NUMERO_FACTURE, PATENTE, RAISON_SOCIALE, RC;2;644
-MODELES/09_Courriers_et_missions/Lettre_de_mission__Forme_non_precisee.docx;09_Courriers_et_missions;Lettre de mission;Forme non precisee;DATE, MONTANT, NUMERO_FACTURE, RAISON_SOCIALE;1;753
-MODELES/09_Courriers_et_missions/Lettre_de_mission__GIE.docx;09_Courriers_et_missions;Lettre de mission;GIE;ANNEE, CABINET, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;1;6760
-MODELES/09_Courriers_et_missions/Lettre_de_mission__SNC.docx;09_Courriers_et_missions;Lettre de mission;SNC;CABINET, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;116;3111
+MODELES/09_Courriers_et_missions/Courrier_lettre__SNC__v3.docx;09_Courriers_et_missions;Courrier / lettre;SNC;ADRESSE_SIEGE, ANNEE, RAISON_SOCIALE;11;932
+MODELES/09_Courriers_et_missions/Courrier_lettre__SNC__v4.docx;09_Courriers_et_missions;Courrier / lettre;SNC;MOIS_ANNEE, MONTANT, RAISON_SOCIALE;4;508
+MODELES/09_Courriers_et_missions/Facture_honoraires__Forme_non_precisee.docx;09_Courriers_et_missions;Facture / honoraires;Forme non precisee;ADRESSE_SIEGE, ANNEE, EXERCICE, MOIS_ANNEE, MONTANT, NUMERO_FACTURE, RAISON_SOCIALE;239;585
+MODELES/09_Courriers_et_missions/Facture_honoraires__Forme_non_precisee__v2.docx;09_Courriers_et_missions;Facture / honoraires;Forme non precisee;DATE, MONTANT, NUMERO_FACTURE, RAISON_SOCIALE;101;1063
+MODELES/09_Courriers_et_missions/Facture_honoraires__Forme_non_precisee__v3.docx;09_Courriers_et_missions;Facture / honoraires;Forme non precisee;DATE, MONTANT, NUMERO_FACTURE, RAISON_SOCIALE;63;579
+MODELES/09_Courriers_et_missions/Facture_honoraires__Forme_non_precisee__v4.docx;09_Courriers_et_missions;Facture / honoraires;Forme non precisee;ADRESSE_SIEGE, DATE, EXERCICE, MONTANT, NUMERO_FACTURE, RAISON_SOCIALE;58;614
+MODELES/09_Courriers_et_missions/Facture_honoraires__SA.docx;09_Courriers_et_missions;Facture / honoraires;SA;ADRESSE_SIEGE, BANQUE, DATE, NOM_PERSONNE, NUMERO_FACTURE, PATENTE, RAISON_SOCIALE, RC, TELEPHONE;1;909
+MODELES/09_Courriers_et_missions/Facture_honoraires__SARL.docx;09_Courriers_et_missions;Facture / honoraires;SARL;ADRESSE_SIEGE, CNSS, DATE, IDENTIFIANT_FISCAL, NATIONALITE, NOM_PERSONNE, NUMERO_FACTURE, PATENTE, RAISON_SOCIALE, RC;1;1406
+MODELES/09_Courriers_et_missions/Facture_honoraires__SARL_AU.docx;09_Courriers_et_missions;Facture / honoraires;SARL AU;ADRESSE_SIEGE, CNSS, IDENTIFIANT_FISCAL, NOM_PERSONNE, NUMERO_FACTURE, PATENTE, RAISON_SOCIALE, RC;2;626
+MODELES/09_Courriers_et_missions/Lettre_de_mission__Forme_non_precisee.docx;09_Courriers_et_missions;Lettre de mission;Forme non precisee;ADRESSE_SIEGE, DATE, MONTANT, NUMERO_FACTURE, RAISON_SOCIALE;1;681
+MODELES/09_Courriers_et_missions/Lettre_de_mission__GIE.docx;09_Courriers_et_missions;Lettre de mission;GIE;ADRESSE_SIEGE, ANNEE, CABINET, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;1;6767
+MODELES/09_Courriers_et_missions/Lettre_de_mission__SNC.docx;09_Courriers_et_missions;Lettre de mission;SNC;CABINET, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;116;3094
 MODELES/10_Divers/Audit_juridique__Forme_non_precisee.docx;10_Divers;Audit juridique;Forme non precisee;;1;797
-MODELES/10_Divers/Audit_juridique__SA.docx;10_Divers;Audit juridique;SA;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;3;25682
-MODELES/10_Divers/Autre__Association.docx;10_Divers;Autre;Association;ADRESSE_PERSONNE, NATIONALITE;2;2193
-MODELES/10_Divers/Autre__Forme_non_precisee.docx;10_Divers;Autre;Forme non precisee;ADRESSE_SIEGE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;4;3463
-MODELES/10_Divers/Autre__Forme_non_precisee__v2.docx;10_Divers;Autre;Forme non precisee;ADRESSE_PERSONNE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;4;2831
-MODELES/10_Divers/Autre__Forme_non_precisee__v3.docx;10_Divers;Autre;Forme non precisee;ADRESSE_SIEGE, CABINET, DATE, NOM_PERSONNE;4;1278
-MODELES/10_Divers/Autre__Forme_non_precisee__v4.docx;10_Divers;Autre;Forme non precisee;ADRESSE_SIEGE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;3;2944
+MODELES/10_Divers/Audit_juridique__SA.docx;10_Divers;Audit juridique;SA;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;3;25677
+MODELES/10_Divers/Autre__Association.docx;10_Divers;Autre;Association;ADRESSE_PERSONNE, NATIONALITE;2;2187
+MODELES/10_Divers/Autre__Forme_non_precisee.docx;10_Divers;Autre;Forme non precisee;ADRESSE_SIEGE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;4;3424
+MODELES/10_Divers/Autre__Forme_non_precisee__v2.docx;10_Divers;Autre;Forme non precisee;ADRESSE_PERSONNE, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;4;2641
+MODELES/10_Divers/Autre__Forme_non_precisee__v3.docx;10_Divers;Autre;Forme non precisee;ADRESSE_SIEGE, CABINET, DATE, NOM_PERSONNE;4;1260
+MODELES/10_Divers/Autre__Forme_non_precisee__v4.docx;10_Divers;Autre;Forme non precisee;ADRESSE_SIEGE;3;810
 MODELES/10_Divers/Autre__SA.docx;10_Divers;Autre;SA;ANNEE, CABINET, DATE, NOM_PERSONNE, RAISON_SOCIALE;14;567
-MODELES/10_Divers/Autre__SA__v2.docx;10_Divers;Autre;SA;ADRESSE_SIEGE, CABINET, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;7;1042
-MODELES/10_Divers/Autre__SA__v3.docx;10_Divers;Autre;SA;ADRESSE_PERSONNE, ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;6;6280
-MODELES/10_Divers/Autre__SA__v4.docx;10_Divers;Autre;SA;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE;5;1794
-MODELES/10_Divers/Autre__SARL.docx;10_Divers;Autre;SARL;ADRESSE_SIEGE, MONTANT, RAISON_SOCIALE;61;714
-MODELES/10_Divers/Autre__SARL__v2.docx;10_Divers;Autre;SARL;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE, RC;7;1790
-MODELES/10_Divers/Autre__SARL__v3.docx;10_Divers;Autre;SARL;DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;6;2253
-MODELES/10_Divers/Autre__SARL__v4.docx;10_Divers;Autre;SARL;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE;6;1892
-MODELES/10_Divers/Autre__SARL_AU.docx;10_Divers;Autre;SARL AU;ADRESSE_SIEGE, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;9;1631
-MODELES/10_Divers/Autre__SARL_AU__v2.docx;10_Divers;Autre;SARL AU;ADRESSE_SIEGE, ANNEE, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;3;2190
-MODELES/10_Divers/Autre__SARL_AU__v3.docx;10_Divers;Autre;SARL AU;ADRESSE_SIEGE, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;2;2055
-MODELES/10_Divers/Autre__SARL_AU__v4.docx;10_Divers;Autre;SARL AU;ADRESSE_SIEGE, CABINET, DATE, MONTANT, RAISON_SOCIALE, RC;2;1141
-MODELES/10_Divers/Autre__SAS.docx;10_Divers;Autre;SAS;ADRESSE_SIEGE, CIN, DATE, MONTANT, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE, RC;1;1307
-MODELES/10_Divers/Autre__SCI.docx;10_Divers;Autre;SCI;ADRESSE_SIEGE, CABINET, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;8;4126
-MODELES/10_Divers/Autre__SCI__v2.docx;10_Divers;Autre;SCI;ADRESSE_SIEGE, CABINET, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;4;3855
-MODELES/10_Divers/Autre__SCI__v3.docx;10_Divers;Autre;SCI;ADRESSE_SIEGE, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;4;1646
-MODELES/10_Divers/Autre__SCI__v4.docx;10_Divers;Autre;SCI;ADRESSE_SIEGE, CABINET, DATE, MONTANT, NOM_PERSONNE;3;4530
-MODELES/10_Divers/Autre__SNC.docx;10_Divers;Autre;SNC;ADRESSE_SIEGE, CABINET, DATE, MONTANT, RAISON_SOCIALE, RC;25;858
-MODELES/10_Divers/Nomination_mandat__Association.docx;10_Divers;Nomination / mandat;Association;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE;3;2488
-MODELES/10_Divers/Nomination_mandat__Forme_non_precisee.docx;10_Divers;Nomination / mandat;Forme non precisee;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, DATE_NAISSANCE, EXERCICE, MONTANT, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE, RC;228;4177
-MODELES/10_Divers/Nomination_mandat__Forme_non_precisee__v2.docx;10_Divers;Nomination / mandat;Forme non precisee;ADRESSE_SIEGE, CABINET, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;14;1553
-MODELES/10_Divers/Nomination_mandat__SA.docx;10_Divers;Nomination / mandat;SA;ADRESSE_SIEGE, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;24;1266
-MODELES/10_Divers/Nomination_mandat__SA__v2.docx;10_Divers;Nomination / mandat;SA;ADRESSE_SIEGE, DATE, EXERCICE, MONTANT, RAISON_SOCIALE;23;1449
-MODELES/10_Divers/Nomination_mandat__SA__v3.docx;10_Divers;Nomination / mandat;SA;ADRESSE_SIEGE, ANNEE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;9;1728
-MODELES/10_Divers/Nomination_mandat__SA__v4.docx;10_Divers;Nomination / mandat;SA;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;6;1605
-MODELES/10_Divers/Nomination_mandat__SARL.docx;10_Divers;Nomination / mandat;SARL;ADRESSE_SIEGE, ANNEE, CABINET, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;118;1514
-MODELES/10_Divers/Nomination_mandat__SARL__v2.docx;10_Divers;Nomination / mandat;SARL;ADRESSE_SIEGE, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;14;1310
-MODELES/10_Divers/Nomination_mandat__SARL__v3.docx;10_Divers;Nomination / mandat;SARL;ADRESSE_SIEGE, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;13;2332
-MODELES/10_Divers/Nomination_mandat__SARL__v4.docx;10_Divers;Nomination / mandat;SARL;ADRESSE_SIEGE, EXERCICE, MOIS_ANNEE, MONTANT, RAISON_SOCIALE, RC;12;1806
-MODELES/10_Divers/Nomination_mandat__SARL_AU.docx;10_Divers;Nomination / mandat;SARL AU;ADRESSE_SIEGE, ANNEE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;12;1419
-MODELES/10_Divers/Nomination_mandat__SARL_AU__v2.docx;10_Divers;Nomination / mandat;SARL AU;ADRESSE_SIEGE, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;4;1909
-MODELES/10_Divers/Nomination_mandat__SARL_AU__v3.docx;10_Divers;Nomination / mandat;SARL AU;ADRESSE_PERSONNE, ADRESSE_SIEGE, CABINET, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE;3;3331
-MODELES/10_Divers/Nomination_mandat__SARL_AU__v4.docx;10_Divers;Nomination / mandat;SARL AU;ADRESSE_PERSONNE, ADRESSE_SIEGE, CABINET, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, PASSEPORT, RAISON_SOCIALE;3;2882
-MODELES/10_Divers/Nomination_mandat__SAS.docx;10_Divers;Nomination / mandat;SAS;ADRESSE_SIEGE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;2;1573
-MODELES/10_Divers/Nomination_mandat__SCI.docx;10_Divers;Nomination / mandat;SCI;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE, RC;9;4647
-MODELES/10_Divers/Nomination_mandat__SCI__v2.docx;10_Divers;Nomination / mandat;SCI;ADRESSE_PERSONNE, ADRESSE_SIEGE, ANNEE, CIN, DATE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_FACTURE, RAISON_SOCIALE;7;19784
-MODELES/10_Divers/Nomination_mandat__SCI__v3.docx;10_Divers;Nomination / mandat;SCI;MONTANT, NOM_PERSONNE, RAISON_SOCIALE;2;708
-MODELES/10_Divers/Nomination_mandat__SNC.docx;10_Divers;Nomination / mandat;SNC;ADRESSE_SIEGE, CABINET, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;238;1467
-MODELES/10_Divers/Nomination_mandat__SNC__v2.docx;10_Divers;Nomination / mandat;SNC;MONTANT, NOM_PERSONNE, RAISON_SOCIALE;141;700
-MODELES/10_Divers/Nomination_mandat__SNC__v3.docx;10_Divers;Nomination / mandat;SNC;ADRESSE_SIEGE, ANNEE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;30;1447
-MODELES/10_Divers/Procuration_pouvoir__Forme_non_precisee.docx;10_Divers;Procuration / pouvoir;Forme non precisee;DATE, MONTANT, NOM_PERSONNE, NUMERO_FACTURE, RAISON_SOCIALE;15;940
-MODELES/10_Divers/Procuration_pouvoir__Forme_non_precisee__v2.docx;10_Divers;Procuration / pouvoir;Forme non precisee;BANQUE, CABINET, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;3;1055
-MODELES/10_Divers/Procuration_pouvoir__Forme_non_precisee__v3.docx;10_Divers;Procuration / pouvoir;Forme non precisee;DATE, MONTANT, NOM_PERSONNE, NUMERO_FACTURE;2;913
-MODELES/10_Divers/Procuration_pouvoir__Forme_non_precisee__v4.docx;10_Divers;Procuration / pouvoir;Forme non precisee;DATE, MONTANT, NOM_PERSONNE, NUMERO_FACTURE;2;938
-MODELES/10_Divers/Procuration_pouvoir__SA.docx;10_Divers;Procuration / pouvoir;SA;ADRESSE_PERSONNE, CABINET, DATE_NAISSANCE, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE;3;911
-MODELES/10_Divers/Procuration_pouvoir__SA__v2.docx;10_Divers;Procuration / pouvoir;SA;ADRESSE_PERSONNE, ANNEE, CABINET, CIN, NOM_PERSONNE, RAISON_SOCIALE;2;1010
-MODELES/10_Divers/Procuration_pouvoir__SA__v3.docx;10_Divers;Procuration / pouvoir;SA;ADRESSE_PERSONNE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE;2;899
-MODELES/10_Divers/Procuration_pouvoir__SA__v4.docx;10_Divers;Procuration / pouvoir;SA;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;2;926
-MODELES/10_Divers/Procuration_pouvoir__SARL.docx;10_Divers;Procuration / pouvoir;SARL;ADRESSE_PERSONNE, CABINET, CIN, DATE_NAISSANCE, NOM_PERSONNE, RAISON_SOCIALE;149;1047
-MODELES/10_Divers/Procuration_pouvoir__SARL__v2.docx;10_Divers;Procuration / pouvoir;SARL;ADRESSE_PERSONNE, CABINET, CIN, DATE_NAISSANCE, NOM_PERSONNE, RAISON_SOCIALE;138;905
-MODELES/10_Divers/Procuration_pouvoir__SARL_AU.docx;10_Divers;Procuration / pouvoir;SARL AU;ADRESSE_PERSONNE, CABINET, NATIONALITE, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE;1;953
-MODELES/10_Divers/Procuration_pouvoir__SAS.docx;10_Divers;Procuration / pouvoir;SAS;MONTANT, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE;1;1011
+MODELES/10_Divers/Autre__SA__v2.docx;10_Divers;Autre;SA;ADRESSE_PERSONNE, ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;6;6285
+MODELES/10_Divers/Autre__SA__v3.docx;10_Divers;Autre;SA;ADRESSE_SIEGE, CABINET, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;6;1042
+MODELES/10_Divers/Autre__SA__v4.docx;10_Divers;Autre;SA;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE;5;1706
+MODELES/10_Divers/Autre__SARL.docx;10_Divers;Autre;SARL;ADRESSE_SIEGE, MONTANT, RAISON_SOCIALE;61;742
+MODELES/10_Divers/Autre__SARL__v2.docx;10_Divers;Autre;SARL;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE, RC;11;1764
+MODELES/10_Divers/Autre__SARL__v3.docx;10_Divers;Autre;SARL;DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;6;2256
+MODELES/10_Divers/Autre__SARL_AU.docx;10_Divers;Autre;SARL AU;ADRESSE_SIEGE, ANNEE, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;9;1628
+MODELES/10_Divers/Autre__SARL_AU__v2.docx;10_Divers;Autre;SARL AU;ADRESSE_SIEGE, ANNEE, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;3;2029
+MODELES/10_Divers/Autre__SARL_AU__v3.docx;10_Divers;Autre;SARL AU;ADRESSE_SIEGE, ANNEE, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;2;1906
+MODELES/10_Divers/Autre__SARL_AU__v4.docx;10_Divers;Autre;SARL AU;ADRESSE_SIEGE, CABINET, DATE, MONTANT, RAISON_SOCIALE, RC;2;990
+MODELES/10_Divers/Autre__SAS.docx;10_Divers;Autre;SAS;ADRESSE_SIEGE, CIN, DATE, MONTANT, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE, RC;1;1304
+MODELES/10_Divers/Autre__SCI.docx;10_Divers;Autre;SCI;ADRESSE_SIEGE, CABINET, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;13;4066
+MODELES/10_Divers/Autre__SCI__v2.docx;10_Divers;Autre;SCI;ADRESSE_SIEGE, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;4;1648
+MODELES/10_Divers/Autre__SCI__v3.docx;10_Divers;Autre;SCI;ADRESSE_SIEGE, CABINET, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;2;4592
+MODELES/10_Divers/Autre__SCI__v4.docx;10_Divers;Autre;SCI;ADRESSE_SIEGE, CABINET, DATE, MONTANT, NOM_PERSONNE;2;3810
+MODELES/10_Divers/Autre__SNC.docx;10_Divers;Autre;SNC;ADRESSE_SIEGE, CABINET, DATE, MONTANT, RAISON_SOCIALE, RC;25;884
+MODELES/10_Divers/Nomination_mandat__Association.docx;10_Divers;Nomination / mandat;Association;DATE, MONTANT, NOM_PERSONNE;3;2542
+MODELES/10_Divers/Nomination_mandat__Forme_non_precisee.docx;10_Divers;Nomination / mandat;Forme non precisee;ADRESSE_PERSONNE, ADRESSE_SIEGE, ANNEE, CIN, DATE, DATE_NAISSANCE, MONTANT, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE, RC;221;3915
+MODELES/10_Divers/Nomination_mandat__SA.docx;10_Divers;Nomination / mandat;SA;ADRESSE_SIEGE, DATE, EXERCICE, MONTANT, RAISON_SOCIALE;28;1451
+MODELES/10_Divers/Nomination_mandat__SA__v2.docx;10_Divers;Nomination / mandat;SA;ADRESSE_SIEGE, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;24;1272
+MODELES/10_Divers/Nomination_mandat__SA__v3.docx;10_Divers;Nomination / mandat;SA;ADRESSE_SIEGE, ANNEE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;9;1748
+MODELES/10_Divers/Nomination_mandat__SA__v4.docx;10_Divers;Nomination / mandat;SA;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;8;1610
+MODELES/10_Divers/Nomination_mandat__SARL.docx;10_Divers;Nomination / mandat;SARL;ADRESSE_SIEGE, ANNEE, CABINET, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;98;1472
+MODELES/10_Divers/Nomination_mandat__SARL__v2.docx;10_Divers;Nomination / mandat;SARL;ADRESSE_SIEGE, ANNEE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;29;1495
+MODELES/10_Divers/Nomination_mandat__SARL__v3.docx;10_Divers;Nomination / mandat;SARL;ADRESSE_SIEGE, ANNEE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;17;1449
+MODELES/10_Divers/Nomination_mandat__SARL__v4.docx;10_Divers;Nomination / mandat;SARL;ADRESSE_SIEGE, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;13;2194
+MODELES/10_Divers/Nomination_mandat__SARL_AU.docx;10_Divers;Nomination / mandat;SARL AU;ADRESSE_SIEGE, ANNEE, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;12;1420
+MODELES/10_Divers/Nomination_mandat__SARL_AU__v2.docx;10_Divers;Nomination / mandat;SARL AU;ADRESSE_SIEGE, ANNEE, DATE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;4;1906
+MODELES/10_Divers/Nomination_mandat__SARL_AU__v3.docx;10_Divers;Nomination / mandat;SARL AU;ADRESSE_PERSONNE, ADRESSE_SIEGE, CABINET, CIN, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, RAISON_SOCIALE;3;3287
+MODELES/10_Divers/Nomination_mandat__SARL_AU__v4.docx;10_Divers;Nomination / mandat;SARL AU;ADRESSE_PERSONNE, ADRESSE_SIEGE, CABINET, DATE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_DEPOT, PASSEPORT, RAISON_SOCIALE;3;2782
+MODELES/10_Divers/Nomination_mandat__SAS.docx;10_Divers;Nomination / mandat;SAS;ADRESSE_SIEGE, EXERCICE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;2;1594
+MODELES/10_Divers/Nomination_mandat__SCI.docx;10_Divers;Nomination / mandat;SCI;ADRESSE_PERSONNE, ADRESSE_SIEGE, CIN, DATE, MONTANT, NATIONALITE, NOM_PERSONNE, RAISON_SOCIALE, RC;9;4644
+MODELES/10_Divers/Nomination_mandat__SCI__v2.docx;10_Divers;Nomination / mandat;SCI;ADRESSE_PERSONNE, ADRESSE_SIEGE, ANNEE, CIN, DATE, MONTANT, NATIONALITE, NOM_PERSONNE, NUMERO_FACTURE, RAISON_SOCIALE;7;19717
+MODELES/10_Divers/Nomination_mandat__SCI__v3.docx;10_Divers;Nomination / mandat;SCI;ADRESSE_SIEGE, MOIS_ANNEE, MONTANT, RAISON_SOCIALE;2;837
+MODELES/10_Divers/Nomination_mandat__SCI__v4.docx;10_Divers;Nomination / mandat;SCI;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;2;702
+MODELES/10_Divers/Nomination_mandat__SNC.docx;10_Divers;Nomination / mandat;SNC;ADRESSE_SIEGE, CABINET, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;251;1471
+MODELES/10_Divers/Nomination_mandat__SNC__v2.docx;10_Divers;Nomination / mandat;SNC;MONTANT, NOM_PERSONNE, RAISON_SOCIALE;141;701
+MODELES/10_Divers/Nomination_mandat__SNC__v3.docx;10_Divers;Nomination / mandat;SNC;ADRESSE_SIEGE, ANNEE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE, RC;17;1427
+MODELES/10_Divers/Procuration_pouvoir__Forme_non_precisee.docx;10_Divers;Procuration / pouvoir;Forme non precisee;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, NUMERO_FACTURE, RAISON_SOCIALE;15;884
+MODELES/10_Divers/Procuration_pouvoir__Forme_non_precisee__v2.docx;10_Divers;Procuration / pouvoir;Forme non precisee;BANQUE, CABINET, DATE, MONTANT, NOM_PERSONNE, RAISON_SOCIALE;3;1060
+MODELES/10_Divers/Procuration_pouvoir__Forme_non_precisee__v3.docx;10_Divers;Procuration / pouvoir;Forme non precisee;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, NUMERO_FACTURE;2;860
+MODELES/10_Divers/Procuration_pouvoir__Forme_non_precisee__v4.docx;10_Divers;Procuration / pouvoir;Forme non precisee;ADRESSE_SIEGE, DATE, MONTANT, NOM_PERSONNE, NUMERO_FACTURE;2;885
+MODELES/10_Divers/Procuration_pouvoir__SA.docx;10_Divers;Procuration / pouvoir;SA;ADRESSE_PERSONNE, ADRESSE_SIEGE, CABINET, DATE_NAISSANCE, NATIONALITE, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE;3;907
+MODELES/10_Divers/Procuration_pouvoir__SA__v2.docx;10_Divers;Procuration / pouvoir;SA;ADRESSE_PERSONNE, ADRESSE_SIEGE, CABINET, DATE_NAISSANCE, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE;3;866
+MODELES/10_Divers/Procuration_pouvoir__SA__v3.docx;10_Divers;Procuration / pouvoir;SA;ADRESSE_PERSONNE, ADRESSE_SIEGE, CABINET, DATE, DATE_NAISSANCE, NATIONALITE, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE;2;916
+MODELES/10_Divers/Procuration_pouvoir__SA__v4.docx;10_Divers;Procuration / pouvoir;SA;ADRESSE_PERSONNE, ADRESSE_SIEGE, DATE_NAISSANCE, MONTANT, NATIONALITE, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE;2;902
+MODELES/10_Divers/Procuration_pouvoir__SARL.docx;10_Divers;Procuration / pouvoir;SARL;ADRESSE_PERSONNE, ANNEE, CABINET, CIN, NOM_PERSONNE, RAISON_SOCIALE;150;1019
+MODELES/10_Divers/Procuration_pouvoir__SARL__v2.docx;10_Divers;Procuration / pouvoir;SARL;ADRESSE_PERSONNE, ANNEE, CABINET, CIN, NOM_PERSONNE, RAISON_SOCIALE;139;879
+MODELES/10_Divers/Procuration_pouvoir__SARL_AU.docx;10_Divers;Procuration / pouvoir;SARL AU;ADRESSE_PERSONNE, ADRESSE_SIEGE, CABINET, NATIONALITE, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE;1;890
+MODELES/10_Divers/Procuration_pouvoir__SAS.docx;10_Divers;Procuration / pouvoir;SAS;ADRESSE_SIEGE, MONTANT, NOM_PERSONNE, PASSEPORT, RAISON_SOCIALE;1;1011
 MODELES/10_Divers/Procuration_pouvoir__SCI.docx;10_Divers;Procuration / pouvoir;SCI;MONTANT, RAISON_SOCIALE;1;1811

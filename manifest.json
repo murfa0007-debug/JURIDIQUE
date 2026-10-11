@@ -1,0 +1,2305 @@
+{
+ "description": "Base de modèles juridiques à usage d'agent : choisir un modèle, remplir les champs {{...}}, produire le document final.",
+ "mode_demploi": [
+  "1. Chercher dans 'modeles' le type de document et la forme sociale souhaités.",
+  "2. Lire la liste 'champs' du modèle retenu et rassembler les valeurs correspondantes.",
+  "3. Remplacer chaque marqueur {{CHAMP}} du fichier .docx par la valeur (voir outils/remplir.py).",
+  "4. Enregistrer le document final."
+ ],
+ "regles": [
+  "Ne jamais laisser un marqueur {{...}} non rempli dans le document final.",
+  "Chaque couple type de document × forme sociale dispose d'un seul modèle : le plus représentatif du fonds d'origine (celui utilisé par le plus grand nombre de dossiers).",
+  "Les champs sont décrits dans champs.json (format attendu et exemple)."
+ ],
+ "nb_modeles": 139,
+ "familles": [
+  "01_Assemblees_generales",
+  "02_Constitution_et_statuts",
+  "03_Capital",
+  "04_Cessions_et_transmissions",
+  "05_Modifications_statutaires",
+  "06_Dissolution_et_fusion",
+  "07_Formalites",
+  "08_Contrats",
+  "09_Courriers_et_missions",
+  "10_Divers"
+ ],
+ "champs_disponibles": [
+  "ADRESSE_PERSONNE",
+  "ADRESSE_SIEGE",
+  "ANNEE",
+  "BANQUE",
+  "CABINET",
+  "CIN",
+  "CNSS",
+  "DATE",
+  "DATE_NAISSANCE",
+  "EXERCICE",
+  "IDENTIFIANT_FISCAL",
+  "MOIS_ANNEE",
+  "MONTANT",
+  "NATIONALITE",
+  "NOM_PERSONNE",
+  "NUMERO_DEPOT",
+  "NUMERO_FACTURE",
+  "PASSEPORT",
+  "PATENTE",
+  "RAISON_SOCIALE",
+  "RC",
+  "RIB",
+  "TELEPHONE"
+ ],
+ "modeles": [
+  {
+   "fichier": "MODELES/01_Assemblees_generales/Convocation__Forme_non_precisee.docx",
+   "famille": "01_Assemblees_generales",
+   "type": "Convocation",
+   "forme_sociale": "Forme non precisee",
+   "quand_utiliser": "Convoquer les associés ou les actionnaires à une assemblée",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "ANNEE",
+    "DATE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 85
+  },
+  {
+   "fichier": "MODELES/01_Assemblees_generales/Convocation__SA.docx",
+   "famille": "01_Assemblees_generales",
+   "type": "Convocation",
+   "forme_sociale": "SA",
+   "quand_utiliser": "Convoquer les associés ou les actionnaires à une assemblée",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "DATE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 7
+  },
+  {
+   "fichier": "MODELES/01_Assemblees_generales/Convocation__SARL.docx",
+   "famille": "01_Assemblees_generales",
+   "type": "Convocation",
+   "forme_sociale": "SARL",
+   "quand_utiliser": "Convoquer les associés ou les actionnaires à une assemblée",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "ANNEE",
+    "DATE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE",
+    "RC"
+   ],
+   "nb_documents_representes": 10
+  },
+  {
+   "fichier": "MODELES/01_Assemblees_generales/Convocation__SAS.docx",
+   "famille": "01_Assemblees_generales",
+   "type": "Convocation",
+   "forme_sociale": "SAS",
+   "quand_utiliser": "Convoquer les associés ou les actionnaires à une assemblée",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "DATE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 1
+  },
+  {
+   "fichier": "MODELES/01_Assemblees_generales/Convocation__SCI.docx",
+   "famille": "01_Assemblees_generales",
+   "type": "Convocation",
+   "forme_sociale": "SCI",
+   "quand_utiliser": "Convoquer les associés ou les actionnaires à une assemblée",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "ANNEE",
+    "DATE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 21
+  },
+  {
+   "fichier": "MODELES/01_Assemblees_generales/Convocation__SNC.docx",
+   "famille": "01_Assemblees_generales",
+   "type": "Convocation",
+   "forme_sociale": "SNC",
+   "quand_utiliser": "Convoquer les associés ou les actionnaires à une assemblée",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "ANNEE",
+    "CABINET",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE",
+    "RC",
+    "DATE"
+   ],
+   "nb_documents_representes": 2
+  },
+  {
+   "fichier": "MODELES/01_Assemblees_generales/Feuille_de_presence__SA.docx",
+   "famille": "01_Assemblees_generales",
+   "type": "Feuille de presence",
+   "forme_sociale": "SA",
+   "quand_utiliser": "Établir la feuille de présence d'une assemblée",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 2
+  },
+  {
+   "fichier": "MODELES/01_Assemblees_generales/Feuille_de_presence__SARL.docx",
+   "famille": "01_Assemblees_generales",
+   "type": "Feuille de presence",
+   "forme_sociale": "SARL",
+   "quand_utiliser": "Établir la feuille de présence d'une assemblée",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "MONTANT",
+    "NOM_PERSONNE"
+   ],
+   "nb_documents_representes": 5
+  },
+  {
+   "fichier": "MODELES/01_Assemblees_generales/Feuille_de_presence__SARL_AU.docx",
+   "famille": "01_Assemblees_generales",
+   "type": "Feuille de presence",
+   "forme_sociale": "SARL AU",
+   "quand_utiliser": "Établir la feuille de présence d'une assemblée",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 1
+  },
+  {
+   "fichier": "MODELES/01_Assemblees_generales/Feuille_de_presence__SNC.docx",
+   "famille": "01_Assemblees_generales",
+   "type": "Feuille de presence",
+   "forme_sociale": "SNC",
+   "quand_utiliser": "Établir la feuille de présence d'une assemblée",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 1
+  },
+  {
+   "fichier": "MODELES/01_Assemblees_generales/Proces_verbal_AGE__Forme_non_precisee.docx",
+   "famille": "01_Assemblees_generales",
+   "type": "Proces-verbal AGE",
+   "forme_sociale": "Forme non precisee",
+   "quand_utiliser": "Rédiger le procès-verbal d'assemblée générale extraordinaire (modification des statuts, capital, etc.)",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "CABINET",
+    "DATE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE",
+    "RC"
+   ],
+   "nb_documents_representes": 3
+  },
+  {
+   "fichier": "MODELES/01_Assemblees_generales/Proces_verbal_AGE__SA.docx",
+   "famille": "01_Assemblees_generales",
+   "type": "Proces-verbal AGE",
+   "forme_sociale": "SA",
+   "quand_utiliser": "Rédiger le procès-verbal d'assemblée générale extraordinaire (modification des statuts, capital, etc.)",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "CABINET",
+    "DATE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE",
+    "RC"
+   ],
+   "nb_documents_representes": 8
+  },
+  {
+   "fichier": "MODELES/01_Assemblees_generales/Proces_verbal_AGE__SARL.docx",
+   "famille": "01_Assemblees_generales",
+   "type": "Proces-verbal AGE",
+   "forme_sociale": "SARL",
+   "quand_utiliser": "Rédiger le procès-verbal d'assemblée générale extraordinaire (modification des statuts, capital, etc.)",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "CABINET",
+    "DATE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE",
+    "RC"
+   ],
+   "nb_documents_representes": 45
+  },
+  {
+   "fichier": "MODELES/01_Assemblees_generales/Proces_verbal_AGE__SARL_AU.docx",
+   "famille": "01_Assemblees_generales",
+   "type": "Proces-verbal AGE",
+   "forme_sociale": "SARL AU",
+   "quand_utiliser": "Rédiger le procès-verbal d'assemblée générale extraordinaire (modification des statuts, capital, etc.)",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 3
+  },
+  {
+   "fichier": "MODELES/01_Assemblees_generales/Proces_verbal_AGE__SCI.docx",
+   "famille": "01_Assemblees_generales",
+   "type": "Proces-verbal AGE",
+   "forme_sociale": "SCI",
+   "quand_utiliser": "Rédiger le procès-verbal d'assemblée générale extraordinaire (modification des statuts, capital, etc.)",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 12
+  },
+  {
+   "fichier": "MODELES/01_Assemblees_generales/Proces_verbal_AGE__SNC.docx",
+   "famille": "01_Assemblees_generales",
+   "type": "Proces-verbal AGE",
+   "forme_sociale": "SNC",
+   "quand_utiliser": "Rédiger le procès-verbal d'assemblée générale extraordinaire (modification des statuts, capital, etc.)",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "CABINET",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE",
+    "RC"
+   ],
+   "nb_documents_representes": 85
+  },
+  {
+   "fichier": "MODELES/01_Assemblees_generales/Proces_verbal_AGO__SA.docx",
+   "famille": "01_Assemblees_generales",
+   "type": "Proces-verbal AGO",
+   "forme_sociale": "SA",
+   "quand_utiliser": "Rédiger le procès-verbal d'assemblée générale ordinaire annuelle (approbation des comptes, quitus)",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "ANNEE",
+    "CABINET",
+    "DATE",
+    "EXERCICE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 9
+  },
+  {
+   "fichier": "MODELES/01_Assemblees_generales/Proces_verbal_AGO__SARL.docx",
+   "famille": "01_Assemblees_generales",
+   "type": "Proces-verbal AGO",
+   "forme_sociale": "SARL",
+   "quand_utiliser": "Rédiger le procès-verbal d'assemblée générale ordinaire annuelle (approbation des comptes, quitus)",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "ANNEE",
+    "DATE",
+    "EXERCICE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE",
+    "RC"
+   ],
+   "nb_documents_representes": 27
+  },
+  {
+   "fichier": "MODELES/01_Assemblees_generales/Proces_verbal_AGO__SARL_AU.docx",
+   "famille": "01_Assemblees_generales",
+   "type": "Proces-verbal AGO",
+   "forme_sociale": "SARL AU",
+   "quand_utiliser": "Rédiger le procès-verbal d'assemblée générale ordinaire annuelle (approbation des comptes, quitus)",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 2
+  },
+  {
+   "fichier": "MODELES/01_Assemblees_generales/Proces_verbal_AGO__SAS.docx",
+   "famille": "01_Assemblees_generales",
+   "type": "Proces-verbal AGO",
+   "forme_sociale": "SAS",
+   "quand_utiliser": "Rédiger le procès-verbal d'assemblée générale ordinaire annuelle (approbation des comptes, quitus)",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "ANNEE",
+    "DATE",
+    "EXERCICE",
+    "MOIS_ANNEE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE",
+    "RC"
+   ],
+   "nb_documents_representes": 2
+  },
+  {
+   "fichier": "MODELES/01_Assemblees_generales/Proces_verbal_AGO__SCI.docx",
+   "famille": "01_Assemblees_generales",
+   "type": "Proces-verbal AGO",
+   "forme_sociale": "SCI",
+   "quand_utiliser": "Rédiger le procès-verbal d'assemblée générale ordinaire annuelle (approbation des comptes, quitus)",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "ANNEE",
+    "DATE",
+    "EXERCICE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE",
+    "RC"
+   ],
+   "nb_documents_representes": 1
+  },
+  {
+   "fichier": "MODELES/01_Assemblees_generales/Proces_verbal_AGO__SNC.docx",
+   "famille": "01_Assemblees_generales",
+   "type": "Proces-verbal AGO",
+   "forme_sociale": "SNC",
+   "quand_utiliser": "Rédiger le procès-verbal d'assemblée générale ordinaire annuelle (approbation des comptes, quitus)",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "ANNEE",
+    "DATE",
+    "EXERCICE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 163
+  },
+  {
+   "fichier": "MODELES/01_Assemblees_generales/Proces_verbal_CA__Forme_non_precisee.docx",
+   "famille": "01_Assemblees_generales",
+   "type": "Proces-verbal CA",
+   "forme_sociale": "Forme non precisee",
+   "quand_utiliser": "Rédiger le procès-verbal de réunion du conseil d'administration",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "ANNEE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 35
+  },
+  {
+   "fichier": "MODELES/01_Assemblees_generales/Proces_verbal_CA__GIE.docx",
+   "famille": "01_Assemblees_generales",
+   "type": "Proces-verbal CA",
+   "forme_sociale": "GIE",
+   "quand_utiliser": "Rédiger le procès-verbal de réunion du conseil d'administration",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "DATE",
+    "NATIONALITE",
+    "NOM_PERSONNE"
+   ],
+   "nb_documents_representes": 1
+  },
+  {
+   "fichier": "MODELES/01_Assemblees_generales/Proces_verbal_CA__SA.docx",
+   "famille": "01_Assemblees_generales",
+   "type": "Proces-verbal CA",
+   "forme_sociale": "SA",
+   "quand_utiliser": "Rédiger le procès-verbal de réunion du conseil d'administration",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 13
+  },
+  {
+   "fichier": "MODELES/01_Assemblees_generales/Proces_verbal_CA__SARL.docx",
+   "famille": "01_Assemblees_generales",
+   "type": "Proces-verbal CA",
+   "forme_sociale": "SARL",
+   "quand_utiliser": "Rédiger le procès-verbal de réunion du conseil d'administration",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "CABINET",
+    "DATE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 5
+  },
+  {
+   "fichier": "MODELES/01_Assemblees_generales/Proces_verbal_CA__SAS.docx",
+   "famille": "01_Assemblees_generales",
+   "type": "Proces-verbal CA",
+   "forme_sociale": "SAS",
+   "quand_utiliser": "Rédiger le procès-verbal de réunion du conseil d'administration",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "DATE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 3
+  },
+  {
+   "fichier": "MODELES/01_Assemblees_generales/Proces_verbal_CA__SCI.docx",
+   "famille": "01_Assemblees_generales",
+   "type": "Proces-verbal CA",
+   "forme_sociale": "SCI",
+   "quand_utiliser": "Rédiger le procès-verbal de réunion du conseil d'administration",
+   "champs": [
+    "CABINET",
+    "DATE",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 2
+  },
+  {
+   "fichier": "MODELES/02_Constitution_et_statuts/Annexe_etat__SA.docx",
+   "famille": "02_Constitution_et_statuts",
+   "type": "Annexe / etat",
+   "forme_sociale": "SA",
+   "quand_utiliser": "Établir une annexe, un état ou une liste de souscripteurs",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "DATE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 1
+  },
+  {
+   "fichier": "MODELES/02_Constitution_et_statuts/Annexe_etat__SARL.docx",
+   "famille": "02_Constitution_et_statuts",
+   "type": "Annexe / etat",
+   "forme_sociale": "SARL",
+   "quand_utiliser": "Établir une annexe, un état ou une liste de souscripteurs",
+   "champs": [
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 1
+  },
+  {
+   "fichier": "MODELES/02_Constitution_et_statuts/Annexe_etat__SARL_AU.docx",
+   "famille": "02_Constitution_et_statuts",
+   "type": "Annexe / etat",
+   "forme_sociale": "SARL AU",
+   "quand_utiliser": "Établir une annexe, un état ou une liste de souscripteurs",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "CABINET",
+    "DATE",
+    "MONTANT",
+    "NATIONALITE",
+    "NOM_PERSONNE",
+    "NUMERO_FACTURE",
+    "RAISON_SOCIALE",
+    "TELEPHONE"
+   ],
+   "nb_documents_representes": 1
+  },
+  {
+   "fichier": "MODELES/02_Constitution_et_statuts/Annexe_etat__SCI.docx",
+   "famille": "02_Constitution_et_statuts",
+   "type": "Annexe / etat",
+   "forme_sociale": "SCI",
+   "quand_utiliser": "Établir une annexe, un état ou une liste de souscripteurs",
+   "champs": [
+    "DATE",
+    "MOIS_ANNEE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 1
+  },
+  {
+   "fichier": "MODELES/02_Constitution_et_statuts/Statuts__Forme_non_precisee.docx",
+   "famille": "02_Constitution_et_statuts",
+   "type": "Statuts",
+   "forme_sociale": "Forme non precisee",
+   "quand_utiliser": "Rédiger les statuts constitutifs ou modifiés d'une société",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "CABINET",
+    "DATE",
+    "MONTANT",
+    "NUMERO_FACTURE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 4
+  },
+  {
+   "fichier": "MODELES/02_Constitution_et_statuts/Statuts__SA.docx",
+   "famille": "02_Constitution_et_statuts",
+   "type": "Statuts",
+   "forme_sociale": "SA",
+   "quand_utiliser": "Rédiger les statuts constitutifs ou modifiés d'une société",
+   "champs": [
+    "ADRESSE_PERSONNE",
+    "ADRESSE_SIEGE",
+    "BANQUE",
+    "CABINET",
+    "CIN",
+    "DATE",
+    "DATE_NAISSANCE",
+    "MONTANT",
+    "NATIONALITE",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE",
+    "RIB"
+   ],
+   "nb_documents_representes": 5
+  },
+  {
+   "fichier": "MODELES/02_Constitution_et_statuts/Statuts__SARL.docx",
+   "famille": "02_Constitution_et_statuts",
+   "type": "Statuts",
+   "forme_sociale": "SARL",
+   "quand_utiliser": "Rédiger les statuts constitutifs ou modifiés d'une société",
+   "champs": [
+    "ADRESSE_PERSONNE",
+    "ADRESSE_SIEGE",
+    "CIN",
+    "DATE",
+    "DATE_NAISSANCE",
+    "MONTANT",
+    "NATIONALITE",
+    "NOM_PERSONNE",
+    "NUMERO_DEPOT",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 10
+  },
+  {
+   "fichier": "MODELES/02_Constitution_et_statuts/Statuts__SARL_AU.docx",
+   "famille": "02_Constitution_et_statuts",
+   "type": "Statuts",
+   "forme_sociale": "SARL AU",
+   "quand_utiliser": "Rédiger les statuts constitutifs ou modifiés d'une société",
+   "champs": [
+    "ADRESSE_PERSONNE",
+    "ADRESSE_SIEGE",
+    "CIN",
+    "DATE",
+    "DATE_NAISSANCE",
+    "MONTANT",
+    "NATIONALITE",
+    "NOM_PERSONNE",
+    "NUMERO_FACTURE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 6
+  },
+  {
+   "fichier": "MODELES/02_Constitution_et_statuts/Statuts__SAS.docx",
+   "famille": "02_Constitution_et_statuts",
+   "type": "Statuts",
+   "forme_sociale": "SAS",
+   "quand_utiliser": "Rédiger les statuts constitutifs ou modifiés d'une société",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "ANNEE",
+    "DATE",
+    "MONTANT",
+    "NATIONALITE",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 1
+  },
+  {
+   "fichier": "MODELES/02_Constitution_et_statuts/Statuts__SCI.docx",
+   "famille": "02_Constitution_et_statuts",
+   "type": "Statuts",
+   "forme_sociale": "SCI",
+   "quand_utiliser": "Rédiger les statuts constitutifs ou modifiés d'une société",
+   "champs": [
+    "ADRESSE_PERSONNE",
+    "ADRESSE_SIEGE",
+    "CIN",
+    "MONTANT",
+    "NATIONALITE",
+    "NOM_PERSONNE",
+    "NUMERO_FACTURE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 8
+  },
+  {
+   "fichier": "MODELES/02_Constitution_et_statuts/Statuts__SNC.docx",
+   "famille": "02_Constitution_et_statuts",
+   "type": "Statuts",
+   "forme_sociale": "SNC",
+   "quand_utiliser": "Rédiger les statuts constitutifs ou modifiés d'une société",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "ANNEE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE",
+    "DATE"
+   ],
+   "nb_documents_representes": 83
+  },
+  {
+   "fichier": "MODELES/03_Capital/Augmentation_de_capital__Forme_non_precisee.docx",
+   "famille": "03_Capital",
+   "type": "Augmentation de capital",
+   "forme_sociale": "Forme non precisee",
+   "quand_utiliser": "Rédiger les actes d'augmentation ou de réduction du capital social",
+   "champs": [
+    "CABINET",
+    "DATE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 8
+  },
+  {
+   "fichier": "MODELES/03_Capital/Augmentation_de_capital__SA.docx",
+   "famille": "03_Capital",
+   "type": "Augmentation de capital",
+   "forme_sociale": "SA",
+   "quand_utiliser": "Rédiger les actes d'augmentation ou de réduction du capital social",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "CABINET",
+    "MONTANT",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 5
+  },
+  {
+   "fichier": "MODELES/03_Capital/Augmentation_de_capital__SARL.docx",
+   "famille": "03_Capital",
+   "type": "Augmentation de capital",
+   "forme_sociale": "SARL",
+   "quand_utiliser": "Rédiger les actes d'augmentation ou de réduction du capital social",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "DATE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 16
+  },
+  {
+   "fichier": "MODELES/03_Capital/Augmentation_de_capital__SARL_AU.docx",
+   "famille": "03_Capital",
+   "type": "Augmentation de capital",
+   "forme_sociale": "SARL AU",
+   "quand_utiliser": "Rédiger les actes d'augmentation ou de réduction du capital social",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "ANNEE",
+    "DATE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE",
+    "RC"
+   ],
+   "nb_documents_representes": 1
+  },
+  {
+   "fichier": "MODELES/03_Capital/Augmentation_de_capital__SCI.docx",
+   "famille": "03_Capital",
+   "type": "Augmentation de capital",
+   "forme_sociale": "SCI",
+   "quand_utiliser": "Rédiger les actes d'augmentation ou de réduction du capital social",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "CABINET",
+    "DATE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 2
+  },
+  {
+   "fichier": "MODELES/03_Capital/Bulletin_de_souscription__Forme_non_precisee.docx",
+   "famille": "03_Capital",
+   "type": "Bulletin de souscription",
+   "forme_sociale": "Forme non precisee",
+   "quand_utiliser": "Établir un bulletin de souscription ou de renonciation",
+   "champs": [
+    "ADRESSE_PERSONNE",
+    "ADRESSE_SIEGE",
+    "DATE",
+    "MONTANT",
+    "NOM_PERSONNE"
+   ],
+   "nb_documents_representes": 2
+  },
+  {
+   "fichier": "MODELES/03_Capital/Bulletin_de_souscription__SA.docx",
+   "famille": "03_Capital",
+   "type": "Bulletin de souscription",
+   "forme_sociale": "SA",
+   "quand_utiliser": "Établir un bulletin de souscription ou de renonciation",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "BANQUE",
+    "MONTANT",
+    "NATIONALITE",
+    "NOM_PERSONNE",
+    "NUMERO_DEPOT",
+    "RAISON_SOCIALE",
+    "RIB"
+   ],
+   "nb_documents_representes": 23
+  },
+  {
+   "fichier": "MODELES/03_Capital/Bulletin_de_souscription__SAS.docx",
+   "famille": "03_Capital",
+   "type": "Bulletin de souscription",
+   "forme_sociale": "SAS",
+   "quand_utiliser": "Établir un bulletin de souscription ou de renonciation",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "BANQUE",
+    "MONTANT",
+    "NATIONALITE",
+    "NOM_PERSONNE",
+    "NUMERO_DEPOT",
+    "RAISON_SOCIALE",
+    "RIB"
+   ],
+   "nb_documents_representes": 1
+  },
+  {
+   "fichier": "MODELES/04_Cessions_et_transmissions/Acte_de_cession_de_parts__Forme_non_precisee.docx",
+   "famille": "04_Cessions_et_transmissions",
+   "type": "Acte de cession de parts",
+   "forme_sociale": "Forme non precisee",
+   "quand_utiliser": "Rédiger un acte de cession de parts sociales",
+   "champs": [
+    "ADRESSE_PERSONNE",
+    "ADRESSE_SIEGE",
+    "DATE_NAISSANCE",
+    "MONTANT",
+    "NATIONALITE",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 1
+  },
+  {
+   "fichier": "MODELES/04_Cessions_et_transmissions/Acte_de_cession_de_parts__SA.docx",
+   "famille": "04_Cessions_et_transmissions",
+   "type": "Acte de cession de parts",
+   "forme_sociale": "SA",
+   "quand_utiliser": "Rédiger un acte de cession de parts sociales",
+   "champs": [
+    "ADRESSE_PERSONNE",
+    "ADRESSE_SIEGE",
+    "CIN",
+    "DATE",
+    "DATE_NAISSANCE",
+    "MONTANT",
+    "NATIONALITE",
+    "NOM_PERSONNE",
+    "NUMERO_DEPOT",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 8
+  },
+  {
+   "fichier": "MODELES/04_Cessions_et_transmissions/Acte_de_cession_de_parts__SARL.docx",
+   "famille": "04_Cessions_et_transmissions",
+   "type": "Acte de cession de parts",
+   "forme_sociale": "SARL",
+   "quand_utiliser": "Rédiger un acte de cession de parts sociales",
+   "champs": [
+    "ADRESSE_PERSONNE",
+    "ADRESSE_SIEGE",
+    "CIN",
+    "DATE",
+    "DATE_NAISSANCE",
+    "MONTANT",
+    "NATIONALITE",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 25
+  },
+  {
+   "fichier": "MODELES/04_Cessions_et_transmissions/Acte_de_cession_de_parts__SARL_AU.docx",
+   "famille": "04_Cessions_et_transmissions",
+   "type": "Acte de cession de parts",
+   "forme_sociale": "SARL AU",
+   "quand_utiliser": "Rédiger un acte de cession de parts sociales",
+   "champs": [
+    "ADRESSE_PERSONNE",
+    "ADRESSE_SIEGE",
+    "CIN",
+    "DATE_NAISSANCE",
+    "MONTANT",
+    "NATIONALITE",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE",
+    "RC"
+   ],
+   "nb_documents_representes": 2
+  },
+  {
+   "fichier": "MODELES/04_Cessions_et_transmissions/Acte_de_cession_de_parts__SCI.docx",
+   "famille": "04_Cessions_et_transmissions",
+   "type": "Acte de cession de parts",
+   "forme_sociale": "SCI",
+   "quand_utiliser": "Rédiger un acte de cession de parts sociales",
+   "champs": [
+    "ADRESSE_PERSONNE",
+    "ADRESSE_SIEGE",
+    "CIN",
+    "DATE_NAISSANCE",
+    "MONTANT",
+    "NATIONALITE",
+    "NOM_PERSONNE",
+    "PASSEPORT",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 4
+  },
+  {
+   "fichier": "MODELES/04_Cessions_et_transmissions/Transmission_par_succession__Forme_non_precisee.docx",
+   "famille": "04_Cessions_et_transmissions",
+   "type": "Transmission par succession",
+   "forme_sociale": "Forme non precisee",
+   "quand_utiliser": "Rédiger un acte de transmission par succession",
+   "champs": [
+    "CABINET",
+    "DATE",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 1
+  },
+  {
+   "fichier": "MODELES/04_Cessions_et_transmissions/Transmission_par_succession__SCI.docx",
+   "famille": "04_Cessions_et_transmissions",
+   "type": "Transmission par succession",
+   "forme_sociale": "SCI",
+   "quand_utiliser": "Rédiger un acte de transmission par succession",
+   "champs": [
+    "CABINET",
+    "DATE",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 1
+  },
+  {
+   "fichier": "MODELES/05_Modifications_statutaires/Modification_statutaire__Forme_non_precisee.docx",
+   "famille": "05_Modifications_statutaires",
+   "type": "Modification statutaire",
+   "forme_sociale": "Forme non precisee",
+   "quand_utiliser": "Modifier une clause des statuts (raison sociale, objet, etc.)",
+   "champs": [
+    "CABINET",
+    "DATE",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 2
+  },
+  {
+   "fichier": "MODELES/05_Modifications_statutaires/Modification_statutaire__SA.docx",
+   "famille": "05_Modifications_statutaires",
+   "type": "Modification statutaire",
+   "forme_sociale": "SA",
+   "quand_utiliser": "Modifier une clause des statuts (raison sociale, objet, etc.)",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 9
+  },
+  {
+   "fichier": "MODELES/05_Modifications_statutaires/Modification_statutaire__SARL.docx",
+   "famille": "05_Modifications_statutaires",
+   "type": "Modification statutaire",
+   "forme_sociale": "SARL",
+   "quand_utiliser": "Modifier une clause des statuts (raison sociale, objet, etc.)",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "ANNEE",
+    "DATE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 1
+  },
+  {
+   "fichier": "MODELES/05_Modifications_statutaires/Modification_statutaire__SCI.docx",
+   "famille": "05_Modifications_statutaires",
+   "type": "Modification statutaire",
+   "forme_sociale": "SCI",
+   "quand_utiliser": "Modifier une clause des statuts (raison sociale, objet, etc.)",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "ANNEE",
+    "DATE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 39
+  },
+  {
+   "fichier": "MODELES/06_Dissolution_et_fusion/Dissolution_liquidation__Association.docx",
+   "famille": "06_Dissolution_et_fusion",
+   "type": "Dissolution / liquidation",
+   "forme_sociale": "Association",
+   "quand_utiliser": "Rédiger les actes de dissolution ou de liquidation",
+   "champs": [],
+   "nb_documents_representes": 1
+  },
+  {
+   "fichier": "MODELES/06_Dissolution_et_fusion/Dissolution_liquidation__Forme_non_precisee.docx",
+   "famille": "06_Dissolution_et_fusion",
+   "type": "Dissolution / liquidation",
+   "forme_sociale": "Forme non precisee",
+   "quand_utiliser": "Rédiger les actes de dissolution ou de liquidation",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "BANQUE",
+    "CABINET",
+    "DATE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 21
+  },
+  {
+   "fichier": "MODELES/06_Dissolution_et_fusion/Dissolution_liquidation__SA.docx",
+   "famille": "06_Dissolution_et_fusion",
+   "type": "Dissolution / liquidation",
+   "forme_sociale": "SA",
+   "quand_utiliser": "Rédiger les actes de dissolution ou de liquidation",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "ANNEE",
+    "DATE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "NUMERO_DEPOT",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 2
+  },
+  {
+   "fichier": "MODELES/06_Dissolution_et_fusion/Dissolution_liquidation__SARL.docx",
+   "famille": "06_Dissolution_et_fusion",
+   "type": "Dissolution / liquidation",
+   "forme_sociale": "SARL",
+   "quand_utiliser": "Rédiger les actes de dissolution ou de liquidation",
+   "champs": [
+    "ADRESSE_PERSONNE",
+    "ADRESSE_SIEGE",
+    "DATE",
+    "MONTANT",
+    "NATIONALITE",
+    "NUMERO_DEPOT",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 2
+  },
+  {
+   "fichier": "MODELES/06_Dissolution_et_fusion/Dissolution_liquidation__SCI.docx",
+   "famille": "06_Dissolution_et_fusion",
+   "type": "Dissolution / liquidation",
+   "forme_sociale": "SCI",
+   "quand_utiliser": "Rédiger les actes de dissolution ou de liquidation",
+   "champs": [
+    "ADRESSE_PERSONNE",
+    "ADRESSE_SIEGE",
+    "DATE"
+   ],
+   "nb_documents_representes": 1
+  },
+  {
+   "fichier": "MODELES/06_Dissolution_et_fusion/Dissolution_liquidation__SNC.docx",
+   "famille": "06_Dissolution_et_fusion",
+   "type": "Dissolution / liquidation",
+   "forme_sociale": "SNC",
+   "quand_utiliser": "Rédiger les actes de dissolution ou de liquidation",
+   "champs": [
+    "ADRESSE_PERSONNE",
+    "ADRESSE_SIEGE",
+    "ANNEE",
+    "CIN",
+    "DATE_NAISSANCE",
+    "MONTANT",
+    "NATIONALITE",
+    "NOM_PERSONNE",
+    "NUMERO_DEPOT",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 142
+  },
+  {
+   "fichier": "MODELES/06_Dissolution_et_fusion/Fusion_scission__Forme_non_precisee.docx",
+   "famille": "06_Dissolution_et_fusion",
+   "type": "Fusion / scission",
+   "forme_sociale": "Forme non precisee",
+   "quand_utiliser": "Rédiger les actes de fusion, scission ou apport partiel d'actif",
+   "champs": [
+    "ADRESSE_PERSONNE",
+    "ADRESSE_SIEGE",
+    "CABINET",
+    "CIN",
+    "DATE",
+    "DATE_NAISSANCE",
+    "MONTANT",
+    "NATIONALITE",
+    "NOM_PERSONNE",
+    "PASSEPORT",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 6
+  },
+  {
+   "fichier": "MODELES/06_Dissolution_et_fusion/Fusion_scission__SA.docx",
+   "famille": "06_Dissolution_et_fusion",
+   "type": "Fusion / scission",
+   "forme_sociale": "SA",
+   "quand_utiliser": "Rédiger les actes de fusion, scission ou apport partiel d'actif",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "DATE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 2
+  },
+  {
+   "fichier": "MODELES/06_Dissolution_et_fusion/Fusion_scission__SARL.docx",
+   "famille": "06_Dissolution_et_fusion",
+   "type": "Fusion / scission",
+   "forme_sociale": "SARL",
+   "quand_utiliser": "Rédiger les actes de fusion, scission ou apport partiel d'actif",
+   "champs": [
+    "ADRESSE_PERSONNE",
+    "ADRESSE_SIEGE",
+    "CABINET",
+    "CIN",
+    "DATE",
+    "DATE_NAISSANCE",
+    "MONTANT",
+    "NATIONALITE",
+    "NOM_PERSONNE",
+    "PASSEPORT",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 3
+  },
+  {
+   "fichier": "MODELES/06_Dissolution_et_fusion/Fusion_scission__SARL_AU.docx",
+   "famille": "06_Dissolution_et_fusion",
+   "type": "Fusion / scission",
+   "forme_sociale": "SARL AU",
+   "quand_utiliser": "Rédiger les actes de fusion, scission ou apport partiel d'actif",
+   "champs": [
+    "ADRESSE_PERSONNE",
+    "ADRESSE_SIEGE",
+    "CIN",
+    "DATE",
+    "DATE_NAISSANCE",
+    "MONTANT",
+    "NATIONALITE",
+    "NOM_PERSONNE",
+    "NUMERO_DEPOT",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 1
+  },
+  {
+   "fichier": "MODELES/06_Dissolution_et_fusion/Fusion_scission__SNC.docx",
+   "famille": "06_Dissolution_et_fusion",
+   "type": "Fusion / scission",
+   "forme_sociale": "SNC",
+   "quand_utiliser": "Rédiger les actes de fusion, scission ou apport partiel d'actif",
+   "champs": [
+    "ADRESSE_PERSONNE",
+    "ADRESSE_SIEGE",
+    "ANNEE",
+    "CABINET",
+    "CIN",
+    "DATE",
+    "DATE_NAISSANCE",
+    "MONTANT",
+    "NATIONALITE",
+    "NOM_PERSONNE",
+    "NUMERO_DEPOT",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 139
+  },
+  {
+   "fichier": "MODELES/07_Formalites/Declaration_de_conformite__Forme_non_precisee.docx",
+   "famille": "07_Formalites",
+   "type": "Declaration de conformite",
+   "forme_sociale": "Forme non precisee",
+   "quand_utiliser": "Établir une déclaration de conformité",
+   "champs": [
+    "ADRESSE_PERSONNE",
+    "ADRESSE_SIEGE",
+    "DATE",
+    "DATE_NAISSANCE",
+    "NATIONALITE",
+    "NOM_PERSONNE",
+    "PASSEPORT",
+    "RAISON_SOCIALE",
+    "RC"
+   ],
+   "nb_documents_representes": 1
+  },
+  {
+   "fichier": "MODELES/07_Formalites/Declaration_de_conformite__SA.docx",
+   "famille": "07_Formalites",
+   "type": "Declaration de conformite",
+   "forme_sociale": "SA",
+   "quand_utiliser": "Établir une déclaration de conformité",
+   "champs": [
+    "ADRESSE_PERSONNE",
+    "ADRESSE_SIEGE",
+    "BANQUE",
+    "CIN",
+    "DATE",
+    "DATE_NAISSANCE",
+    "MONTANT",
+    "NATIONALITE",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 3
+  },
+  {
+   "fichier": "MODELES/07_Formalites/Declaration_de_conformite__SARL.docx",
+   "famille": "07_Formalites",
+   "type": "Declaration de conformite",
+   "forme_sociale": "SARL",
+   "quand_utiliser": "Établir une déclaration de conformité",
+   "champs": [
+    "ADRESSE_PERSONNE",
+    "ADRESSE_SIEGE",
+    "CIN",
+    "DATE",
+    "MONTANT",
+    "NATIONALITE",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 5
+  },
+  {
+   "fichier": "MODELES/07_Formalites/Declaration_de_conformite__SARL_AU.docx",
+   "famille": "07_Formalites",
+   "type": "Declaration de conformite",
+   "forme_sociale": "SARL AU",
+   "quand_utiliser": "Établir une déclaration de conformité",
+   "champs": [
+    "ADRESSE_PERSONNE",
+    "ADRESSE_SIEGE",
+    "CIN",
+    "DATE_NAISSANCE",
+    "MONTANT",
+    "NATIONALITE",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE",
+    "RC"
+   ],
+   "nb_documents_representes": 3
+  },
+  {
+   "fichier": "MODELES/07_Formalites/Declaration_de_conformite__SCI.docx",
+   "famille": "07_Formalites",
+   "type": "Declaration de conformite",
+   "forme_sociale": "SCI",
+   "quand_utiliser": "Établir une déclaration de conformité",
+   "champs": [
+    "ADRESSE_PERSONNE",
+    "ADRESSE_SIEGE",
+    "ANNEE",
+    "CIN",
+    "DATE",
+    "MONTANT",
+    "NATIONALITE",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 12
+  },
+  {
+   "fichier": "MODELES/07_Formalites/Declaration_de_conformite__SNC.docx",
+   "famille": "07_Formalites",
+   "type": "Declaration de conformite",
+   "forme_sociale": "SNC",
+   "quand_utiliser": "Établir une déclaration de conformité",
+   "champs": [
+    "ADRESSE_PERSONNE",
+    "ADRESSE_SIEGE",
+    "ANNEE",
+    "CIN",
+    "MONTANT",
+    "NATIONALITE",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 139
+  },
+  {
+   "fichier": "MODELES/07_Formalites/Depot_legal_publicite__Forme_non_precisee.docx",
+   "famille": "07_Formalites",
+   "type": "Depot legal / publicite",
+   "forme_sociale": "Forme non precisee",
+   "quand_utiliser": "Préparer un dépôt légal, un avis de publicité ou un RC modificatif",
+   "champs": [
+    "ADRESSE_PERSONNE",
+    "ADRESSE_SIEGE",
+    "CIN",
+    "DATE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "PATENTE",
+    "RAISON_SOCIALE",
+    "RC"
+   ],
+   "nb_documents_representes": 145
+  },
+  {
+   "fichier": "MODELES/07_Formalites/Depot_legal_publicite__SA.docx",
+   "famille": "07_Formalites",
+   "type": "Depot legal / publicite",
+   "forme_sociale": "SA",
+   "quand_utiliser": "Préparer un dépôt légal, un avis de publicité ou un RC modificatif",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "DATE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 5
+  },
+  {
+   "fichier": "MODELES/07_Formalites/Depot_legal_publicite__SARL.docx",
+   "famille": "07_Formalites",
+   "type": "Depot legal / publicite",
+   "forme_sociale": "SARL",
+   "quand_utiliser": "Préparer un dépôt légal, un avis de publicité ou un RC modificatif",
+   "champs": [
+    "ADRESSE_PERSONNE",
+    "ADRESSE_SIEGE",
+    "DATE",
+    "DATE_NAISSANCE",
+    "NOM_PERSONNE",
+    "PASSEPORT",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 24
+  },
+  {
+   "fichier": "MODELES/07_Formalites/Depot_legal_publicite__SARL_AU.docx",
+   "famille": "07_Formalites",
+   "type": "Depot legal / publicite",
+   "forme_sociale": "SARL AU",
+   "quand_utiliser": "Préparer un dépôt légal, un avis de publicité ou un RC modificatif",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "CNSS",
+    "DATE",
+    "IDENTIFIANT_FISCAL",
+    "NOM_PERSONNE",
+    "PATENTE",
+    "RAISON_SOCIALE",
+    "RC"
+   ],
+   "nb_documents_representes": 2
+  },
+  {
+   "fichier": "MODELES/07_Formalites/Depot_legal_publicite__SCI.docx",
+   "famille": "07_Formalites",
+   "type": "Depot legal / publicite",
+   "forme_sociale": "SCI",
+   "quand_utiliser": "Préparer un dépôt légal, un avis de publicité ou un RC modificatif",
+   "champs": [
+    "CABINET",
+    "DATE",
+    "NOM_PERSONNE",
+    "NUMERO_DEPOT",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 3
+  },
+  {
+   "fichier": "MODELES/07_Formalites/Depot_legal_publicite__SNC.docx",
+   "famille": "07_Formalites",
+   "type": "Depot legal / publicite",
+   "forme_sociale": "SNC",
+   "quand_utiliser": "Préparer un dépôt légal, un avis de publicité ou un RC modificatif",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "MOIS_ANNEE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "NUMERO_DEPOT",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 9
+  },
+  {
+   "fichier": "MODELES/08_Contrats/Bail__Forme_non_precisee.docx",
+   "famille": "08_Contrats",
+   "type": "Bail",
+   "forme_sociale": "Forme non precisee",
+   "quand_utiliser": "Rédiger un contrat de bail",
+   "champs": [
+    "ADRESSE_PERSONNE",
+    "NATIONALITE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 1
+  },
+  {
+   "fichier": "MODELES/08_Contrats/Bail__SA.docx",
+   "famille": "08_Contrats",
+   "type": "Bail",
+   "forme_sociale": "SA",
+   "quand_utiliser": "Rédiger un contrat de bail",
+   "champs": [
+    "ADRESSE_PERSONNE",
+    "ADRESSE_SIEGE",
+    "CIN",
+    "DATE",
+    "MOIS_ANNEE",
+    "MONTANT",
+    "NATIONALITE",
+    "NOM_PERSONNE",
+    "PASSEPORT",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 2
+  },
+  {
+   "fichier": "MODELES/08_Contrats/Bail__SARL.docx",
+   "famille": "08_Contrats",
+   "type": "Bail",
+   "forme_sociale": "SARL",
+   "quand_utiliser": "Rédiger un contrat de bail",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "MOIS_ANNEE",
+    "NATIONALITE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 6
+  },
+  {
+   "fichier": "MODELES/08_Contrats/Bail__SCI.docx",
+   "famille": "08_Contrats",
+   "type": "Bail",
+   "forme_sociale": "SCI",
+   "quand_utiliser": "Rédiger un contrat de bail",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "DATE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 2
+  },
+  {
+   "fichier": "MODELES/08_Contrats/Compromis_vente__Forme_non_precisee.docx",
+   "famille": "08_Contrats",
+   "type": "Compromis / vente",
+   "forme_sociale": "Forme non precisee",
+   "quand_utiliser": "Rédiger un compromis ou un contrat de vente",
+   "champs": [
+    "ADRESSE_PERSONNE",
+    "ADRESSE_SIEGE",
+    "CIN",
+    "DATE",
+    "DATE_NAISSANCE",
+    "MONTANT",
+    "NATIONALITE",
+    "NOM_PERSONNE"
+   ],
+   "nb_documents_representes": 1
+  },
+  {
+   "fichier": "MODELES/08_Contrats/Compromis_vente__SARL.docx",
+   "famille": "08_Contrats",
+   "type": "Compromis / vente",
+   "forme_sociale": "SARL",
+   "quand_utiliser": "Rédiger un compromis ou un contrat de vente",
+   "champs": [
+    "ADRESSE_PERSONNE",
+    "ADRESSE_SIEGE",
+    "CIN",
+    "DATE",
+    "DATE_NAISSANCE",
+    "MONTANT",
+    "NATIONALITE",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 1
+  },
+  {
+   "fichier": "MODELES/08_Contrats/Contrat_de_domiciliation__Forme_non_precisee.docx",
+   "famille": "08_Contrats",
+   "type": "Contrat de domiciliation",
+   "forme_sociale": "Forme non precisee",
+   "quand_utiliser": "Rédiger un contrat ou une attestation de domiciliation",
+   "champs": [
+    "DATE",
+    "MONTANT",
+    "NUMERO_FACTURE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 2
+  },
+  {
+   "fichier": "MODELES/08_Contrats/Contrat_de_domiciliation__SA.docx",
+   "famille": "08_Contrats",
+   "type": "Contrat de domiciliation",
+   "forme_sociale": "SA",
+   "quand_utiliser": "Rédiger un contrat ou une attestation de domiciliation",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "MOIS_ANNEE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 57
+  },
+  {
+   "fichier": "MODELES/08_Contrats/Contrat_de_domiciliation__SARL.docx",
+   "famille": "08_Contrats",
+   "type": "Contrat de domiciliation",
+   "forme_sociale": "SARL",
+   "quand_utiliser": "Rédiger un contrat ou une attestation de domiciliation",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "DATE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 5
+  },
+  {
+   "fichier": "MODELES/08_Contrats/Contrat_de_domiciliation__SARL_AU.docx",
+   "famille": "08_Contrats",
+   "type": "Contrat de domiciliation",
+   "forme_sociale": "SARL AU",
+   "quand_utiliser": "Rédiger un contrat ou une attestation de domiciliation",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "DATE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 4
+  },
+  {
+   "fichier": "MODELES/08_Contrats/Contrat_de_domiciliation__SCI.docx",
+   "famille": "08_Contrats",
+   "type": "Contrat de domiciliation",
+   "forme_sociale": "SCI",
+   "quand_utiliser": "Rédiger un contrat ou une attestation de domiciliation",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "DATE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 3
+  },
+  {
+   "fichier": "MODELES/08_Contrats/Contrat_de_domiciliation__SNC.docx",
+   "famille": "08_Contrats",
+   "type": "Contrat de domiciliation",
+   "forme_sociale": "SNC",
+   "quand_utiliser": "Rédiger un contrat ou une attestation de domiciliation",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "ANNEE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 15
+  },
+  {
+   "fichier": "MODELES/08_Contrats/Contrat_de_travail__Forme_non_precisee.docx",
+   "famille": "08_Contrats",
+   "type": "Contrat de travail",
+   "forme_sociale": "Forme non precisee",
+   "quand_utiliser": "Rédiger un contrat de travail ou un acte lié au personnel",
+   "champs": [
+    "ADRESSE_PERSONNE"
+   ],
+   "nb_documents_representes": 1
+  },
+  {
+   "fichier": "MODELES/08_Contrats/Contrat_de_travail__SA.docx",
+   "famille": "08_Contrats",
+   "type": "Contrat de travail",
+   "forme_sociale": "SA",
+   "quand_utiliser": "Rédiger un contrat de travail ou un acte lié au personnel",
+   "champs": [
+    "ADRESSE_PERSONNE",
+    "ADRESSE_SIEGE",
+    "CIN",
+    "DATE",
+    "DATE_NAISSANCE",
+    "MONTANT",
+    "NATIONALITE",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 2
+  },
+  {
+   "fichier": "MODELES/08_Contrats/Contrat_de_travail__SARL.docx",
+   "famille": "08_Contrats",
+   "type": "Contrat de travail",
+   "forme_sociale": "SARL",
+   "quand_utiliser": "Rédiger un contrat de travail ou un acte lié au personnel",
+   "champs": [
+    "ADRESSE_PERSONNE",
+    "ADRESSE_SIEGE",
+    "CIN",
+    "DATE",
+    "DATE_NAISSANCE",
+    "MONTANT",
+    "NATIONALITE",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 3
+  },
+  {
+   "fichier": "MODELES/08_Contrats/Contrat_de_travail__SCI.docx",
+   "famille": "08_Contrats",
+   "type": "Contrat de travail",
+   "forme_sociale": "SCI",
+   "quand_utiliser": "Rédiger un contrat de travail ou un acte lié au personnel",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "MONTANT",
+    "NATIONALITE",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE",
+    "RC"
+   ],
+   "nb_documents_representes": 2
+  },
+  {
+   "fichier": "MODELES/09_Courriers_et_missions/Attestation__Forme_non_precisee.docx",
+   "famille": "09_Courriers_et_missions",
+   "type": "Attestation",
+   "forme_sociale": "Forme non precisee",
+   "quand_utiliser": "Établir une attestation",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "DATE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 8
+  },
+  {
+   "fichier": "MODELES/09_Courriers_et_missions/Attestation__SA.docx",
+   "famille": "09_Courriers_et_missions",
+   "type": "Attestation",
+   "forme_sociale": "SA",
+   "quand_utiliser": "Établir une attestation",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "CABINET",
+    "DATE",
+    "IDENTIFIANT_FISCAL",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE",
+    "RC"
+   ],
+   "nb_documents_representes": 7
+  },
+  {
+   "fichier": "MODELES/09_Courriers_et_missions/Attestation__SARL.docx",
+   "famille": "09_Courriers_et_missions",
+   "type": "Attestation",
+   "forme_sociale": "SARL",
+   "quand_utiliser": "Établir une attestation",
+   "champs": [
+    "ADRESSE_PERSONNE",
+    "ADRESSE_SIEGE",
+    "CIN",
+    "DATE",
+    "DATE_NAISSANCE",
+    "MONTANT",
+    "NATIONALITE",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE",
+    "RC"
+   ],
+   "nb_documents_representes": 2
+  },
+  {
+   "fichier": "MODELES/09_Courriers_et_missions/Attestation__SARL_AU.docx",
+   "famille": "09_Courriers_et_missions",
+   "type": "Attestation",
+   "forme_sociale": "SARL AU",
+   "quand_utiliser": "Établir une attestation",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "CNSS",
+    "DATE",
+    "IDENTIFIANT_FISCAL",
+    "PATENTE",
+    "RAISON_SOCIALE",
+    "RC"
+   ],
+   "nb_documents_representes": 1
+  },
+  {
+   "fichier": "MODELES/09_Courriers_et_missions/Attestation__SNC.docx",
+   "famille": "09_Courriers_et_missions",
+   "type": "Attestation",
+   "forme_sociale": "SNC",
+   "quand_utiliser": "Établir une attestation",
+   "champs": [
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 135
+  },
+  {
+   "fichier": "MODELES/09_Courriers_et_missions/Courrier_lettre__Forme_non_precisee.docx",
+   "famille": "09_Courriers_et_missions",
+   "type": "Courrier / lettre",
+   "forme_sociale": "Forme non precisee",
+   "quand_utiliser": "Rédiger un courrier ou une lettre de relance",
+   "champs": [
+    "CABINET",
+    "DATE",
+    "EXERCICE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "NUMERO_DEPOT",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 73
+  },
+  {
+   "fichier": "MODELES/09_Courriers_et_missions/Courrier_lettre__SA.docx",
+   "famille": "09_Courriers_et_missions",
+   "type": "Courrier / lettre",
+   "forme_sociale": "SA",
+   "quand_utiliser": "Rédiger un courrier ou une lettre de relance",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "MOIS_ANNEE",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 10
+  },
+  {
+   "fichier": "MODELES/09_Courriers_et_missions/Courrier_lettre__SARL.docx",
+   "famille": "09_Courriers_et_missions",
+   "type": "Courrier / lettre",
+   "forme_sociale": "SARL",
+   "quand_utiliser": "Rédiger un courrier ou une lettre de relance",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "MOIS_ANNEE",
+    "NATIONALITE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 80
+  },
+  {
+   "fichier": "MODELES/09_Courriers_et_missions/Courrier_lettre__SARL_AU.docx",
+   "famille": "09_Courriers_et_missions",
+   "type": "Courrier / lettre",
+   "forme_sociale": "SARL AU",
+   "quand_utiliser": "Rédiger un courrier ou une lettre de relance",
+   "champs": [
+    "DATE",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 4
+  },
+  {
+   "fichier": "MODELES/09_Courriers_et_missions/Courrier_lettre__SCI.docx",
+   "famille": "09_Courriers_et_missions",
+   "type": "Courrier / lettre",
+   "forme_sociale": "SCI",
+   "quand_utiliser": "Rédiger un courrier ou une lettre de relance",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "ANNEE",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 4
+  },
+  {
+   "fichier": "MODELES/09_Courriers_et_missions/Courrier_lettre__SNC.docx",
+   "famille": "09_Courriers_et_missions",
+   "type": "Courrier / lettre",
+   "forme_sociale": "SNC",
+   "quand_utiliser": "Rédiger un courrier ou une lettre de relance",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "ANNEE",
+    "NOM_PERSONNE"
+   ],
+   "nb_documents_representes": 28
+  },
+  {
+   "fichier": "MODELES/09_Courriers_et_missions/Facture_honoraires__Forme_non_precisee.docx",
+   "famille": "09_Courriers_et_missions",
+   "type": "Facture / honoraires",
+   "forme_sociale": "Forme non precisee",
+   "quand_utiliser": "Émettre une facture ou une note d'honoraires",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "ANNEE",
+    "EXERCICE",
+    "MOIS_ANNEE",
+    "MONTANT",
+    "NUMERO_FACTURE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 239
+  },
+  {
+   "fichier": "MODELES/09_Courriers_et_missions/Facture_honoraires__SA.docx",
+   "famille": "09_Courriers_et_missions",
+   "type": "Facture / honoraires",
+   "forme_sociale": "SA",
+   "quand_utiliser": "Émettre une facture ou une note d'honoraires",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "BANQUE",
+    "DATE",
+    "NOM_PERSONNE",
+    "NUMERO_FACTURE",
+    "PATENTE",
+    "RAISON_SOCIALE",
+    "RC",
+    "TELEPHONE"
+   ],
+   "nb_documents_representes": 1
+  },
+  {
+   "fichier": "MODELES/09_Courriers_et_missions/Facture_honoraires__SARL.docx",
+   "famille": "09_Courriers_et_missions",
+   "type": "Facture / honoraires",
+   "forme_sociale": "SARL",
+   "quand_utiliser": "Émettre une facture ou une note d'honoraires",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "CNSS",
+    "DATE",
+    "IDENTIFIANT_FISCAL",
+    "NATIONALITE",
+    "NOM_PERSONNE",
+    "NUMERO_FACTURE",
+    "PATENTE",
+    "RAISON_SOCIALE",
+    "RC"
+   ],
+   "nb_documents_representes": 1
+  },
+  {
+   "fichier": "MODELES/09_Courriers_et_missions/Facture_honoraires__SARL_AU.docx",
+   "famille": "09_Courriers_et_missions",
+   "type": "Facture / honoraires",
+   "forme_sociale": "SARL AU",
+   "quand_utiliser": "Émettre une facture ou une note d'honoraires",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "CNSS",
+    "IDENTIFIANT_FISCAL",
+    "NOM_PERSONNE",
+    "NUMERO_FACTURE",
+    "PATENTE",
+    "RAISON_SOCIALE",
+    "RC"
+   ],
+   "nb_documents_representes": 2
+  },
+  {
+   "fichier": "MODELES/09_Courriers_et_missions/Lettre_de_mission__Forme_non_precisee.docx",
+   "famille": "09_Courriers_et_missions",
+   "type": "Lettre de mission",
+   "forme_sociale": "Forme non precisee",
+   "quand_utiliser": "Établir une lettre de mission (audit, augmentation de capital...)",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "DATE",
+    "MONTANT",
+    "NUMERO_FACTURE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 1
+  },
+  {
+   "fichier": "MODELES/09_Courriers_et_missions/Lettre_de_mission__GIE.docx",
+   "famille": "09_Courriers_et_missions",
+   "type": "Lettre de mission",
+   "forme_sociale": "GIE",
+   "quand_utiliser": "Établir une lettre de mission (audit, augmentation de capital...)",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "ANNEE",
+    "CABINET",
+    "DATE",
+    "EXERCICE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 1
+  },
+  {
+   "fichier": "MODELES/09_Courriers_et_missions/Lettre_de_mission__SNC.docx",
+   "famille": "09_Courriers_et_missions",
+   "type": "Lettre de mission",
+   "forme_sociale": "SNC",
+   "quand_utiliser": "Établir une lettre de mission (audit, augmentation de capital...)",
+   "champs": [
+    "CABINET",
+    "DATE",
+    "EXERCICE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 116
+  },
+  {
+   "fichier": "MODELES/10_Divers/Audit_juridique__Forme_non_precisee.docx",
+   "famille": "10_Divers",
+   "type": "Audit juridique",
+   "forme_sociale": "Forme non precisee",
+   "quand_utiliser": "Préparer un questionnaire ou une grille d'audit juridique",
+   "champs": [],
+   "nb_documents_representes": 1
+  },
+  {
+   "fichier": "MODELES/10_Divers/Audit_juridique__SA.docx",
+   "famille": "10_Divers",
+   "type": "Audit juridique",
+   "forme_sociale": "SA",
+   "quand_utiliser": "Préparer un questionnaire ou une grille d'audit juridique",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "DATE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 3
+  },
+  {
+   "fichier": "MODELES/10_Divers/Autre__Association.docx",
+   "famille": "10_Divers",
+   "type": "Autre",
+   "forme_sociale": "Association",
+   "quand_utiliser": "Document divers",
+   "champs": [
+    "ADRESSE_PERSONNE",
+    "NATIONALITE"
+   ],
+   "nb_documents_representes": 2
+  },
+  {
+   "fichier": "MODELES/10_Divers/Autre__Forme_non_precisee.docx",
+   "famille": "10_Divers",
+   "type": "Autre",
+   "forme_sociale": "Forme non precisee",
+   "quand_utiliser": "Document divers",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "MONTANT",
+    "NATIONALITE",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 4
+  },
+  {
+   "fichier": "MODELES/10_Divers/Autre__SA.docx",
+   "famille": "10_Divers",
+   "type": "Autre",
+   "forme_sociale": "SA",
+   "quand_utiliser": "Document divers",
+   "champs": [
+    "ANNEE",
+    "CABINET",
+    "DATE",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 14
+  },
+  {
+   "fichier": "MODELES/10_Divers/Autre__SARL.docx",
+   "famille": "10_Divers",
+   "type": "Autre",
+   "forme_sociale": "SARL",
+   "quand_utiliser": "Document divers",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "MONTANT",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 61
+  },
+  {
+   "fichier": "MODELES/10_Divers/Autre__SARL_AU.docx",
+   "famille": "10_Divers",
+   "type": "Autre",
+   "forme_sociale": "SARL AU",
+   "quand_utiliser": "Document divers",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "ANNEE",
+    "DATE",
+    "EXERCICE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE",
+    "RC"
+   ],
+   "nb_documents_representes": 9
+  },
+  {
+   "fichier": "MODELES/10_Divers/Autre__SAS.docx",
+   "famille": "10_Divers",
+   "type": "Autre",
+   "forme_sociale": "SAS",
+   "quand_utiliser": "Document divers",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "CIN",
+    "DATE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "PASSEPORT",
+    "RAISON_SOCIALE",
+    "RC"
+   ],
+   "nb_documents_representes": 1
+  },
+  {
+   "fichier": "MODELES/10_Divers/Autre__SCI.docx",
+   "famille": "10_Divers",
+   "type": "Autre",
+   "forme_sociale": "SCI",
+   "quand_utiliser": "Document divers",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "CABINET",
+    "DATE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 13
+  },
+  {
+   "fichier": "MODELES/10_Divers/Autre__SNC.docx",
+   "famille": "10_Divers",
+   "type": "Autre",
+   "forme_sociale": "SNC",
+   "quand_utiliser": "Document divers",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "CABINET",
+    "DATE",
+    "MONTANT",
+    "RAISON_SOCIALE",
+    "RC"
+   ],
+   "nb_documents_representes": 25
+  },
+  {
+   "fichier": "MODELES/10_Divers/Nomination_mandat__Association.docx",
+   "famille": "10_Divers",
+   "type": "Nomination / mandat",
+   "forme_sociale": "Association",
+   "quand_utiliser": "Rédiger un acte de nomination, de renouvellement ou de révocation de mandataire",
+   "champs": [
+    "DATE",
+    "MONTANT",
+    "NOM_PERSONNE"
+   ],
+   "nb_documents_representes": 3
+  },
+  {
+   "fichier": "MODELES/10_Divers/Nomination_mandat__Forme_non_precisee.docx",
+   "famille": "10_Divers",
+   "type": "Nomination / mandat",
+   "forme_sociale": "Forme non precisee",
+   "quand_utiliser": "Rédiger un acte de nomination, de renouvellement ou de révocation de mandataire",
+   "champs": [
+    "ADRESSE_PERSONNE",
+    "ADRESSE_SIEGE",
+    "ANNEE",
+    "CIN",
+    "DATE",
+    "DATE_NAISSANCE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "NUMERO_DEPOT",
+    "RAISON_SOCIALE",
+    "RC"
+   ],
+   "nb_documents_representes": 221
+  },
+  {
+   "fichier": "MODELES/10_Divers/Nomination_mandat__SA.docx",
+   "famille": "10_Divers",
+   "type": "Nomination / mandat",
+   "forme_sociale": "SA",
+   "quand_utiliser": "Rédiger un acte de nomination, de renouvellement ou de révocation de mandataire",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "DATE",
+    "EXERCICE",
+    "MONTANT",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 28
+  },
+  {
+   "fichier": "MODELES/10_Divers/Nomination_mandat__SARL.docx",
+   "famille": "10_Divers",
+   "type": "Nomination / mandat",
+   "forme_sociale": "SARL",
+   "quand_utiliser": "Rédiger un acte de nomination, de renouvellement ou de révocation de mandataire",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "ANNEE",
+    "CABINET",
+    "DATE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE",
+    "RC"
+   ],
+   "nb_documents_representes": 98
+  },
+  {
+   "fichier": "MODELES/10_Divers/Nomination_mandat__SARL_AU.docx",
+   "famille": "10_Divers",
+   "type": "Nomination / mandat",
+   "forme_sociale": "SARL AU",
+   "quand_utiliser": "Rédiger un acte de nomination, de renouvellement ou de révocation de mandataire",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "ANNEE",
+    "DATE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE",
+    "RC"
+   ],
+   "nb_documents_representes": 12
+  },
+  {
+   "fichier": "MODELES/10_Divers/Nomination_mandat__SAS.docx",
+   "famille": "10_Divers",
+   "type": "Nomination / mandat",
+   "forme_sociale": "SAS",
+   "quand_utiliser": "Rédiger un acte de nomination, de renouvellement ou de révocation de mandataire",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "EXERCICE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE",
+    "RC"
+   ],
+   "nb_documents_representes": 2
+  },
+  {
+   "fichier": "MODELES/10_Divers/Nomination_mandat__SCI.docx",
+   "famille": "10_Divers",
+   "type": "Nomination / mandat",
+   "forme_sociale": "SCI",
+   "quand_utiliser": "Rédiger un acte de nomination, de renouvellement ou de révocation de mandataire",
+   "champs": [
+    "ADRESSE_PERSONNE",
+    "ADRESSE_SIEGE",
+    "CIN",
+    "DATE",
+    "MONTANT",
+    "NATIONALITE",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE",
+    "RC"
+   ],
+   "nb_documents_representes": 9
+  },
+  {
+   "fichier": "MODELES/10_Divers/Nomination_mandat__SNC.docx",
+   "famille": "10_Divers",
+   "type": "Nomination / mandat",
+   "forme_sociale": "SNC",
+   "quand_utiliser": "Rédiger un acte de nomination, de renouvellement ou de révocation de mandataire",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "CABINET",
+    "DATE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 251
+  },
+  {
+   "fichier": "MODELES/10_Divers/Procuration_pouvoir__Forme_non_precisee.docx",
+   "famille": "10_Divers",
+   "type": "Procuration / pouvoir",
+   "forme_sociale": "Forme non precisee",
+   "quand_utiliser": "Rédiger une procuration ou un pouvoir",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "DATE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "NUMERO_FACTURE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 15
+  },
+  {
+   "fichier": "MODELES/10_Divers/Procuration_pouvoir__SA.docx",
+   "famille": "10_Divers",
+   "type": "Procuration / pouvoir",
+   "forme_sociale": "SA",
+   "quand_utiliser": "Rédiger une procuration ou un pouvoir",
+   "champs": [
+    "ADRESSE_PERSONNE",
+    "ADRESSE_SIEGE",
+    "CABINET",
+    "DATE_NAISSANCE",
+    "NOM_PERSONNE",
+    "PASSEPORT",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 3
+  },
+  {
+   "fichier": "MODELES/10_Divers/Procuration_pouvoir__SARL.docx",
+   "famille": "10_Divers",
+   "type": "Procuration / pouvoir",
+   "forme_sociale": "SARL",
+   "quand_utiliser": "Rédiger une procuration ou un pouvoir",
+   "champs": [
+    "ADRESSE_PERSONNE",
+    "ANNEE",
+    "CABINET",
+    "CIN",
+    "NOM_PERSONNE",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 150
+  },
+  {
+   "fichier": "MODELES/10_Divers/Procuration_pouvoir__SARL_AU.docx",
+   "famille": "10_Divers",
+   "type": "Procuration / pouvoir",
+   "forme_sociale": "SARL AU",
+   "quand_utiliser": "Rédiger une procuration ou un pouvoir",
+   "champs": [
+    "ADRESSE_PERSONNE",
+    "ADRESSE_SIEGE",
+    "CABINET",
+    "NATIONALITE",
+    "NOM_PERSONNE",
+    "PASSEPORT",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 1
+  },
+  {
+   "fichier": "MODELES/10_Divers/Procuration_pouvoir__SAS.docx",
+   "famille": "10_Divers",
+   "type": "Procuration / pouvoir",
+   "forme_sociale": "SAS",
+   "quand_utiliser": "Rédiger une procuration ou un pouvoir",
+   "champs": [
+    "ADRESSE_SIEGE",
+    "MONTANT",
+    "NOM_PERSONNE",
+    "PASSEPORT",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 1
+  },
+  {
+   "fichier": "MODELES/10_Divers/Procuration_pouvoir__SCI.docx",
+   "famille": "10_Divers",
+   "type": "Procuration / pouvoir",
+   "forme_sociale": "SCI",
+   "quand_utiliser": "Rédiger une procuration ou un pouvoir",
+   "champs": [
+    "MONTANT",
+    "RAISON_SOCIALE"
+   ],
+   "nb_documents_representes": 1
+  }
+ ]
+}
